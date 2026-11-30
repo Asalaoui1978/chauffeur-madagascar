@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import AvisList from '../components/AvisList.astro';
+import { avis } from '../data/avis';
+import { whatsappLink } from '../data/site';
+import { L, t, parseUrl } from '../i18n';
+import { avisUi } from '../i18n/avis';
+
+const { lang } = parseUrl(Astro.url);
+const tr = t(lang);
+const ui = avisUi[lang];
+---
+<Base
+  title={ui.title}
+  description={ui.desc}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: ui.h1, url: L(lang, '/avis/') }]}
+>
+  <section class="hero small">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{ui.h1}</li></ol></nav>
+      <h1>{ui.h1}</h1>
+      <p class="lead">{ui.intro}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      {avis.length > 0 ? <AvisList items={avis} lang={lang} /> : <p class="muted">{ui.empty}</p>}
+
+      <div class="conseil" style="margin-top:2.5rem">
+        <h2 style="margin-top:0">{ui.leave_h2}</h2>
+        <p>{ui.leave_p}</p>
+        <div class="actions"><a class="btn btn-whatsapp" href={whatsappLink(ui.wa_msg)} target="_blank" rel="noopener">{ui.leave_btn}</a></div>
+        <p class="muted" style="font-size:.9rem">{ui.leave_note}</p>
+      </div>
+    </div>
+  </section>
+</Base>

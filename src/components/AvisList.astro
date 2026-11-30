@@ -1,0 +1,27 @@
+---
+// Liste d'avis de vrais clients (src/data/avis.ts). N'affiche rien s'il n'y en a pas.
+import type { Avis } from '../data/avis';
+import { avisUi } from '../i18n/avis';
+import type { Lang } from '../i18n';
+
+interface Props { items: Avis[]; lang: Lang }
+const { items, lang } = Astro.props;
+const ui = avisUi[lang];
+const mois = (d: string) => {
+  const [y, m] = d.split('-');
+  return m ? `${ui.months[Number(m) - 1]} ${y}` : y;
+};
+---
+{items.length > 0 && (
+  <div class="avis-grid">
+    {items.map((a) => (
+      <figure class="avis-card">
+        <blockquote lang={a.langue}>« {a.texte} »</blockquote>
+        <figcaption>
+          <strong>{a.prenom}</strong>, {a.pays}
+          <span class="muted"> · {ui.trip}{a.voyage ? ` : ${a.voyage}` : ''}, {mois(a.date)}</span>
+        </figcaption>
+      </figure>
+    ))}
+  </div>
+)}

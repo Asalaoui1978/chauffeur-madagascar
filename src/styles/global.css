@@ -230,3 +230,9 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .estim label { max-width: 260px; }
 .estim-v { margin: .2rem 0 0; font-size: 1.05rem; }
 .estim-n { margin: 0; font-size: .88rem; }
+
+/* Avis des voyageurs */
+.avis-grid { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.avis-card { margin: 0; background: #fff; border-radius: var(--radius); padding: 1.4rem 1.5rem; box-shadow: 0 6px 20px rgb(31 26 23 / .07); border-top: 4px solid var(--laterite); }
+.avis-card blockquote { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.55; }
+.avis-card figcaption { font-size: .92rem; }

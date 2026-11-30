@@ -1,4 +1,5 @@
 ---
+import { avisUi } from '../i18n/avis';
 import '../styles/global.css';
 import { site, whatsappLink } from '../data/site';
 import { langs, langNames, ogLocale, L, t, parseUrl } from '../i18n';
@@ -131,6 +132,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', it: 'IT', es: 'ES' }
             <li><a href={site.facebook} target="_blank" rel="noopener">Facebook : {site.facebookName}</a></li>
             {site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}
             <li><a href={L(lang, '/contact/')}>{tr.footer_quote}</a></li>
+            <li><a href={L(lang, '/avis/')}>{avisUi[lang].nav}</a></li>
           </ul>
         </div>
       </div>

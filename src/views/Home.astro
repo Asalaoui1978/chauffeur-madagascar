@@ -1,4 +1,7 @@
 ---
+import AvisList from '../components/AvisList.astro';
+import { avis } from '../data/avis';
+import { avisUi } from '../i18n/avis';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import { getItineraires, getLieux } from '../data/localized';
@@ -59,6 +62,16 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
       </div>
     </div>
   </section>
+
+  {avis.length > 0 && (
+    <section class="section alt">
+      <div class="container">
+        <h2>{avisUi[lang].home_h2}</h2>
+        <AvisList items={avis.slice(0, 3)} lang={lang} />
+        <div class="actions"><a class="btn btn-ghost" href={L(lang, '/avis/')}>{avisUi[lang].home_more}</a></div>
+      </div>
+    </section>
+  )}
 
   <section class="section" style="padding:2.5rem 0">
     <div class="container stats">
