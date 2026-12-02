@@ -68,6 +68,38 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
       ['When to go to Nosy Be?', 'April to December. The rainy season runs from January to March.'],
     ],
   },
+  de: {
+    andasibe: [
+      ["Kann man Andasibe als Tagesausflug ab Tana besuchen?", "Ja, aber man verbringt hin und zurück 6 bis 8 Stunden auf der Straße. Eine Nacht vor Ort ermöglicht die Nachtwanderung und den Gang in den Wald bei Tagesanbruch, wenn die Indris singen."],
+      ["Sieht man den Indri sicher?", "Im Reservat Analamazaotra fast immer: Mehrere Familien sind an Besucher gewöhnt, und die Guides wissen, wo sie zu finden sind."],
+      ["Braucht man in Andasibe einen Guide?", "Ja, ein zugelassener örtlicher Guide ist im Park vorgeschrieben. Man bucht ihn am Eingang, und Tripack kann das für Sie übernehmen."],
+    ],
+    isalo: [
+      ["Wie viele Tage braucht man für den Isalo?", "Zwei Nächte in Ranohira: ein ganzer Wandertag und ein halber Tag für das Isalo-Fenster und zum Ausruhen."],
+      ["Kann man im Nationalpark Isalo baden?", "Ja, im Naturpool und in einigen Becken der Schluchten. Nehmen Sie Badesachen mit."],
+      ["Sind die Wanderungen im Isalo schwierig?", "Der Rundweg zum Naturpool ist mit guten Schuhen für alle machbar. Die Tagestouren und die Schluchten verlangen mehr Ausdauer, vor allem wegen der Hitze."],
+    ],
+    "tsingy-de-bemaraha": [
+      ["Wann kann man die Tsingy de Bemaraha besuchen?", "Nur in der Trockenzeit, meist von Mai bis Mitte November. Die Öffnungsdaten hängen jedes Jahr vom Zustand der Piste ab."],
+      ["Braucht man einen 4x4 zu den Tsingy?", "Ja. Die Piste ab Morondava ist etwa 200 km lang, mit zwei Fährüberfahrten; nur ein 4x4 in gutem Zustand mit einem erfahrenen Fahrer schafft sie sicher."],
+      ["Sind die Grands Tsingy gefährlich?", "Der Rundweg ist gesichert (Klettergurt, Seile, Hängebrücken) und wird mit Guide begangen. Man braucht Fitness und darf keine Höhenangst haben; sonst sind die Petits Tsingy leichter."],
+    ],
+    "allee-des-baobabs": [
+      ["Kostet die Baobab-Allee Eintritt?", "Der Zugang ist je nach Zeitraum frei oder mit einem kleinen örtlichen Beitrag verbunden: vor Ort nachfragen."],
+      ["Wann sieht man die Baobab-Allee am besten?", "Bei Sonnenuntergang für die Atmosphäre, bei Sonnenaufgang für Ruhe und weiches Licht."],
+      ["Wie lange fährt man ab Morondava?", "Etwa 30 bis 45 Minuten für rund zwanzig Kilometer."],
+    ],
+    ranomafana: [
+      ["Wie lange sollte man in Ranomafana bleiben?", "Zwei Nächte: am ersten Abend eine Nachtwanderung, am nächsten Morgen der Wald und die heißen Becken des Dorfes."],
+      ["Welche Lemuren sieht man in Ranomafana?", "Unter anderem den Goldenen Bambuslemur, den Großen Bambuslemur, den Milne-Edwards-Sifaka, Rotbauchmakis und Braune Makis."],
+      ["Wann ist die beste Reisezeit für Ranomafana?", "April bis Dezember. Es regnet das ganze Jahr oft, aber von Januar bis März sind die Regenfälle stärker."],
+    ],
+    "nosy-be": [
+      ["Kann man mit dem Auto nach Nosy Be fahren?", "Man fährt bis zum Hafen von Ankify und nimmt dann ein Boot zur Insel (etwa 45 Minuten). Ab Tana ist die Straße etwa 1.100 km lang."],
+      ["Wie viele Tage auf Nosy Be?", "Vier bis fünf Tage auf der Insel für die Strände und zwei oder drei Bootsausflüge."],
+      ["Wann nach Nosy Be reisen?", "April bis Dezember. Die Regenzeit dauert von Januar bis März."],
+    ],
+  },
   it: {
     andasibe: [
       ['Si può visitare Andasibe in giornata da Tana?', "Sì, ma si passano 6-8 ore in strada tra andata e ritorno. Una notte sul posto permette l'escursione notturna e l'ingresso nella foresta all'alba, quando gli indri cantano."],
