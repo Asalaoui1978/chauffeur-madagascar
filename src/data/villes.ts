@@ -61,6 +61,22 @@ export const villes: Ville[] = [
           ['Can the driver pick me up late at night?', 'Yes, Patrick follows your flight arrival time and waits for you at the airport exit.'],
         ],
       },
+      de: {
+        name: "Antananarivo",
+        title: "Privatfahrer in Antananarivo (Tana) – Auto und 4x4 mit Fahrer",
+        description: "Englischsprachiger Privatfahrer in Antananarivo: Abholung am Flughafen, Stadtrundfahrten in Tana, Ausflüge und Start der Rundreisen RN7, Südosten und Nosy Be mit Tripack.",
+        h1: "Privatfahrer in Antananarivo",
+        intro: [
+          "Tana ist die Basis von Tripack. Fast alle Rundreisen beginnen hier: die RN7 nach Süden, die Straße in den Südosten zu den Pangalanes und die Nordroute nach Nosy Be.",
+          "In der Hauptstadt zu fahren erfordert Erfahrung: Staus, Hügel, enge Gassen. Patrick kennt die Zeiten, die man meiden sollte, und die Abkürzungen, damit Ihre Reise ohne Stress beginnt.",
+        ],
+        services: ["Abholung am Flughafen Ivato und Transfer zum Hotel", "Stadtrundfahrt in Tana: Rova, Markt von Analakely, Anosy-See", "Ausflug zum Königshügel von Ambohimanga (UNESCO)", "Ausflug von 1 oder 2 Tagen nach Andasibe, in den Wald der Indris (≈ 3 Std. Fahrt)", "Start der Rundreisen RN7, Südosten und Nordroute", "Fahrer tageweise zu Ihrer Verfügung"],
+        faq: [
+          ["Wie lange dauert die Fahrt vom Flughafen ins Zentrum von Tana?", "Je nach Verkehr 30 Minuten bis über eine Stunde. Zur Stoßzeit sollten Sie großzügig planen."],
+          ["Kann ich einen Fahrer nur für einen Tag in Tana buchen?", "Ja, auf Anfrage: Stadtrundfahrt oder Ausflug nach Ambohimanga. Schreiben Sie Tripack auf WhatsApp mit dem Datum."],
+          ["Kann mich der Fahrer spät abends abholen?", "Ja, Patrick verfolgt die Ankunftszeit Ihres Fluges und wartet am Ausgang des Flughafens auf Sie."],
+        ],
+      },
       it: {
         name: 'Antananarivo',
         title: 'Autista ad Antananarivo (Tana) – auto e 4x4 con autista',
@@ -132,6 +148,22 @@ export const villes: Ville[] = [
           ['What if my flight is delayed?', 'Patrick tracks your flight and adjusts the pick-up time.'],
           ['Should I book the transfer in advance?', 'Yes, preferably: send your flight number and arrival time on WhatsApp.'],
           ['Is the transfer included in a tour?', 'Usually yes, if the tour starts or ends in Tana. Mention it in your quote request.'],
+        ],
+      },
+      de: {
+        name: "Flughafen Ivato",
+        title: "Transfer vom Flughafen Ivato (Tana) mit Privatfahrer",
+        description: "Privater Transfer vom internationalen Flughafen Ivato in Antananarivo: Empfang am Ausgang, Hilfe mit dem Gepäck, Fahrt zum Hotel oder direkt auf Rundreise.",
+        h1: "Transfer vom Flughafen Ivato",
+        intro: [
+          "Nach einem langen Flug möchte man als Letztes um ein Taxi verhandeln. Tripack erwartet Sie am Ausgang des internationalen Flughafens Ivato mit einem Schild mit Ihrem Namen.",
+          "Er fährt Sie zu Ihrem Hotel in Tana oder direkt auf die Straße, wenn Ihre Rundreise am selben Tag beginnt. Und am Ende Ihrer Reise bringt er Sie rechtzeitig zurück zum Flughafen.",
+        ],
+        services: ["Persönlicher Empfang in der Ankunftshalle", "Hilfe mit dem Gepäck", "Flugverfolgung bei Verspätung", "Transfer zu Ihrem Hotel in Tana oder Umgebung", "Rückfahrt zum Flughafen am Ende Ihrer Reise"],
+        faq: [
+          ["Was passiert, wenn mein Flug Verspätung hat?", "Patrick verfolgt Ihren Flug und passt die Abholzeit an."],
+          ["Sollte ich den Transfer im Voraus buchen?", "Ja, am besten: Schicken Sie Flugnummer und Ankunftszeit per WhatsApp."],
+          ["Ist der Transfer in einer Rundreise enthalten?", "Meist ja, wenn die Rundreise in Tana beginnt oder endet. Erwähnen Sie es in Ihrer Angebotsanfrage."],
         ],
       },
       it: {
@@ -207,6 +239,22 @@ export const villes: Ville[] = [
           ['Does the 4x4 go onto the island?', 'No, it stays in Ankify. On Nosy Be you get around by boat, taxi or scooter.'],
         ],
       },
+      de: {
+        name: "Nosy Be",
+        title: "Mit Privatfahrer nach Nosy Be: die Straße ab Tana",
+        description: "Nosy Be auf der Straße mit Privatfahrer erreichen: Tana, Ankarafantsika, Mahajanga, Ambanja und das Boot ab Ankify. Eine echte Reise vor dem Strand.",
+        h1: "Mit Fahrer nach Nosy Be",
+        intro: [
+          "Die meisten Reisenden fliegen nach Nosy Be. Mit Tripack können Sie auf der Straße fahren und den Transfer zur Reise machen: die Trockenwälder und Lemuren von Ankarafantsika, die Hafenstadt Mahajanga, das Kakaotal bei Ambanja.",
+          "Das Auto bleibt im Hafen von Ankify, von dort erreicht ein Boot die Insel in etwa 45 Minuten. Patrick setzt Sie am Boot ab und kann Sie bei Ihrer Rückkehr abholen, um die Reise fortzusetzen.",
+        ],
+        services: ["Fahrt Tana → Ankify in 5 bis 6 Tagen mit Etappen", "Absetzen und Abholen am Hafen von Ankify", "Besuch einer Kakaoplantage im Sambirano", "Mögliche Verlängerung bis Diego-Suarez und zum Bernsteingebirge", "Rückfahrt nach Tana auf der Straße oder Absetzen am Flughafen"],
+        faq: [
+          ["Wie viele Tage fährt man von Tana nach Nosy Be?", "Etwa 1.100 km: Rechnen Sie mit 5 bis 6 Tagen mit Etappen, mehr, wenn der Zustand der RN6 es erfordert."],
+          ["Wann ist die beste Reisezeit?", "April bis Dezember. Von Januar bis März macht die Regenzeit die RN6 schwierig."],
+          ["Kommt der 4x4 mit auf die Insel?", "Nein, er bleibt in Ankify. Auf Nosy Be bewegt man sich per Boot, Taxi oder Roller."],
+        ],
+      },
       it: {
         name: 'Nosy Be',
         title: 'Andare a Nosy Be con autista: la strada da Tana',
@@ -280,6 +328,22 @@ export const villes: Ville[] = [
           ['Do you need a 4x4 for the Avenue of the Baobabs?', 'No, it is close to Morondava. A 4x4 becomes essential beyond it, towards Kirindy, Belo-sur-Mer and the Tsingy.'],
         ],
       },
+      de: {
+        name: "Morondava",
+        title: "Fahrer in Morondava: Baobab-Allee, Kirindy und die Tsingy im 4x4",
+        description: "Fahrer und 4x4 in Morondava: Baobab-Allee, Wald von Kirindy, Belo-sur-Mer und die Tsingy de Bemaraha. Ausflüge von 2 bis 6 Tagen oder die große Westküstenschleife.",
+        h1: "Fahrer und 4x4 in Morondava",
+        intro: [
+          "Morondava ist der Ausgangspunkt der schönsten Ausflüge im Westen: die Baobab-Allee bei Sonnenuntergang, der Wald von Kirindy mit seiner Fossa und vor allem die Tsingy de Bemaraha, die nur im 4x4 erreichbar sind.",
+          "Tripack kennt jede Piste und jede Fähre der Gegend. Er kann Sie ab Tana fahren oder in Morondava treffen, wenn Sie mit dem Flugzeug ankommen (Anfahrt des Fahrzeugs im Angebot enthalten).",
+        ],
+        services: ["Baobab-Allee bei Sonnenuntergang oder Sonnenaufgang", "Wald von Kirindy und Nachtwanderung", "Ausflug zu den Tsingy de Bemaraha (4 bis 5 Tage hin und zurück)", "Belo-sur-Mer und seine Schoner", "Abholung am Flughafen Morondava auf Anfrage"],
+        faq: [
+          ["Wie viele Tage für die Tsingy ab Morondava?", "Mindestens 4 Tage hin und zurück: ein Tag Piste hin, zwei Tage in den Tsingy, ein Tag zurück."],
+          ["Wann kann man die Tsingy besuchen?", "Nur in der Trockenzeit, meist von Mai bis Mitte November (jedes Jahr prüfen)."],
+          ["Braucht man einen 4x4 für die Baobab-Allee?", "Nein, sie liegt nahe Morondava. Ein 4x4 wird erst danach unverzichtbar, Richtung Kirindy, Belo-sur-Mer und Tsingy."],
+        ],
+      },
       it: {
         name: 'Morondava',
         title: 'Autista a Morondava: Viale dei Baobab, Kirindy e Tsingy in 4x4',
@@ -351,6 +415,22 @@ export const villes: Ville[] = [
           ['Can you drive from Tulear to Morondava along the coast?', 'Yes, by 4x4 and in the dry season: allow several days with stops at Andavadoaka, Morombe and Belo-sur-Mer.'],
           ['How do you get to Anakao?', 'By boat from Tulear. Tripack drops you at the port and picks you up on your return.'],
           ['Can you fly back to Tana from Tulear?', 'Yes, there are Tulear–Tana flights, which saves driving the whole RN7 again.'],
+        ],
+      },
+      de: {
+        name: "Tulear",
+        title: "Fahrer in Tulear (Toliara): Ifaty, Anakao und die Piste der Westküste",
+        description: "Fahrer und 4x4 in Tulear: Ende der RN7, die Strände von Ifaty und Anakao und der Start der großen Küstenpiste nach Belo-sur-Mer, Morondava und zu den Tsingy.",
+        h1: "Fahrer und 4x4 in Tulear",
+        intro: [
+          "Tulear ist das Ende der RN7 und der Ausgangspunkt des Abenteuers Westküste. Von hier führt eine Sandpiste nach Norden, von einem Vezo-Dorf zum nächsten, bis Belo-sur-Mer und Morondava.",
+          "Tripack kann die RN7 mit Ihnen in Tulear beenden, Sie zu den Stränden von Ifaty oder zum Hafen für Anakao bringen oder im 4x4 die Küstenpiste in Angriff nehmen. Auf Anfrage trifft er Sie auch in Tulear, wenn Sie mit dem Flugzeug ankommen.",
+        ],
+        services: ["Ankunft der RN7 ab Tana", "Transfers nach Ifaty, Mangily und zum Hafen für Anakao", "Küstenpiste Tulear → Belo-sur-Mer → Morondava im 4x4", "Dornenwald von Reniala und Garten Antsokay", "Abholung am Flughafen Tulear auf Anfrage"],
+        faq: [
+          ["Kann man von Tulear entlang der Küste nach Morondava fahren?", "Ja, im 4x4 und in der Trockenzeit: Rechnen Sie mit mehreren Tagen und Etappen in Andavadoaka, Morombe und Belo-sur-Mer."],
+          ["Wie kommt man nach Anakao?", "Mit dem Boot ab Tulear. Tripack setzt Sie am Hafen ab und holt Sie bei Ihrer Rückkehr ab."],
+          ["Kann man von Tulear nach Tana zurückfliegen?", "Ja, es gibt Flüge Tulear–Tana, so muss man nicht die ganze RN7 zurückfahren."],
         ],
       },
       it: {
