@@ -9,3 +9,9 @@ jobs:
         with: { node-version: 22 }
       - run: npm install && npm run build
       - run: for l in de it en es; do python3 scripts/audit-langue.py $l; done
+      - name: Pages par langue et textes manquants
+        run: |
+          for l in en de it es; do echo "$l: $(find dist/$l -name index.html | wc -l) pages"; done
+          echo "fr: $(find dist -name index.html -not -path 'dist/en/*' -not -path 'dist/de/*' -not -path 'dist/it/*' -not -path 'dist/es/*' | wc -l) pages"
+          grep -rlE ">undefined<|\"undefined\"| undefined " dist --include=index.html | head -20 || true
+          grep -o 'hreflang="de"[^>]*' dist/index.html
