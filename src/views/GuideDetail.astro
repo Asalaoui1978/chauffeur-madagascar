@@ -1,4 +1,5 @@
 ---
+import { seoTitles } from '../data/i18n/seo-titles';
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
 import Photo from '../components/Photo.astro';
@@ -64,7 +65,7 @@ const attraction = {
 };
 ---
 <Base
-  title={fill(tr.gd_title, { x: l.name })}
+  title={seoTitles[lang]?.[l.slug] ?? fill(tr.gd_title, { x: l.name })}
   description={l.description}
   image={l.image ?? (heroPhoto ? photoUrl(heroPhoto, 1200) : undefined)}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.gl_h1, url: L(lang, '/guide/') }, { name: l.name, url }]}

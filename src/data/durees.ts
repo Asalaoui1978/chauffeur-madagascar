@@ -234,7 +234,7 @@ export const durees: Duree[] = [
     photo: 'tsingy-de-bemaraha',
     text: {
       fr: {
-        title: 'Madagascar en 3 semaines avec chauffeur : itinéraires et conseils',
+        title: 'Circuit Madagascar 3 semaines avec chauffeur : 3 itinéraires testés',
         description: "Que faire à Madagascar en 3 semaines ? Trois circuits de 21 jours avec chauffeur : RN7 et côte Ouest jusqu'aux Tsingy, RN7 et Sud-Est, ou Hautes Terres et Nosy Be.",
         h1: 'Madagascar en 3 semaines',
         short: 'Madagascar en 3 semaines',
