@@ -45,7 +45,7 @@ export const avisUi: Record<Lang, T> = {
     empty: 'Le prime recensioni arriveranno presto.', leave_h2: 'Avete viaggiato con Tripack?',
     leave_p: 'La vostra recensione aiuta i prossimi viaggiatori a decidere. Inviatemela su WhatsApp in poche righe: nome, paese, circuito e cosa vi è rimasto del viaggio.',
     leave_btn: 'Inviare la mia recensione su WhatsApp', leave_note: 'Inviandola, accettate che sia pubblicata su questo sito con il vostro nome e il vostro paese.',
-    wa_msg: "Ciao Patrick, ecco la mia recensione per il sito (puoi pubblicarla):\nNome:\nPaese:\nCircuito e mese del viaggio:\nLa mia recensione:",
+    wa_msg: "Hi Patrick, here is my review for the website (you can publish it):\nFirst name:\nCountry:\nRoute and month of the trip:\nMy review:",
     trip: 'Viaggio', months: ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'],
   },
   es: {
@@ -55,7 +55,7 @@ export const avisUi: Record<Lang, T> = {
     empty: 'Las primeras opiniones llegarán pronto.', leave_h2: '¿Ha viajado con Tripack?',
     leave_p: 'Su opinión ayuda a los próximos viajeros a decidirse. Envíemela por WhatsApp en pocas líneas: su nombre, su país, el circuito y lo que recuerda del viaje.',
     leave_btn: 'Enviar mi opinión por WhatsApp', leave_note: 'Al enviarla, acepta que se publique en este sitio con su nombre y su país.',
-    wa_msg: "Hola Patrick, esta es mi opinión para la web (puede publicarla):\nNombre:\nPaís:\nCircuito y mes del viaje:\nMi opinión:",
+    wa_msg: "Hi Patrick, here is my review for the website (you can publish it):\nFirst name:\nCountry:\nRoute and month of the trip:\nMy review:",
     trip: 'Viaje', months: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
   },
 };
