@@ -97,6 +97,49 @@ export const durees: Duree[] = [
           ['Do you need a 4x4 for a 2-week tour?', 'For the RN7 a car is enough, a 4x4 adds comfort. For the West coast, the Tsingy and the northern road, a 4x4 is essential.'],
         ],
       },
+      de: {
+        title: "Madagaskar in 2 Wochen mit Fahrer: 3 bewährte Routen",
+        description: "Was tun in Madagaskar in 2 Wochen? Drei 14-tägige Rundreisen mit Fahrer: RN7 und Andasibe, Westküste und Tsingy oder die Nordroute nach Nosy Be.",
+        h1: "Madagaskar in 2 Wochen",
+        short: "Madagaskar in 2 Wochen",
+        intro: [
+          "Zwei Wochen sind die häufigste Dauer für eine erste Madagaskar-Reise. Das reicht für eine schöne Region, solange man nicht alles sehen will: Die Insel ist größer als Deutschland und die Straßen sind langsam. Besser eine Route wählen und sie richtig machen.",
+          "Hier die drei 14-tägigen Rundreisen, die ich am häufigsten empfehle. Alle beginnen in Tana und lassen sich an Ihre Wünsche und Ihr Budget anpassen.",
+        ],
+        options: [
+          { h: "Option 1: die RN7 und Andasibe (der große Klassiker)", resume: "Die beste Wahl für eine erste Reise: Wälder und Lemuren, das Hochland, die Schluchten des Isalo und zum Abschluss ein Strand. Ganzjährig möglich.", itins: ["rn7-tana-tulear"], etapes: [
+            "Tag 1 bis 3: Ankunft in Tana, dann Andasibe und seine Indris (2 Nächte)",
+            "Tag 4 bis 6: Antsirabe, Ambositra, Ranomafana",
+            "Tag 7 bis 9: Fianarantsoa, Anja, Isalo (2 Nächte)",
+            "Tag 10 bis 13: Tulear, dann Ifaty oder Anakao",
+            "Tag 14: Flug Tulear–Tana und Abreise",
+          ]},
+          { h: "Option 2: die Westküste und die Tsingy", resume: "Für Liebhaber von Abenteuer und großen Landschaften: Baobab-Allee, Wald von Kirindy, Tsingy de Bemaraha und Belo-sur-Mer. Nur in der Trockenzeit, im 4x4.", itins: ["cote-ouest-tsingy"], etapes: [
+            "Tag 1 bis 3: Tana, Antsirabe, Miandrivazo, Morondava",
+            "Tag 4: die Baobab-Allee bei Sonnenuntergang",
+            "Tag 5 bis 9: Kirindy, Belo-sur-Tsiribihina, Tsingy de Bemaraha (2 Nächte in Bekopaka), Rückfahrt",
+            "Tag 10 bis 12: Belo-sur-Mer und seine Schoner",
+            "Tag 13 und 14: Morondava, Flug oder Straße nach Tana",
+          ]},
+          { h: "Option 3: die Nordroute nach Nosy Be", resume: "Trockenwälder, eine Hafenstadt, das Kakaotal, dann eine Woche Meer und Inseln. Ideal, um die Reise mit den Füßen im Wasser zu beenden.", itins: ["tana-nosy-be"], etapes: [
+            "Tag 1 bis 2: Tana, dann Ankarafantsika",
+            "Tag 3 und 4: Mahajanga und der Cirque Rouge",
+            "Tag 5 und 6: Antsohihy, Ambanja und der Kakao des Sambirano",
+            "Tag 7 bis 13: Boot nach Nosy Be, Strände und Ausflüge aufs Meer",
+            "Tag 14: Flug Nosy Be–Tana oder internationale Abreise",
+          ]},
+        ],
+        conseils: [
+          "Planen Sie im Schnitt nicht mehr als etwa 5 Stunden Fahrt pro Tag: Wir fahren mit etwa 50 km/h und nie nachts.",
+          "Inlandsflüge (Tulear, Morondava, Nosy Be) ersparen die Rückfahrt: Ich setze Sie am Flughafen ab.",
+          "Halten Sie einen Reservetag für Unvorhergesehenes frei: Fähre, Regen, Panne.",
+        ],
+        faq: [
+          ["Kann man die RN7 und die Tsingy in 2 Wochen machen?", "Das ist sehr knapp: Man müsste lange Fahrtage aneinanderreihen. In 2 Wochen rate ich, das eine oder das andere zu wählen; beides zusammen passt gut in 3 Wochen."],
+          ["Wann ist die beste Zeit für 2 Wochen Madagaskar?", "April bis November für die meisten Regionen. Die Tsingy sind nur in der Trockenzeit zugänglich, meist Mai bis Mitte November."],
+          ["Braucht man für eine 2-wöchige Rundreise einen 4x4?", "Für die RN7 genügt ein Auto, ein 4x4 bietet mehr Komfort. Für die Westküste, die Tsingy und die Nordroute ist ein 4x4 unverzichtbar."],
+        ],
+      },
       it: {
         title: 'Madagascar in 2 settimane con autista: 3 itinerari collaudati',
         description: 'Cosa fare in Madagascar in 2 settimane? Tre circuiti di 14 giorni con autista: RN7 e Andasibe, costa Ovest e Tsingy, o la strada del Nord fino a Nosy Be.',
@@ -272,6 +315,48 @@ export const durees: Duree[] = [
           ['Can you see all of Madagascar in 3 weeks?', 'No, the island is too big. Three weeks let you combine two regions, for example the RN7 and the West coast, or the RN7 and Nosy Be.'],
           ['Should you take domestic flights?', 'Not necessarily, but a return flight (from Tulear, Morondava or Nosy Be) often saves two to three days of driving.'],
           ['Can the same driver do all 3 weeks?', "Yes, that's ideal: Patrick accompanies you from the first day to the last, or meets you at the airport if part of the trip is by plane."],
+        ],
+      },
+      de: {
+        title: "Madagaskar in 3 Wochen mit Fahrer: Routen und Tipps",
+        description: "Was tun in Madagaskar in 3 Wochen? Drei 21-tägige Rundreisen mit Fahrer: RN7 und Westküste bis zu den Tsingy, RN7 und Südosten oder Hochland und Nosy Be.",
+        h1: "Madagaskar in 3 Wochen",
+        short: "Madagaskar in 3 Wochen",
+        intro: [
+          "Mit drei Wochen entdeckt man Madagaskar wirklich: Man kann zwei sehr unterschiedliche Regionen verbinden, sich in den Parks Zeit lassen und ein paar Strandtage einplanen. Diese Dauer empfehle ich allen, die es sich einrichten können.",
+          "Hier drei Möglichkeiten, diese 21 Tage zu nutzen. Jede kombiniert zwei meiner Routen, und ich passe sie an Saison und Ihr Tempo an.",
+        ],
+        options: [
+          { h: "Option 1: die RN7, dann die Westküste bis zu den Tsingy (die große Schleife)", resume: "Die vollständigste Reise: die ganze RN7, dann die Küstenpiste von Tulear nach Morondava über Belo-sur-Mer und die Tsingy de Bemaraha. Trockenzeit, im 4x4. Für Reisende, die die Straße lieben.", itins: ["rn7-tana-tulear", "cote-ouest-tsingy"], etapes: [
+            "Tag 1 bis 9: die RN7 von Tana nach Tulear (Antsirabe, Ranomafana, Isalo)",
+            "Tag 10 bis 14: die Küstenpiste über Andavadoaka, Morombe und Belo-sur-Mer",
+            "Tag 15 bis 19: Morondava, die Baobab-Allee, Kirindy und die Tsingy",
+            "Tag 20 und 21: zurück nach Morondava und Flug nach Tana",
+          ]},
+          { h: "Option 2: die RN7 und der Südosten", resume: "Das Hochland und der Isalo, dann die Ostküste, der Pangalanes-Kanal und Manakara. Einen großen Teil des Jahres möglich.", itins: ["rn7-tana-tulear", "sud-est-manakara-pangalanes"], etapes: [
+            "Tag 1 bis 3: Tana, Andasibe oder Antsirabe",
+            "Tag 4 bis 8: Ranomafana, Mananjary, der Pangalanes-Kanal, Manakara",
+            "Tag 9 bis 11: zurück hinauf nach Fianarantsoa, Ambalavao und Anja",
+            "Tag 12 bis 18: Isalo, Tulear, Ifaty oder Anakao",
+            "Tag 19 bis 21: Flug Tulear–Tana, letzte Besichtigungen und Abreise",
+          ]},
+          { h: "Option 3: die RN7 und Nosy Be", resume: "Das Beste aus beiden Welten: die RN7 und ihre Parks, dann eine Woche Inseln im Norden, per Flugzeug erreicht, um Zeit zu sparen.", itins: ["rn7-tana-tulear", "tana-nosy-be"], etapes: [
+            "Tag 1 bis 3: Tana und Andasibe",
+            "Tag 4 bis 12: die RN7 bis Tulear und Ifaty",
+            "Tag 13: Flug Tulear–Tana",
+            "Tag 14 bis 20: Flug nach Nosy Be, Strände und Ausflüge (oder die Nordroute in 5 bis 6 Tagen)",
+            "Tag 21: Abreise",
+          ]},
+        ],
+        conseils: [
+          "Wechseln Sie lange Fahrtage mit Tagen vor Ort ab, damit Sie sich nicht erschöpfen.",
+          "Für Option 1 reisen Sie zwischen Mai und Oktober: Küstenpiste und Tsingy hängen von der Trockenzeit ab.",
+          "Planen Sie vor dem Rückflug eine Nacht in Tana ein, falls es unterwegs Verzögerungen gibt.",
+        ],
+        faq: [
+          ["Kann man in 3 Wochen ganz Madagaskar sehen?", "Nein, die Insel ist zu groß. Drei Wochen erlauben, zwei Regionen zu verbinden, zum Beispiel die RN7 und die Westküste oder die RN7 und Nosy Be."],
+          ["Sollte man Inlandsflüge nehmen?", "Nicht unbedingt, aber ein Rückflug (ab Tulear, Morondava oder Nosy Be) spart oft zwei bis drei Tage Fahrt."],
+          ["Kann derselbe Fahrer alle 3 Wochen machen?", "Ja, das ist ideal: Patrick begleitet Sie vom ersten bis zum letzten Tag oder holt Sie am Flughafen ab, wenn ein Teil der Reise per Flugzeug erfolgt."],
         ],
       },
       it: {
