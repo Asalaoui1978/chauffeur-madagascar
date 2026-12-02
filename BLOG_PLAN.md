@@ -1,6 +1,6 @@
 # Plan éditorial du blog – 13 mois (nov. 2026 → nov. 2027)
 
-Objectif : un article utile par mois, publié en 4 langues (français, anglais, italien, espagnol), pour faire monter chauffeurmadagascar.com sur Google.
+Objectif : un article utile par mois, publié en 5 langues (français, anglais, allemand, italien, espagnol), pour faire monter chauffeurmadagascar.com sur Google.
 Chaque article cible une requête que tapent les voyageurs, renvoie vers les pages itinéraires et mini-guide, et se termine par un appel à contacter Tripack.
 
 Règles d'écriture (pour chaque article) :
@@ -10,10 +10,10 @@ Règles d'écriture (pour chaque article) :
 - Aucun chiffre inventé : prix, horaires, règles de visa, dates d'ouverture des parcs sont indiqués comme « à vérifier » ou appuyés sur une source récente.
 - Fichier : `src/pages/blog/<slug>.md` avec le frontmatter :
   `layout: ../../layouts/Article.astro`, `title`, `description` (≈ 155 caractères), `date: "AAAA-MM-JJ"` (entre guillemets), `photo` (clé de `src/data/photos.ts`), `keywords` (liste).
-- Traductions OBLIGATOIRES, même nom de fichier (slug français) dans `src/pages/en/blog/`, `src/pages/it/blog/`, `src/pages/es/blog/`, avec `layout: ../../../layouts/Article.astro`, même `date` et même `photo`. Titre, description et mots-clés traduits et adaptés aux recherches de chaque langue (ex. « private driver Madagascar », « autista Madagascar », « chófer Madagascar »).
-- Dans les traductions, les liens internes sont préfixés par la langue : `/en/itineraires/...`, `/it/guide/...`, `/es/contact/`. Les noms de chemin restent en français.
-- Statut « prêt (drafts/blog/) » : l'article est déjà écrit dans `drafts/blog/{fr,en,it,es}/<slug>.md`. Ne le réécris pas : déplace les 4 fichiers vers `src/pages/blog/` et `src/pages/{en,it,es}/blog/`, mets la date du jour de publication, vérifie les faits (horaires, saisons) et corrige seulement ce qui a changé.
-- Les 4 versions doivent être publiées ensemble (les balises hreflang supposent que les 4 existent).
+- Traductions OBLIGATOIRES, même nom de fichier (slug français) dans `src/pages/en/blog/`, `src/pages/de/blog/`, `src/pages/it/blog/`, `src/pages/es/blog/`, avec `layout: ../../../layouts/Article.astro`, même `date` et même `photo`. Titre, description et mots-clés traduits et adaptés aux recherches de chaque langue (ex. « private driver Madagascar », « autista Madagascar », « chófer Madagascar », « Privatfahrer Madagaskar »). En allemand, vouvoiement (Sie) et préciser que Patrick répond en anglais ou en français (il ne parle pas allemand).
+- Dans les traductions, les liens internes sont préfixés par la langue : `/en/itineraires/...`, `/de/guide/...`, `/it/guide/...`, `/es/contact/`. Les noms de chemin restent en français.
+- Statut « prêt (drafts/blog/) » : l'article est déjà écrit dans `drafts/blog/{fr,en,de,it,es}/<slug>.md`. Ne le réécris pas : déplace les 5 fichiers vers `src/pages/blog/` et `src/pages/{en,de,it,es}/blog/`, mets la date du jour de publication, vérifie les faits (horaires, saisons) et corrige seulement ce qui a changé.
+- Les 5 versions doivent être publiées ensemble (les balises hreflang supposent que les 5 existent).
 - Pages ville à citer quand c'est pertinent : `/chauffeur/antananarivo/`, `/chauffeur/aeroport-ivato/`, `/chauffeur/nosy-be/`, `/chauffeur/morondava/`, `/chauffeur/tulear/` (préfixées par la langue dans les traductions).
 
 | # | Mois | Statut | Titre | Mot-clé principal | Photo | Liens internes clés |
