@@ -62,7 +62,7 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
       </div>
     </div>
   </section>
-  <script is:inline define:vars={{ numero: site.whatsapp, msg, tarif: site.tarifJour, joursParItin, lang, estTpl: { fr: ['jour', 'jours'], en: ['day', 'days'], it: ['giorno', 'giorni'], es: ['día', 'días'] }[lang], estLabel: pu.est_h, estSuffix: { fr: 'hors carburant et péages', en: 'excluding fuel and tolls', it: 'carburante e pedaggi esclusi', es: 'sin combustible ni peajes' }[lang] }}>
+  <script is:inline define:vars={{ numero: site.whatsapp, msg, tarif: site.tarifJour, joursParItin, lang, estTpl: { fr: ['jour', 'jours'], en: ['day', 'days'], de: ['day', 'days'], it: ['giorno', 'giorni'], es: ['día', 'días'] }[lang], estLabel: (lang === 'de' ? prixUi.en : pu).est_h, estSuffix: { fr: 'hors carburant et péages', en: 'excluding fuel and tolls', de: 'excluding fuel and tolls', it: 'carburante e pedaggi esclusi', es: 'sin combustible ni peajes' }[lang] }}>
     const params = new URLSearchParams(location.search);
     const sel = document.getElementById('itineraire');
     if (sel && params.get('itineraire')) sel.value = params.get('itineraire');

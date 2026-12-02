@@ -28,7 +28,7 @@ jobs:
           ok=1
           for f in src/pages/blog/*.md; do
             n=$(basename "$f")
-            for l in en it es; do
+            for l in en de it es; do
               [ -f "src/pages/$l/blog/$n" ] || { echo "MANQUE : src/pages/$l/blog/$n"; ok=0; }
             done
           done

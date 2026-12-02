@@ -2,7 +2,7 @@
 import View from '../../../views/GuideDetail.astro';
 import { lieux } from '../../../data/lieux';
 export function getStaticPaths() {
-  return ['en', 'it', 'es'].flatMap((lang) => lieux.map((l) => ({ params: { lang, slug: l.slug } })));
+  return ['en', 'de', 'it', 'es'].flatMap((lang) => lieux.map((l) => ({ params: { lang, slug: l.slug } })));
 }
 const { slug } = Astro.params;
 ---

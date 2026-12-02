@@ -6,7 +6,7 @@ export type Avis = {
   pays: string; // pays ou ville, tel que donné par le client
   date: string; // mois du voyage, ex. '2026-08'
   voyage?: string; // ex. 'RN7, 12 jours'
-  langue: 'fr' | 'en' | 'it' | 'es';
+  langue: 'fr' | 'en' | 'de' | 'it' | 'es';
   texte: string;
 };
 

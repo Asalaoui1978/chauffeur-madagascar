@@ -2,7 +2,8 @@
 import sys, re, pathlib, html, collections
 lang = sys.argv[1]; root = pathlib.Path('dist') / lang
 FR = set('le la les des du et est vous avec pour sur une dans au aux qui pas je nous votre vos ce cette mais où être sont été très'.split())
-OT = {'it': set('il gli della delle che per con non sono è una nel nella alla di lo dei degli vostro vostra anche più'.split()),
+OT = {'de': set('der die das und ist mit für auf ein eine im in den dem nicht sie ihr ihre zu von auch bei'.split()),
+      'it': set('il gli della delle che per con non sono è una nel nella alla di lo dei degli vostro vostra anche più'.split()),
       'en': set('the and is you with for on a in of to are your this that be from'.split()),
       'es': set('el los las del que por con no son es una en su sus muy para usted'.split())}[lang]
 found = collections.defaultdict(set)

@@ -43,6 +43,7 @@ type Post = { url: string; frontmatter: { title: string; date: string }; rawCont
 const posts = {
   fr: import.meta.glob<Post>('../pages/blog/*.md', { eager: true }),
   en: import.meta.glob<Post>('../pages/en/blog/*.md', { eager: true }),
+  de: import.meta.glob<Post>('../pages/de/blog/*.md', { eager: true }),
   it: import.meta.glob<Post>('../pages/it/blog/*.md', { eager: true }),
   es: import.meta.glob<Post>('../pages/es/blog/*.md', { eager: true }),
 };

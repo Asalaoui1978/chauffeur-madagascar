@@ -1,7 +1,7 @@
 ---
 import View from '../../views/Infos.astro';
 export function getStaticPaths() {
-  return ['en', 'it', 'es'].map((lang) => ({ params: { lang } }));
+  return ['en', 'de', 'it', 'es'].map((lang) => ({ params: { lang } }));
 }
 ---
 <View />

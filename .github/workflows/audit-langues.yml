@@ -8,4 +8,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm install && npm run build
-      - run: for l in it en es; do python3 scripts/audit-langue.py $l; done
+      - run: for l in de it en es; do python3 scripts/audit-langue.py $l; done

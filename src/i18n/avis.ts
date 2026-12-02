@@ -28,6 +28,16 @@ export const avisUi: Record<Lang, T> = {
     wa_msg: "Hi Patrick, here is my review for the website (you can publish it):\nFirst name:\nCountry:\nRoute and month of the trip:\nMy review:",
     trip: 'Trip', months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
   },
+  de: {
+    nav: 'Bewertungen', title: 'Bewertungen von Reisenden über Tripack, Fahrer in Madagaskar', desc: 'Was Reisende sagen, die mit Patrick „Tripack“, englischsprachigem Privatfahrer und Guide mit 4x4, durch Madagaskar gefahren sind.',
+    h1: 'Bewertungen von Reisenden', intro: 'Hier stehen nur Bewertungen von Reisenden, die mit mir unterwegs waren, mit ihrer Zustimmung veröffentlicht und so, wie sie sie geschrieben haben.',
+    home_h2: 'Was Reisende sagen', home_more: 'Alle Bewertungen lesen',
+    empty: 'Die ersten Bewertungen folgen in Kürze.', leave_h2: 'Sind Sie mit Tripack gereist?',
+    leave_p: 'Ihre Bewertung hilft den nächsten Reisenden bei der Entscheidung. Schicken Sie sie mir in ein paar Zeilen per WhatsApp: Vorname, Land, Route und was Ihnen von der Reise in Erinnerung geblieben ist. Gern auf Deutsch, Englisch oder Französisch.',
+    leave_btn: 'Bewertung per WhatsApp senden', leave_note: 'Mit dem Senden erklären Sie sich einverstanden, dass sie mit Ihrem Vornamen und Ihrem Land auf dieser Website veröffentlicht wird.',
+    wa_msg: "Hi Patrick, here is my review for the website (you can publish it):\nFirst name:\nCountry:\nRoute and month of the trip:\nMy review:",
+    trip: 'Reise', months: ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'],
+  },
   it: {
     nav: 'Recensioni dei viaggiatori', title: 'Recensioni dei viaggiatori su Tripack, autista in Madagascar', desc: 'Cosa dicono i viaggiatori che hanno girato il Madagascar con Patrick «Tripack», autista-guida privato in 4x4.',
     h1: 'Recensioni dei viaggiatori', intro: 'Qui solo recensioni di viaggiatori che hanno viaggiato con me, pubblicate con il loro consenso, così come me le hanno scritte.',
