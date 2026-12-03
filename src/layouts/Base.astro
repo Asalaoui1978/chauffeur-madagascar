@@ -23,7 +23,8 @@ const itins = getItineraires(lang);
 const alternates = translated ? langs.map((l) => ({ lang: l, href: new URL(L(l, neutral), site.url).href })) : [];
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
 const ogImage = new URL(image, Astro.site ?? site.url).href;
-const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+// Le suffixe « | Chauffeur Madagascar » n'est ajouté que s'il tient dans les ~65 caractères affichés par Google.
+const fullTitle = title.includes(site.name) || title.length + site.name.length + 3 > 65 ? title : `${title} | ${site.name}`;
 const path = Astro.url.pathname;
 
 const business = {

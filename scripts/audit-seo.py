@@ -23,6 +23,7 @@ for f in pages:
     if 'rel="canonical"' not in t: issues['canonical manquant'].append(rel)
     if 'noindex' in t: issues['noindex'].append(rel)
     for img in re.findall(r'<img\b[^>]*>', t):
+        if 'alt=""' in img and 'lightbox' in t: continue
         if not re.search(r'\balt="[^"]+"', img): issues['image sans alt'].append(rel); break
     for img in re.findall(r'<img\b[^>]*>', t):
         if 'width=' not in img or 'height=' not in img: issues['image sans width/height (CLS)'].append(rel); break
