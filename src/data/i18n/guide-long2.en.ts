@@ -96,6 +96,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'plateau-horombe': {
     sections: [
+      { h: "Good to know about the Horombe", p: [
+        "The plateau sits at an average altitude of about 950 metres, along roughly 90 kilometres of the RN7 between Ihosy and Ranohira. The savannah is dotted with giant termite mounds, and you may spot harriers and marsh owls.",
+        "Ihosy, at the start of the plateau, is the historic capital of the Bara, semi-nomadic herders whose culture revolves around the zebu. It is also a crossroads, where the RN13 branches off to Fort-Dauphin.",
+      ]},
       { h: 'The Malagasy Wild West', p: [
         "After Ihosy, the RN7 runs straight across the Horombe plateau, a vast savannah of golden grass with no trees and hardly a village for dozens of kilometres. It's one of the most striking landscapes of the trip: a huge sky, zebu herds and, in the distance, the first Isalo ridges.",
         "We fill up in Ihosy, as there's nothing afterwards. I always stop for a photo in the middle of nowhere: a real moment of silence and space.",
@@ -124,6 +128,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   zombitse: {
     sections: [
+      { h: "A park for birdwatchers", p: [
+        "The park covers 36,308 hectares across three sites: the Zombitse forest, Isoky-Vohimena and Vohibasia. The Zombitse forest has been protected since 1962, and the whole became a national park in 2002.",
+        "It is the best place to see Appert's tetraka, a threatened little bird found almost nowhere else. Eight lemur species also live here, including Hubbard's sportive lemur, which is found only in this area.",
+      ]},
       { h: 'A transitional forest', p: [
         "Zombitse-Vohibasia National Park protects a rare forest at the transition between the dry forest of the West and the spiny forest of the South, right by the RN7. It's a major birdwatching site, with species found almost nowhere else.",
         "A one-hour walk with a guide is enough to see sifakas, sportive lemurs asleep in tree hollows and fine baobabs. It's the perfect break between Isalo and Tulear.",
@@ -172,6 +180,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
+      { h: "The village that invented octopus reserves", p: [
+        "In 2004, the fishers of Andavadoaka temporarily closed an octopus fishing area, with the NGO Blue Ventures, to let stocks recover. Catches rose sharply when it reopened, and this temporary closure model has since been replicated more than 300 times in Madagascar and beyond.",
+        "Andavadoaka then joined its neighbours to create Velondriake, Madagascar's first locally managed marine area. Velondriake means “to live with the sea” in the Vezo language.",
+      ]},
       { h: 'The end of the world', p: [
         "Andavadoaka is a remote Vezo village on the sand track between Tulear and Morombe. Turquoise lagoons, coral reefs, baobabs and hardly any tourists: it's one of the finest stops on the West coast. The village is known for community-run marine conservation.",
         "People come for the calm, diving and snorkelling, dugout trips and sunsets over the ocean.",

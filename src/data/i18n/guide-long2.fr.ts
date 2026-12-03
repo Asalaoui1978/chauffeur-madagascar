@@ -95,6 +95,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'plateau-horombe': {
     sections: [
+      { h: "Ce qu'il faut savoir sur l'Horombe", p: [
+        "Le plateau s'étend à environ 950 mètres d'altitude en moyenne, sur à peu près 90 kilomètres de RN7 entre Ihosy et Ranohira. La savane est ponctuée de termitières géantes, et l'on peut y croiser des busards et des hiboux des marais.",
+        "Ihosy, au début du plateau, est la capitale historique des Bara, un peuple de pasteurs semi-nomades dont la culture tourne autour du zébu. C'est aussi un carrefour : la RN13 y part vers Fort-Dauphin.",
+      ]},
       { h: 'Le far west malgache', p: [
         "Après Ihosy, la RN7 file tout droit à travers le plateau de l'Horombe, une immense savane d'herbes dorées sans un arbre ni presque un village sur des dizaines de kilomètres. C'est l'un des paysages les plus saisissants du voyage : un ciel immense, des troupeaux de zébus et, au loin, les premières crêtes de l'Isalo.",
         "On fait le plein à Ihosy, car il n'y a plus rien après. Je m'arrête toujours pour une photo au milieu de nulle part : c'est un vrai moment de silence et d'espace.",
@@ -123,6 +127,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   zombitse: {
     sections: [
+      { h: "Un parc pour les ornithologues", p: [
+        "Le parc couvre 36 308 hectares répartis sur trois sites : la forêt de Zombitse, Isoky-Vohimena et Vohibasia. La forêt de Zombitse est protégée depuis 1962, et l'ensemble est devenu parc national en 2002.",
+        "C'est le meilleur endroit pour voir le tétraka d'Appert, un petit oiseau menacé qui ne vit quasiment que dans cette forêt. Huit espèces de lémuriens y vivent aussi, dont le lépilémur de Hubbard, qu'on ne trouve qu'ici.",
+      ]},
       { h: 'Une forêt de transition', p: [
         "Le parc national de Zombitse-Vohibasia protège une forêt rare, à la transition entre la forêt sèche de l'Ouest et la forêt épineuse du Sud, juste au bord de la RN7. C'est un site majeur pour l'observation des oiseaux, avec des espèces que l'on ne voit presque nulle part ailleurs.",
         "Une marche d'une heure avec un guide suffit pour voir des propithèques, des lépilémurs endormis dans les creux des arbres et de beaux baobabs. C'est la pause idéale entre l'Isalo et Tuléar.",
@@ -171,6 +179,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
+      { h: "Le village qui a inventé les réserves de poulpes", p: [
+        "En 2004, les pêcheurs d'Andavadoaka ont fermé temporairement une zone de pêche au poulpe, avec l'ONG Blue Ventures, pour laisser la ressource se reconstituer. Les prises ont fortement augmenté à la réouverture, et ce modèle de fermeture temporaire a depuis été reproduit plus de 300 fois à Madagascar et ailleurs.",
+        "Andavadoaka s'est ensuite associé à ses voisins pour créer Velondriake, la première aire marine gérée localement de Madagascar. Velondriake veut dire « vivre avec la mer » en langue vezo.",
+      ]},
       { h: 'Le bout du monde', p: [
         "Andavadoaka est un village vezo isolé sur la piste de sable entre Tuléar et Morombe. Lagons turquoise, récifs coralliens, baobabs et presque pas de touristes : c'est l'une des plus belles étapes de la côte Ouest. Le village est connu pour ses actions de protection de la mer gérées par les communautés.",
         "On y vient pour le calme, la plongée et le snorkeling, les balades en pirogue et les couchers de soleil sur l'océan.",

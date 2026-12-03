@@ -96,6 +96,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   "plateau-horombe": {
     sections: [
+      { h: "Wissenswertes über das Horombe", p: [
+        "Das Plateau liegt im Schnitt auf etwa 950 Metern Höhe, auf rund 90 Kilometern der RN7 zwischen Ihosy und Ranohira. Die Savanne ist mit riesigen Termitenhügeln übersät, und man kann Weihen und Kurzohreulen sehen.",
+        "Ihosy am Beginn des Plateaus ist die historische Hauptstadt der Bara, halbnomadischer Hirten, deren Kultur sich um das Zebu dreht. Es ist auch ein Knotenpunkt: Hier zweigt die RN13 nach Fort-Dauphin ab.",
+      ]},
       { h: "Der Wilde Westen Madagaskars", p: [
         "Nach Ihosy verläuft die RN7 schnurgerade über das Horombe-Plateau, eine riesige Savanne aus goldenem Gras, ohne Bäume und auf Dutzenden Kilometern kaum mit Dörfern. Eine der eindrucksvollsten Landschaften der Reise: ein gewaltiger Himmel, Zebuherden und in der Ferne die ersten Grate des Isalo.",
         "Wir tanken in Ihosy, denn danach kommt nichts mehr. Ich halte immer für ein Foto mitten im Nirgendwo: ein echter Moment der Stille und Weite.",
@@ -124,6 +128,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   zombitse: {
     sections: [
+      { h: "Ein Park für Vogelbeobachter", p: [
+        "Der Park umfasst 36.308 Hektar auf drei Gebieten: den Wald von Zombitse, Isoky-Vohimena und Vohibasia. Der Wald von Zombitse ist seit 1962 geschützt, das Ganze wurde 2002 Nationalpark.",
+        "Hier sieht man am besten den Appert-Tetraka, einen bedrohten kleinen Vogel, den es fast nirgendwo sonst gibt. Außerdem leben hier acht Lemurenarten, darunter der Hubbard-Wieselmaki, der nur in dieser Gegend vorkommt.",
+      ]},
       { h: "Ein Übergangswald", p: [
         "Der Nationalpark Zombitse-Vohibasia schützt direkt an der RN7 einen seltenen Wald im Übergang zwischen dem Trockenwald des Westens und dem Dornenwald des Südens. Ein wichtiger Ort für Vogelbeobachtung, mit Arten, die es fast nirgendwo sonst gibt.",
         "Eine Stunde Spaziergang mit Guide genügt, um Sifakas, in Baumhöhlen schlafende Wieselmakis und schöne Baobabs zu sehen. Die perfekte Pause zwischen Isalo und Tulear.",
@@ -172,6 +180,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
+      { h: "Das Dorf, das die Oktopus-Schutzzonen erfand", p: [
+        "2004 schlossen die Fischer von Andavadoaka gemeinsam mit der Organisation Blue Ventures vorübergehend ein Fanggebiet für Oktopus, damit sich die Bestände erholen. Bei der Wiedereröffnung stiegen die Fänge stark an, und dieses Modell wurde seitdem über 300-mal in Madagaskar und anderswo übernommen.",
+        "Andavadoaka gründete danach mit seinen Nachbardörfern Velondriake, das erste lokal verwaltete Meeresschutzgebiet Madagaskars. Velondriake bedeutet in der Sprache der Vezo „mit dem Meer leben“.",
+      ]},
       { h: "Das Ende der Welt", p: [
         "Andavadoaka ist ein abgelegenes Vezo-Dorf an der Sandpiste zwischen Tulear und Morombe. Türkisfarbene Lagunen, Korallenriffe, Baobabs und kaum Touristen: eine der schönsten Etappen der Westküste. Das Dorf ist für seinen gemeinschaftlich verwalteten Meeresschutz bekannt.",
         "Man kommt wegen der Ruhe, zum Tauchen und Schnorcheln, für Einbaumfahrten und Sonnenuntergänge über dem Ozean.",

@@ -96,6 +96,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'plateau-horombe': {
     sections: [
+      { h: "Lo que hay que saber del Horombe", p: [
+        "La meseta está a unos 950 metros de altitud media, a lo largo de unos 90 kilómetros de la RN7 entre Ihosy y Ranohira. La sabana está salpicada de termiteros gigantes y se pueden ver aguiluchos y lechuzas campestres.",
+        "Ihosy, al principio de la meseta, es la capital histórica de los bara, pastores seminómadas cuya cultura gira en torno al cebú. También es un cruce: de aquí sale la RN13 hacia Fort-Dauphin.",
+      ]},
       { h: 'El salvaje oeste malgache', p: [
         'Después de Ihosy, la RN7 avanza en línea recta por la meseta de Horombe, una inmensa sabana de hierba dorada sin árboles y casi sin pueblos durante decenas de kilómetros. Es uno de los paisajes más impactantes del viaje: un cielo inmenso, rebaños de cebúes y, a lo lejos, las primeras crestas de Isalo.',
         'Llenamos el depósito en Ihosy, porque después no hay nada. Siempre paro para una foto en medio de la nada: un verdadero momento de silencio y espacio.',
@@ -124,6 +128,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   zombitse: {
     sections: [
+      { h: "Un parque para observar aves", p: [
+        "El parque abarca 36.308 hectáreas repartidas en tres sitios: el bosque de Zombitse, Isoky-Vohimena y Vohibasia. El bosque de Zombitse está protegido desde 1962 y el conjunto se convirtió en parque nacional en 2002.",
+        "Es el mejor lugar para ver el tetraka de Appert, un pajarito amenazado que casi no vive en ningún otro sitio. También viven aquí ocho especies de lémures, entre ellas el lepilémur de Hubbard, que solo se encuentra en esta zona.",
+      ]},
       { h: 'Un bosque de transición', p: [
         'El parque nacional de Zombitse-Vohibasia protege un bosque poco común, de transición entre el bosque seco del Oeste y el bosque espinoso del Sur, junto a la RN7. Es un lugar clave para la observación de aves, con especies que casi no se ven en ningún otro sitio.',
         'Una caminata de una hora con guía basta para ver sifakas, lémures saltadores dormidos en los huecos de los árboles y bonitos baobabs. Es la pausa ideal entre Isalo y Tulear.',
@@ -172,6 +180,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
+      { h: "El pueblo que inventó las reservas de pulpo", p: [
+        "En 2004, los pescadores de Andavadoaka cerraron temporalmente una zona de pesca de pulpo, con la ONG Blue Ventures, para que el recurso se recuperara. Al reabrirla, las capturas aumentaron mucho, y este modelo de cierre temporal se ha reproducido desde entonces más de 300 veces en Madagascar y otros lugares.",
+        "Andavadoaka se unió después a sus vecinos para crear Velondriake, la primera área marina gestionada localmente de Madagascar. Velondriake significa «vivir con el mar» en lengua vezo.",
+      ]},
       { h: 'El fin del mundo', p: [
         'Andavadoaka es un pueblo vezo aislado en la pista de arena entre Tulear y Morombe. Lagunas turquesa, arrecifes de coral, baobabs y casi ningún turista: es una de las etapas más bonitas de la costa Oeste. El pueblo es conocido por la protección del mar gestionada por las comunidades.',
         'Se viene por la calma, el buceo y el snorkel, los paseos en piragua y las puestas de sol sobre el océano.',

@@ -96,6 +96,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'plateau-horombe': {
     sections: [
+      { h: "Da sapere sull'Horombe", p: [
+        "L'altopiano si trova in media a circa 950 metri di altitudine, lungo circa 90 chilometri di RN7 tra Ihosy e Ranohira. La savana è punteggiata di termitai giganti e si possono vedere albanelle e gufi di palude.",
+        "Ihosy, all'inizio dell'altopiano, è la capitale storica dei Bara, pastori seminomadi la cui cultura ruota attorno allo zebù. È anche un incrocio: da qui parte la RN13 verso Fort-Dauphin.",
+      ]},
       { h: 'Il far west malgascio', p: [
         "Dopo Ihosy la RN7 corre dritta attraverso l'altopiano dell'Horombe, un'immensa savana di erba dorata senza alberi e quasi senza villaggi per decine di chilometri. È uno dei paesaggi più impressionanti del viaggio: un cielo immenso, mandrie di zebù e, in lontananza, le prime creste dell'Isalo.",
         "Si fa il pieno a Ihosy, perché dopo non c'è più niente. Mi fermo sempre per una foto in mezzo al nulla: un vero momento di silenzio e di spazio.",
@@ -124,6 +128,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   zombitse: {
     sections: [
+      { h: "Un parco per gli ornitologi", p: [
+        "Il parco copre 36.308 ettari su tre siti: la foresta di Zombitse, Isoky-Vohimena e Vohibasia. La foresta di Zombitse è protetta dal 1962, e l'insieme è diventato parco nazionale nel 2002.",
+        "È il posto migliore per vedere il tetraka di Appert, un piccolo uccello minacciato che non vive quasi da nessun'altra parte. Ci vivono anche otto specie di lemuri, tra cui il lepilemure di Hubbard, presente solo in questa zona.",
+      ]},
       { h: 'Una foresta di transizione', p: [
         "Il parco nazionale di Zombitse-Vohibasia protegge una foresta rara, di transizione tra la foresta secca dell'Ovest e la foresta spinosa del Sud, proprio accanto alla RN7. È un sito importante per il birdwatching, con specie che non si vedono quasi da nessun'altra parte.",
         "Una camminata di un'ora con una guida basta per vedere sifaka, lepilemuri addormentati nelle cavità degli alberi e bei baobab. È la pausa ideale tra l'Isalo e Tulear.",
@@ -172,6 +180,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
+      { h: "Il villaggio che ha inventato le riserve di polpi", p: [
+        "Nel 2004 i pescatori di Andavadoaka hanno chiuso temporaneamente una zona di pesca del polpo, con la ONG Blue Ventures, per lasciar ricostituire la risorsa. Alla riapertura le catture sono aumentate molto, e questo modello è stato poi replicato più di 300 volte in Madagascar e altrove.",
+        "Andavadoaka si è poi unito ai villaggi vicini per creare Velondriake, la prima area marina gestita localmente del Madagascar. Velondriake significa «vivere con il mare» in lingua vezo.",
+      ]},
       { h: 'La fine del mondo', p: [
         "Andavadoaka è un villaggio vezo isolato sulla pista di sabbia tra Tulear e Morombe. Lagune turchesi, barriere coralline, baobab e quasi nessun turista: è una delle tappe più belle della costa Ovest. Il villaggio è noto per la tutela del mare gestita dalle comunità.",
         "Ci si viene per la calma, le immersioni e lo snorkeling, le uscite in piroga e i tramonti sull'oceano.",
