@@ -114,6 +114,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ilakaka: {
     sections: [
+      { h: "Da 40 abitanti a città del boom", p: [
+        "All'inizio degli anni '90 la zona contava solo una quarantina di abitanti. Nel 1998 nella valle del fiume Ilakaka fu scoperto uno dei più grandi giacimenti alluvionali di zaffiri conosciuti al mondo, e la popolazione salì a quasi 60.000 persone nel 2005.",
+        "Oggi estrazione e commercio sono molto rallentati, ma la strada principale fiancheggiata dai banchi dei commercianti racconta ancora quella corsa alle pietre.",
+      ]},
       { h: 'La città degli zaffiri', p: [
         "Ilakaka quasi non esisteva prima del 1998. La scoperta di zaffiri nel fiume ha scatenato una corsa: decine di migliaia di cercatori sono arrivati da tutto il paese e dall'estero, ed è nata una città lungo la RN7, con i banchi degli acquirenti e le insegne colorate.",
         "Si attraversa Ilakaka tra l'Isalo e Tulear. Ci si può fermare per vedere i pozzi dei minatori e l'atmosfera unica, ma diffidate delle pietre vendute per strada: senza certificato, meglio lasciar perdere.",
@@ -201,6 +205,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   morombe: {
     sections: [
+      { h: "Terra dei Vezo e dei giganti", p: [
+        "Morombe è una città di pescatori vezo. Segna anche il limite dell'areale del baobab di Grandidier, la specie del Viale dei Baobab, che cresce tra il lago Ihotry, vicino a Morombe, e il Menabe.",
+        "Nel villaggio di Belintsaka, a 23 km da Morombe, si trova un baobab considerato tra i più grandi al mondo, con una circonferenza di quasi 28 metri. Posso organizzare la deviazione se la pista lo permette.",
+      ]},
       { h: 'Tappa prima del Mangoky', p: [
         "Morombe è l'ultima vera città prima della grande traversata verso nord. Piccola città costiera con i suoi dhow e il lungomare, permette di rifornirsi e riposarsi tra due giornate di pista.",
         "Subito dopo bisogna attraversare il Mangoky, uno dei fiumi più grandi dell'isola. La traversata dipende dal livello dell'acqua e dalla stagione: verifico sempre il giorno prima con i traghettatori. Intorno alla città, belle foreste di baobab meritano una sosta.",
@@ -215,6 +223,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'belo-sur-tsiribihina': {
     sections: [
+      { h: "Culla del regno sakalava del Menabe", p: [
+        "Belo-sur-Tsiribihina fu la culla del regno sakalava del Menabe. La città ospita il Fitampoha, il bagno delle reliquie reali: le reliquie degli antichi re sakalava, i «dady», vengono immerse nelle acque della Tsiribihina.",
+        "La cerimonia dura una settimana e riunisce migliaia di persone. L'ultima edizione si è svolta dal 20 al 28 agosto 2026. Se il vostro viaggio coincide con una prossima edizione, ve lo segnalerò.",
+      ]},
       { h: 'Il passaggio del fiume', p: [
         "Belo-sur-Tsiribihina è la tappa obbligata sulla strada degli Tsingy. Qui il 4x4 sale su un traghetto per attraversare l'ampio fiume Tsiribihina tra le piroghe: un momento d'avventura che resta impresso a tutti.",
         "È anche il punto d'arrivo delle discese del fiume in piroga o chiatta da Miandrivazo, un altro modo originale di raggiungere l'Ovest. Il traghetto ha i suoi orari e i suoi capricci: teniamo margine e pranziamo al villaggio.",
@@ -229,6 +241,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   mananjary: {
     sections: [
+      { h: "La terra degli Antambahoaka", p: [
+        "Mananjary è la città principale degli Antambahoaka, uno dei gruppi etnici più piccoli del Madagascar. Circa ogni sette anni i loro clan si riuniscono qui per il Sambatra, una grande festa di circoncisione collettiva il cui nome evoca la gioia.",
+        "La città si trova all'incrocio della RN25 che sale verso Ranomafana e la RN7, della RN11 verso Nosy Varika a nord e della RN12 verso Manakara a sud.",
+      ]},
       { h: 'La costa Est e il canale', p: [
         "Mananjary è una città della costa Est, sull'oceano Indiano e sul canale delle Pangalanes. È la terra degli Antambahoaka, famosa per il Sambatra, una grande cerimonia collettiva di circoncisione che si tiene circa ogni sette anni e riunisce migliaia di persone.",
         "Ci si arriva scendendo da Ranomafana per la strada dell'Est. La città offre belle passeggiate lungo la spiaggia (il bagno è spesso pericoloso per le correnti) e sul canale in piroga.",
@@ -308,6 +324,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   antsohihy: {
     sections: [
+      { h: "Capitale della regione Sofia", p: [
+        "Antsohihy è la capitale della regione Sofia. La città è attraversata dal fiume Loza e si trova all'incrocio tra la RN6 e la RN32 verso Bealanana.",
+        "La regione Sofia ha la maggiore concentrazione di mangrovie del Madagascar, circa 450 km² in totale. Il Loza raggiunge il mare attraverso un lungo estuario costeggiato da villaggi di pescatori.",
+      ]},
       { h: 'Una tappa sulla RN6', p: [
         "Antsohihy è una piccola città in fondo a una baia, sulla RN6 verso nord. È una tappa di transito sulla strada per Nosy Be, utile per spezzare un lungo tragitto e riposarsi.",
         "La strada intorno ad Antsohihy può essere molto dissestata secondo gli anni: è qui che il 4x4 e l'esperienza dell'autista fanno la differenza. Si parte presto per viaggiare di giorno.",
@@ -322,6 +342,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ambanja: {
     sections: [
+      { h: "Il cacao fine del Sambirano", p: [
+        "Il distretto di Ambanja è il primo produttore di cacao del Madagascar, grazie alla valle del Sambirano. Il fiume scende dalle pendici del massiccio dello Tsaratanana, e clima e suolo della valle danno al cacao i suoi aromi particolari.",
+        "Introdotto verso il 1900, questo cacao è classificato «cacao fine» e ricercato dai cioccolatieri di tutto il mondo. La filiera cerca oggi di proteggerlo con un'Indicazione geografica.",
+      ]},
       { h: 'La valle del cacao', p: [
         "Ambanja è la porta della valle del Sambirano, dove crescono alcuni dei migliori cacao del mondo, oltre a vaniglia, pepe e ylang-ylang. Visitare una piantagione, vedere i frutti sugli alberi e assaggiare le fave fermentate è una bella scoperta prima di arrivare a Nosy Be.",
         "A pochi chilometri, il porto di Ankify è il punto d'imbarco per Nosy Be. Ci si può anche dormire davanti al mare, con vista sulle isole.",

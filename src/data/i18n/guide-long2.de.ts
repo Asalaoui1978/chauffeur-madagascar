@@ -114,6 +114,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ilakaka: {
     sections: [
+      { h: "Von 40 Einwohnern zur Goldgräberstadt", p: [
+        "Anfang der 1990er-Jahre lebten hier nur etwa vierzig Menschen. 1998 wurde im Tal des Flusses Ilakaka eines der größten bekannten alluvialen Saphirvorkommen der Welt entdeckt, und bis 2005 stieg die Bevölkerung auf fast 60.000.",
+        "Abbau und Handel sind seither stark zurückgegangen, doch die Hauptstraße mit ihren Händlertheken erzählt noch immer vom Edelsteinrausch.",
+      ]},
       { h: "Die Saphirstadt", p: [
         "Ilakaka gab es vor 1998 kaum. Die Entdeckung von Saphiren im Fluss löste einen Ansturm aus: Zehntausende Schürfer kamen aus dem ganzen Land und aus dem Ausland, und entlang der RN7 entstand eine Goldgräberstadt mit Händlertheken und bunten Schildern.",
         "Man kommt zwischen Isalo und Tulear durch Ilakaka. Man kann halten, um die Gruben der Schürfer und die einzigartige Atmosphäre zu sehen, aber Vorsicht bei Steinen, die auf der Straße verkauft werden: ohne Zertifikat lieber nicht.",
@@ -201,6 +205,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   morombe: {
     sections: [
+      { h: "Land der Vezo und der Riesen", p: [
+        "Morombe ist eine Fischerstadt der Vezo. Hier endet auch das Verbreitungsgebiet des Grandidier-Baobabs, der Art der Baobab-Allee, der zwischen dem Ihotry-See bei Morombe und dem Menabe wächst.",
+        "Im Dorf Belintsaka, 23 km von Morombe, steht ein Baobab, der als einer der größten der Welt gilt, mit fast 28 Metern Umfang. Wenn die Piste es erlaubt, organisiere ich den Abstecher.",
+      ]},
       { h: "Ein Halt vor dem Mangoky", p: [
         "Morombe ist die letzte richtige Stadt vor der großen Durchquerung nach Norden. Eine kleine Küstenstadt mit Daus und Uferpromenade, wo man zwischen zwei Pistentagen Vorräte auffüllt und sich ausruht.",
         "Gleich danach muss man den Mangoky überqueren, einen der größten Flüsse der Insel. Die Überquerung hängt von Wasserstand und Saison ab: Ich frage am Vortag immer bei den Fährleuten nach. Rund um die Stadt lohnen schöne Baobabwälder einen Halt.",
@@ -215,6 +223,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   "belo-sur-tsiribihina": {
     sections: [
+      { h: "Wiege des Sakalava-Königreichs Menabe", p: [
+        "Belo-sur-Tsiribihina war die Wiege des Sakalava-Königreichs Menabe. Hier findet das Fitampoha statt, das Bad der königlichen Reliquien: Die Reliquien der alten Sakalava-Könige, die „Dady“, werden im Wasser der Tsiribihina gebadet.",
+        "Die Zeremonie dauert eine Woche und zieht Tausende Menschen an. Die letzte Ausgabe fand vom 20. bis 28. August 2026 statt. Fällt Ihre Reise auf eine künftige Ausgabe, sage ich Ihnen Bescheid.",
+      ]},
       { h: "Die Flussüberquerung", p: [
         "Belo-sur-Tsiribihina ist der unumgängliche Halt auf dem Weg zu den Tsingy. Hier fährt der 4x4 auf eine Fähre, um zwischen den Einbäumen den breiten Fluss Tsiribihina zu überqueren: ein Moment Abenteuer, an den sich jeder Reisende erinnert.",
         "Hier kommen auch die Flussfahrten im Einbaum oder Lastkahn ab Miandrivazo an, eine andere originelle Art, den Westen zu erreichen. Die Fähre hat ihren Fahrplan und ihre Launen: Wir planen Puffer ein und essen im Dorf zu Mittag.",
@@ -229,6 +241,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   mananjary: {
     sections: [
+      { h: "Land der Antambahoaka", p: [
+        "Mananjary ist die wichtigste Stadt der Antambahoaka, einer der kleinsten Volksgruppen Madagaskars. Etwa alle sieben Jahre versammeln sich ihre Clans hier zum Sambatra, einem großen kollektiven Beschneidungsfest, dessen Name Freude bedeutet.",
+        "Die Stadt liegt am Knotenpunkt der RN25 hinauf nach Ranomafana und zur RN7, der RN11 nach Norden Richtung Nosy Varika und der RN12 nach Süden Richtung Manakara.",
+      ]},
       { h: "Die Ostküste und der Kanal", p: [
         "Mananjary ist eine Stadt an der Ostküste, am Indischen Ozean und am Pangalanes-Kanal. Hier ist das Land der Antambahoaka, bekannt für das Sambatra, eine große kollektive Beschneidungszeremonie, die etwa alle sieben Jahre stattfindet und Tausende Menschen zusammenbringt.",
         "Man kommt über die Straße nach Osten von Ranomafana herunter. Die Stadt bietet schöne Spaziergänge am Strand (Baden ist wegen der Strömungen oft gefährlich) und auf dem Kanal im Einbaum.",
@@ -308,6 +324,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   antsohihy: {
     sections: [
+      { h: "Hauptstadt der Region Sofia", p: [
+        "Antsohihy ist die Hauptstadt der Region Sofia. Der Fluss Loza fließt durch die Stadt, die am Kreuzungspunkt der RN6 und der RN32 nach Bealanana liegt.",
+        "Die Region Sofia hat die größte Mangrovendichte Madagaskars, insgesamt etwa 450 km². Die Loza erreicht das Meer über eine lange Mündung mit Fischerdörfern.",
+      ]},
       { h: "Ein Halt an der RN6", p: [
         "Antsohihy ist eine kleine Stadt am Ende einer Bucht, an der RN6 Richtung Norden. Ein Durchgangshalt auf dem Weg nach Nosy Be, nützlich, um eine lange Fahrt zu unterbrechen und sich auszuruhen.",
         "Die Straße rund um Antsohihy kann je nach Jahr sehr schlecht sein: Hier machen der 4x4 und die Erfahrung des Fahrers den Unterschied. Wir fahren früh los, um bei Tageslicht zu fahren.",
@@ -322,6 +342,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ambanja: {
     sections: [
+      { h: "Der Edelkakao des Sambirano", p: [
+        "Der Bezirk Ambanja ist dank des Sambirano-Tals der größte Kakaoproduzent Madagaskars. Der Fluss kommt aus den Ausläufern des Tsaratanana-Massivs, und Klima und Boden des Tals geben dem Kakao sein besonderes Aroma.",
+        "Der um 1900 eingeführte Kakao gilt als Edelkakao und ist bei Chocolatiers weltweit gefragt. Die Branche arbeitet heute daran, ihn mit einer geografischen Angabe zu schützen.",
+      ]},
       { h: "Das Kakaotal", p: [
         "Ambanja ist das Tor zum Sambirano-Tal, wo einer der besten Kakaos der Welt wächst, dazu Vanille, Pfeffer und Ylang-Ylang. Eine Plantage zu besuchen, die Schoten an den Bäumen zu sehen und die fermentierten Bohnen zu probieren, ist eine schöne Entdeckung, bevor man Nosy Be erreicht.",
         "Einige Kilometer entfernt ist der Hafen von Ankify der Ablegeort nach Nosy Be. Man kann dort auch mit Blick auf das Meer und die Inseln übernachten.",

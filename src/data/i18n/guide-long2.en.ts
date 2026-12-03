@@ -114,6 +114,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ilakaka: {
     sections: [
+      { h: "From 40 residents to a boomtown", p: [
+        "In the early 1990s the area had only about forty residents. In 1998 one of the world's largest known alluvial sapphire deposits was found in the Ilakaka river valley, and the population soared to nearly 60,000 by 2005.",
+        "Mining and trading have slowed down a lot since, but the main street lined with dealers' counters still tells the story of the gem rush.",
+      ]},
       { h: 'The sapphire town', p: [
         "Ilakaka barely existed before 1998. The discovery of sapphires in the river triggered a rush: tens of thousands of prospectors came from all over the country and abroad, and a boomtown grew up along the RN7, with dealers' counters and colourful signs.",
         "You pass through Ilakaka between Isalo and Tulear. You can stop to see the miners' pits and the town's unique atmosphere, but beware of stones sold in the street: without a certificate, better not.",
@@ -201,6 +205,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   morombe: {
     sections: [
+      { h: "Land of the Vezo and the giants", p: [
+        "Morombe is a Vezo fishing town. It also marks the edge of the range of Grandidier's baobab, the species of the Avenue of the Baobabs, which grows between Lake Ihotry, near Morombe, and the Menabe.",
+        "In the village of Belintsaka, 23 km from Morombe, stands a baobab said to be among the largest in the world, with a circumference of almost 28 metres. I can arrange the detour if the track allows.",
+      ]},
       { h: 'A stop before the Mangoky', p: [
         "Morombe is the last real town before the big crossing north. A small coastal town with dhows and a seafront, it's a place to restock and rest between two days on the track.",
         "Just after it you must cross the Mangoky, one of the island's largest rivers. The crossing depends on water levels and the season: I always check with the ferrymen the day before. Around town, fine baobab forests are worth a stop.",
@@ -215,6 +223,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   'belo-sur-tsiribihina': {
     sections: [
+      { h: "Cradle of the Sakalava kingdom of Menabe", p: [
+        "Belo-sur-Tsiribihina was the cradle of the Sakalava kingdom of Menabe. The town hosts the Fitampoha, the bathing of the royal relics: the relics of the ancient Sakalava kings, the “dady”, are bathed in the waters of the Tsiribihina.",
+        "The ceremony lasts a week and draws thousands of people. The latest edition took place from 20 to 28 August 2026. If your trip coincides with a future edition, I will let you know.",
+      ]},
       { h: 'Crossing the river', p: [
         "Belo-sur-Tsiribihina is the unavoidable stop on the way to the Tsingy. Here the 4x4 boards a ferry to cross the wide Tsiribihina river among the dugouts: a moment of adventure every traveller remembers.",
         "It's also the arrival point of river descents by dugout or barge from Miandrivazo, another original way to reach the West. The ferry has its timetable and its moods: we keep a margin and have lunch in the village.",
@@ -229,6 +241,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   mananjary: {
     sections: [
+      { h: "Land of the Antambahoaka", p: [
+        "Mananjary is the main town of the Antambahoaka, one of the smallest ethnic groups in Madagascar. Roughly every seven years their clans gather here for the Sambatra, a great collective circumcision festival whose name evokes joy.",
+        "The town sits at the crossroads of the RN25 up to Ranomafana and the RN7, the RN11 north to Nosy Varika and the RN12 south to Manakara.",
+      ]},
       { h: 'The East coast and the canal', p: [
         "Mananjary is an East coast town on the Indian Ocean and the Pangalanes canal. It's Antambahoaka country, famous for the Sambatra, a great collective circumcision ceremony held about every seven years that brings together thousands of people.",
         "You get here by driving down from Ranomafana on the eastern road. The town offers nice walks along the beach (swimming is often dangerous because of currents) and on the canal by dugout.",
@@ -308,6 +324,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   antsohihy: {
     sections: [
+      { h: "Capital of the Sofia region", p: [
+        "Antsohihy is the capital of the Sofia region. The Loza river runs through the town, which sits at the junction of the RN6 and the RN32 to Bealanana.",
+        "The Sofia region has the largest concentration of mangroves in Madagascar, about 450 km² in total. The Loza reaches the sea through a long estuary lined with fishing villages.",
+      ]},
       { h: 'A stop on the RN6', p: [
         "Antsohihy is a small town at the head of a bay, on the RN6 heading north. It's a transit stop on the way to Nosy Be, useful to break a long drive and rest.",
         "The road around Antsohihy can be very rough depending on the year: this is where the 4x4 and the driver's experience make the difference. We leave early to drive in daylight.",
@@ -322,6 +342,10 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   ambanja: {
     sections: [
+      { h: "The fine cocoa of the Sambirano", p: [
+        "Ambanja district is Madagascar's leading cocoa producer, thanks to the Sambirano valley. The river comes down from the foothills of the Tsaratanana massif, and the valley's climate and soil give the cocoa its distinctive flavours.",
+        "Introduced around 1900, this cocoa is classed as “fine flavour” and sought after by chocolate makers worldwide. The sector is now working to protect it with a Geographical Indication.",
+      ]},
       { h: 'The cocoa valley', p: [
         "Ambanja is the gateway to the Sambirano valley, where some of the world's finest cocoa grows, along with vanilla, pepper and ylang-ylang. Visiting a plantation, seeing the pods on the trees and tasting the fermented beans is a lovely discovery before reaching Nosy Be.",
         "A few kilometres away, the port of Ankify is the boarding point for Nosy Be. You can also stay there facing the sea, with views of the islands.",
