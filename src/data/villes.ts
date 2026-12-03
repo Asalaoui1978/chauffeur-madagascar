@@ -64,7 +64,7 @@ export const villes: Ville[] = [
       de: {
         name: "Antananarivo",
         title: "Privatfahrer in Antananarivo (Tana) – Auto und 4x4 mit Fahrer",
-        description: "Englischsprachiger Privatfahrer in Antananarivo: Abholung am Flughafen, Stadtrundfahrten in Tana, Ausflüge und Start der Rundreisen RN7, Südosten und Nosy Be mit Tripack.",
+        description: "Englischsprachiger Privatfahrer in Antananarivo: Flughafentransfer, Stadtrundfahrt in Tana, Ausflüge und Start der Rundreisen RN7, Südosten und Nosy Be.",
         h1: "Privatfahrer in Antananarivo",
         intro: [
           "Tana ist die Basis von Tripack. Fast alle Rundreisen beginnen hier: die RN7 nach Süden, die Straße in den Südosten zu den Pangalanes und die Nordroute nach Nosy Be.",
@@ -169,7 +169,7 @@ export const villes: Ville[] = [
       it: {
         name: 'Aeroporto di Ivato',
         title: "Trasferimento dall'aeroporto di Ivato (Tana) con autista privato",
-        description: "Trasferimento privato dall'aeroporto internazionale di Ivato ad Antananarivo: accoglienza all'uscita, aiuto con i bagagli, tragitto verso l'hotel o partenza diretta per il circuito.",
+        description: "Trasferimento privato dall'aeroporto di Ivato (Tana): accoglienza all'uscita, aiuto con i bagagli, tragitto verso l'hotel o partenza diretta per il circuito.",
         h1: "Trasferimento dall'aeroporto di Ivato",
         intro: [
           "Dopo un lungo volo, l'ultima cosa che si desidera è contrattare un taxi. Tripack vi aspetta all'uscita dell'aeroporto internazionale di Ivato con un cartello con il vostro nome.",
@@ -185,7 +185,7 @@ export const villes: Ville[] = [
       es: {
         name: 'Aeropuerto de Ivato',
         title: 'Traslado desde el aeropuerto de Ivato (Tana) con chófer privado',
-        description: 'Traslado privado desde el aeropuerto internacional de Ivato en Antananarivo: recibimiento a la salida, ayuda con el equipaje, trayecto al hotel o salida directa al circuito.',
+        description: 'Traslado privado desde el aeropuerto de Ivato (Tana): recibimiento a la salida, ayuda con el equipaje, trayecto al hotel o salida directa al circuito.',
         h1: 'Traslado desde el aeropuerto de Ivato',
         intro: [
           'Después de un vuelo largo, lo último que apetece es regatear un taxi. Tripack le espera a la salida del aeropuerto internacional de Ivato con un cartel con su nombre.',
@@ -363,7 +363,7 @@ export const villes: Ville[] = [
       es: {
         name: 'Morondava',
         title: 'Chófer en Morondava: Avenida de los Baobabs, Kirindy y Tsingy en 4x4',
-        description: 'Chófer y 4x4 en Morondava: Avenida de los Baobabs, bosque de Kirindy, Belo-sur-Mer y Tsingy de Bemaraha. Circuitos de 2 a 6 días o el gran circuito de la costa Oeste.',
+        description: 'Chófer y 4x4 en Morondava: Avenida de los Baobabs, Kirindy, Belo-sur-Mer y Tsingy de Bemaraha. Circuitos de 2 a 6 días o el gran circuito de la costa Oeste.',
         h1: 'Chófer y 4x4 en Morondava',
         intro: [
           'Morondava es el punto de partida de las mejores excursiones del Oeste: la Avenida de los Baobabs al atardecer, el bosque de Kirindy y su fosa, y sobre todo los Tsingy de Bemaraha, a los que solo se llega en 4x4.',

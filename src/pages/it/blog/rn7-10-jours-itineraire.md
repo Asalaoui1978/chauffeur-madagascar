@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/Article.astro
 title: "La RN7 in 10 giorni: l'itinerario ideale da Tana a Tulear con autista"
-description: "Il miglior itinerario per percorrere la RN7 in 10 giorni: tappe, tempi di guida, parchi nazionali da non perdere e consigli di un autista che fa questa strada da 20 anni."
+description: "La RN7 in 10 giorni: tappe, tempi di guida, parchi nazionali da non perdere e consigli di un autista che fa questa strada da 20 anni."
 date: "2026-11-12"
 photo: "isalo"
 keywords: ["RN7 Madagascar itinerario", "RN7 10 giorni", "Tana Tulear in auto", "circuito RN7 con autista"]

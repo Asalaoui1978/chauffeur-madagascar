@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "La RN7 en 10 jours : l'itinéraire idéal de Tana à Tuléar avec chauffeur"
-description: "Le meilleur itinéraire pour descendre la RN7 en 10 jours : étapes, temps de route, parcs nationaux à ne pas manquer et conseils d'un chauffeur qui fait la route depuis 20 ans."
+description: "La RN7 en 10 jours : étapes, temps de route, parcs nationaux à ne pas manquer et conseils d'un chauffeur qui fait la route depuis 20 ans."
 date: "2026-11-12"
 photo: "isalo"
 keywords: ["RN7 Madagascar itinéraire", "RN7 10 jours", "Tana Tuléar en voiture", "circuit RN7 chauffeur"]

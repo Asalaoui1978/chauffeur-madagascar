@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/Article.astro
 title: "Die RN7 in 10 Tagen: die ideale Route von Tana nach Tulear mit Fahrer"
-description: "Die beste Route, um die RN7 in 10 Tagen zu fahren: Etappen, Fahrzeiten, Nationalparks, die man nicht verpassen sollte, und Tipps eines Fahrers, der diese Straße seit 20 Jahren fährt."
+description: "Die RN7 in 10 Tagen: Etappen, Fahrzeiten, Nationalparks und Tipps eines Fahrers, der diese Straße seit 20 Jahren fährt."
 date: "2026-11-12"
 photo: "isalo"
 keywords: ["RN7 Madagaskar Route", "RN7 10 Tage", "Tana Tulear mit dem Auto", "RN7 Rundreise mit Fahrer"]

@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/Article.astro
 title: "The RN7 in 10 days: the ideal itinerary from Tana to Tulear with a driver"
-description: "The best itinerary to drive down the RN7 in 10 days: stops, driving times, national parks not to miss and tips from a driver who has been doing this road for 20 years."
+description: "The RN7 in 10 days: stops, driving times, national parks not to miss and tips from a driver who has been doing this road for 20 years."
 date: "2026-11-12"
 photo: "isalo"
 keywords: ["RN7 Madagascar itinerary", "RN7 10 days", "Tana to Tulear by car", "RN7 tour with driver"]

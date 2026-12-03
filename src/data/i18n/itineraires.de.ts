@@ -4,7 +4,7 @@ export const itin: Record<string, ItinText> = {
   "rn7-tana-tulear": {
     title: "Die Südroute: die RN7 von Tana nach Tulear",
     short: "RN7: Tana → Tulear",
-    description: "Roadtrip auf der RN7 mit Privatfahrer von Tana nach Tulear: Antsirabe, Ambositra, Ranomafana, Fianarantsoa, Isalo … Route Tag für Tag, die Straße und die Tipps von Tripack.",
+    description: "Roadtrip auf der RN7 mit Privatfahrer von Tana nach Tulear: Antsirabe, Ranomafana, Fianarantsoa, Isalo … Route Tag für Tag und die Tipps von Tripack.",
     distance: "etwa 950 km", duree: "9 bis 12 Tage empfohlen (2 bis 3 Tage ohne Halt)", saison: "Ganzjährig (Asphaltstraße), am besten von April bis November", vehicule: "Auto oder 4x4",
     intro: [
       "Die RN7 ist die legendäre Straße Madagaskars. Auf knapp tausend Kilometern durchquert sie fast alle Landschaften der Insel: die Reisterrassen des Hochlands, tropischen Regenwald, die endlosen Savannen des Südens, die Schluchten des Isalo, dann den Dornenwald und das türkisfarbene Meer der Straße von Mosambik.",

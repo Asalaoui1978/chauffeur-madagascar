@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/Article.astro
 title: "Was kostet ein Fahrer in Madagaskar? Preise und Leistungen"
-description: "Preis für ein Auto oder einen 4x4 mit Fahrer in Madagaskar, was (nicht) enthalten ist, Kraftstoff, Fallen, die man vermeiden sollte, und wie man ein klares Angebot bekommt."
+description: "Preis für ein Auto oder einen 4x4 mit Fahrer in Madagaskar: was enthalten ist, Kraftstoff, Fallen und wie man ein klares Angebot bekommt."
 date: "2026-11-12"
 photo: "threepac-4x4"
 keywords: ["Fahrer Madagaskar Preis", "Mietwagen mit Fahrer Madagaskar", "4x4 mit Fahrer Madagaskar Kosten"]
