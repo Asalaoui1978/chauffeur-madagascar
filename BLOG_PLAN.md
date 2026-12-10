@@ -20,7 +20,7 @@ Règles d'écriture (pour chaque article) :
 |---|------|--------|-------|-------------------|-------|---------------------|
 | 1 | nov. 2026 | publié | Combien coûte un chauffeur à Madagascar ? Prix et ce qui est inclus | prix chauffeur Madagascar | threepac-4x4 | /contact/, /itineraires/ |
 | 2 | nov. 2026 | publié | La RN7 en 10 jours : l'itinéraire idéal de Tana à Tuléar avec chauffeur | RN7 itinéraire 10 jours | isalo | /itineraires/rn7-tana-tulear/ |
-| 3 | déc. 2026 | prêt (drafts/blog/) | Anakao : le village vezo où finir la RN7 en beauté | Anakao | anakao | /guide/anakao/, /guide/ifaty/, /chauffeur/tulear/, /itineraires/rn7-tana-tulear/ |
+| 3 | déc. 2026 | publié | Anakao : le village vezo où finir la RN7 en beauté | Anakao | anakao | /guide/anakao/, /guide/ifaty/, /chauffeur/tulear/, /itineraires/rn7-tana-tulear/ |
 | 4 | janv. 2027 | à publier | Quand partir à Madagascar ? Le climat mois par mois, région par région | quand partir à Madagascar | coucher-soleil | /infos-pratiques/, les 4 itinéraires |
 | 5 | févr. 2027 | à publier | Tsingy de Bemaraha : comment y aller, quand, et combien de jours prévoir | Tsingy de Bemaraha accès | tsingy-de-bemaraha | /guide/tsingy-de-bemaraha/, /itineraires/cote-ouest-tsingy/ |
 | 6 | mars 2027 | à publier | Louer une voiture seul ou avec chauffeur à Madagascar : que choisir ? | location voiture Madagascar sans chauffeur | piste-rouge | /contact/, /infos-pratiques/ |
