@@ -1,0 +1,32 @@
+name: screenshots
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install && npm run build
+      - run: npx -y playwright@1.49.0 install --with-deps chromium firefox >/dev/null
+      - run: |
+          npx -y http-server dist -p 8080 -s &
+          sleep 3
+          cat > shot.mjs <<'J'
+          import { chromium, firefox } from 'playwright';
+          for (const [name, bt] of [['chromium', chromium], ['firefox', firefox]]) {
+            const b = await bt.launch(); const p = await b.newPage({ viewport: { width: 1600, height: 1000 } });
+            for (const path of ['/', '/itineraires/']) {
+              await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
+              await p.waitForTimeout(3500);
+              await p.screenshot({ path: `shots/${name}${path.replace(/\//g, '_')}.png`, fullPage: true });
+            }
+            await b.close();
+          }
+          J
+          mkdir -p shots && cp shot.mjs /tmp/ && npm i --no-save playwright@1.49.0 >/dev/null && node shot.mjs
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan screenshots && git rm -rfq . && git add shots && git commit -qm shots && git push -f origin screenshots
