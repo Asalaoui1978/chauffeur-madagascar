@@ -12,7 +12,8 @@ const alt = altFor(photoKey, parseUrl(Astro.url).lang);
 {p ? (
   <figure class="photo">
     <img src={photoUrl(p, width)} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" onerror="this.style.display='none'" />
-    {credit && p.author && <figcaption>Photo : {photoPage(p) ? <a href={photoPage(p)} target="_blank" rel="noopener">{p.author}</a> : p.author}, CC / Wikimedia</figcaption>}
+    {/* Crédit en texte simple : un lien ici serait imbriqué dans les cartes cliquables (<a> dans <a>), ce qui casse la mise en page. Les liens vers les sources sont sur la page Crédits. */}
+    {credit && p.author && <figcaption>Photo : {p.author}{photoPage(p) ? ', CC / Wikimedia' : ''}</figcaption>}
   </figure>
 ) : (
   <span>{label}</span>
