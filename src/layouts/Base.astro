@@ -66,6 +66,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
 <!doctype html>
 <html lang={lang}>
   <head>
+    <script is:inline>document.documentElement.classList.add('js');</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
@@ -151,10 +152,17 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
         const open = n?.classList.toggle('open');
         t.setAttribute('aria-expanded', String(!!open));
       });
-      const io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-      }, { threshold: 0.12 });
-      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+      const reveals = document.querySelectorAll('.reveal');
+      const showAll = () => reveals.forEach((el) => el.classList.add('visible'));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+        }, { threshold: 0, rootMargin: '0px 0px 120px 0px' });
+        reveals.forEach((el) => io.observe(el));
+        // Filet de sécurité : rien ne doit rester invisible (navigateurs intégrés, défilement rapide, impression)
+        setTimeout(showAll, 2500);
+        addEventListener('beforeprint', showAll);
+      } else showAll();
       const bar = document.getElementById('progress');
       const onScroll = () => {
         const h = document.documentElement.scrollHeight - innerHeight;
