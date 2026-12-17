@@ -66,6 +66,7 @@ const attraction = {
 };
 ---
 <Base
+  preloadImage={heroPhoto ? photoUrl(heroPhoto, 1920) : undefined}
   title={seoTitles[lang]?.[l.slug] ?? fill(tr.gd_title, { x: l.name })}
   description={l.description}
   image={l.image ?? (heroPhoto ? photoUrl(heroPhoto, 1200) : undefined)}

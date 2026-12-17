@@ -3,15 +3,23 @@
 // Si la photo ne charge pas, le dégradé de couleur reste visible.
 import { getPhoto, photoUrl, photoPage, altFor } from '../data/photos';
 import { parseUrl } from '../i18n';
+import sizes from '../data/img-sizes.json';
 
 interface Props { photoKey?: string; width?: number; eager?: boolean; credit?: boolean; label?: string }
 const { photoKey, width = 1000, eager = false, credit = true, label } = Astro.props;
 const p = getPhoto(photoKey);
 const alt = altFor(photoKey, parseUrl(Astro.url).lang);
+const src = p ? photoUrl(p, width) : '';
+const local = src.startsWith('/') && src.endsWith('.jpg');
+const dim = (sizes as Record<string, number[]>)[src];
+const webp = local ? src.replace(/\.jpg$/, '.webp') : undefined;
 ---
 {p ? (
   <figure class="photo">
-    <img src={photoUrl(p, width)} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" onerror="this.style.display='none'" />
+    <picture>
+      {webp && <source srcset={webp} type="image/webp" />}
+      <img src={src} alt={alt} width={dim?.[0]} height={dim?.[1]} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding={eager ? 'sync' : 'async'} onerror="this.style.display='none'" />
+    </picture>
     {/* Crédit en texte simple : un lien ici serait imbriqué dans les cartes cliquables (<a> dans <a>), ce qui casse la mise en page. Les liens vers les sources sont sur la page Crédits. */}
     {credit && p.author && <figcaption>Photo : {p.author}{photoPage(p) ? ', CC / Wikimedia' : ''}</figcaption>}
   </figure>

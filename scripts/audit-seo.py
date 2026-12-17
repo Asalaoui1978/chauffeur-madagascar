@@ -11,7 +11,7 @@ for f in pages:
     m = re.search(r'<title>(.*?)</title>', t, re.S); ti = html.unescape(m.group(1).strip()) if m else ''
     titles[ti].append(rel)
     if not ti: issues['titre manquant'].append(rel)
-    elif len(ti) > 65: issues['titre > 65 car.'].append(f'{rel} ({len(ti)})')
+    elif len(ti) > 65: issues['titre > 65 car.'].append(f'{rel} ({len(ti)}) {ti}')
     elif len(ti) < 25: issues['titre < 25 car.'].append(f'{rel} ({len(ti)})')
     m = re.search(r'<meta name="description" content="([^"]*)"', t); d = html.unescape(m.group(1)) if m else ''
     descs[d].append(rel)
@@ -44,4 +44,4 @@ print(f'{len(pages)} pages')
 for k, v in sorted(issues.items(), key=lambda x: -len(x[1])):
     uniq = list(dict.fromkeys(v))
     print(f'\n## {k} : {len(uniq)}')
-    for x in uniq[:25]: print('  ', x)
+    for x in (uniq if k.startswith('titre') else uniq[:25]): print('  ', x)

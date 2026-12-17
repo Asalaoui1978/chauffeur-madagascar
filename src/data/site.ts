@@ -19,3 +19,13 @@ export const site = {
 
 export const whatsappLink = (message = 'Bonjour Tripack, je prépare un voyage à Madagascar et je voudrais un devis.') =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(message)}`;
+
+// Offre « chauffeur + 4x4 à la journée » pour les données structurées (schema.org)
+export const dayOffer = {
+  '@type': 'Offer',
+  price: '50',
+  priceCurrency: 'EUR',
+  availability: 'https://schema.org/InStock',
+  priceSpecification: { '@type': 'UnitPriceSpecification', price: 50, priceCurrency: 'EUR', unitCode: 'DAY', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'DAY' } },
+  description: 'Private driver-guide with air-conditioned Kia Sportage 4x4 (up to 4 passengers), per day, excluding fuel and tolls',
+};

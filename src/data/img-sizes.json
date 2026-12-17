@@ -1,0 +1,278 @@
+{
+"/images/og-default.jpg": [
+1200,
+630
+],
+"/images/threepac/allee-baobabs-pousse.jpg": [
+960,
+1280
+],
+"/images/threepac/anakao-pirogues.jpg": [
+1280,
+960
+],
+"/images/threepac/anakao-vezo.jpg": [
+960,
+1280
+],
+"/images/threepac/andasibe.jpg": [
+1000,
+666
+],
+"/images/threepac/baie-pirogues.jpg": [
+1280,
+960
+],
+"/images/threepac/baobabs-amoureux.jpg": [
+960,
+1280
+],
+"/images/threepac/cabane-ocean.jpg": [
+1280,
+960
+],
+"/images/threepac/coffre-sportage.jpg": [
+960,
+1280
+],
+"/images/threepac/cote-vagues.jpg": [
+1280,
+960
+],
+"/images/threepac/coucher-soleil-mer.jpg": [
+960,
+1280
+],
+"/images/threepac/interieur-vehicule.jpg": [
+1280,
+720
+],
+"/images/threepac/jardin-baleine-ocean.jpg": [
+1280,
+960
+],
+"/images/threepac/jardin-bord-de-mer.jpg": [
+1280,
+960
+],
+"/images/threepac/lemurien-nuit.jpg": [
+720,
+1280
+],
+"/images/threepac/microcebe-nuit.jpg": [
+720,
+1280
+],
+"/images/threepac/pirogue-fleuve.jpg": [
+960,
+1280
+],
+"/images/threepac/pirogue-riviere.jpg": [
+960,
+1280
+],
+"/images/threepac/piste-rouge.jpg": [
+960,
+1280
+],
+"/images/threepac/piste-sable-sud-ouest.jpg": [
+960,
+1280
+],
+"/images/threepac/sifaka-danseur-piste-rouge.jpg": [
+960,
+1280
+],
+"/images/threepac/sifaka-et-son-petit.jpg": [
+720,
+1280
+],
+"/images/threepac/sportage-4x4-noir.jpg": [
+1280,
+960
+],
+"/images/threepac/tableau-de-bord.jpg": [
+1280,
+720
+],
+"/images/threepac/taxi-brousse-fort-dauphin.jpg": [
+960,
+1280
+],
+"/images/threepac/threepac-4x4.jpg": [
+720,
+1280
+],
+"/images/threepac/threepac-portrait.jpg": [
+720,
+1280
+],
+"/images/wm/allee-des-baobabs-morondava-madagascar-1600.jpg": [
+1280,
+872
+],
+"/images/wm/allee-des-baobabs-morondava-madagascar-800.jpg": [
+800,
+545
+],
+"/images/wm/ampasipohy-nosy-be-madagascar-2025-09-21-dd-17-1600.jpg": [
+1280,
+854
+],
+"/images/wm/ampasipohy-nosy-be-madagascar-2025-09-21-dd-17-800.jpg": [
+800,
+533
+],
+"/images/wm/antsirabe-pousse-pousse-1600.jpg": [
+1280,
+960
+],
+"/images/wm/antsirabe-pousse-pousse-800.jpg": [
+800,
+600
+],
+"/images/wm/canal-des-pangalanes-a-mananjary-1600.jpg": [
+1600,
+1202
+],
+"/images/wm/canal-des-pangalanes-a-mananjary-800.jpg": [
+800,
+601
+],
+"/images/wm/circuit-andamozavaky-tsingy-de-bemaraha-madagascar-1600.jpg": [
+1280,
+1092
+],
+"/images/wm/circuit-andamozavaky-tsingy-de-bemaraha-madagascar-800.jpg": [
+800,
+683
+],
+"/images/wm/isalo-national-park-01-1600.jpg": [
+1280,
+960
+],
+"/images/wm/isalo-national-park-01-800.jpg": [
+800,
+600
+],
+"/images/wm/lake-ravelobe-ankarafantsika-national-park-madagascar-1600.jpg": [
+1280,
+960
+],
+"/images/wm/lake-ravelobe-ankarafantsika-national-park-madagascar-800.jpg": [
+800,
+600
+],
+"/images/wm/le-cirque-rouge-de-mahajanga-1600.jpg": [
+1600,
+413
+],
+"/images/wm/le-cirque-rouge-de-mahajanga-800.jpg": [
+800,
+207
+],
+"/images/wm/madagascar-rice-terraces-1600.jpg": [
+1280,
+721
+],
+"/images/wm/madagascar-rice-terraces-2-1600.jpg": [
+1280,
+721
+],
+"/images/wm/madagascar-rice-terraces-2-800.jpg": [
+800,
+450
+],
+"/images/wm/madagascar-rice-terraces-800.jpg": [
+800,
+450
+],
+"/images/wm/madagaskar-anako-beach-kinderauslegerboot-1600.jpg": [
+1280,
+720
+],
+"/images/wm/madagaskar-anako-beach-kinderauslegerboot-800.jpg": [
+800,
+450
+],
+"/images/wm/madagaskar-bucht-von-toliara-kustensegler-1600.jpg": [
+1600,
+1067
+],
+"/images/wm/madagaskar-bucht-von-toliara-kustensegler-800.jpg": [
+800,
+533
+],
+"/images/wm/manakara-be-south-1600.jpg": [
+1280,
+704
+],
+"/images/wm/manakara-be-south-800.jpg": [
+800,
+440
+],
+"/images/wm/namorona-river-in-ranomafana-national-park-2013-1-1600.jpg": [
+1280,
+960
+],
+"/images/wm/namorona-river-in-ranomafana-national-park-2013-1-800.jpg": [
+800,
+600
+],
+"/images/wm/nosy-komba-madagascar-2025-09-12-dd-48-1600.jpg": [
+1280,
+854
+],
+"/images/wm/nosy-komba-madagascar-2025-09-12-dd-48-800.jpg": [
+800,
+533
+],
+"/images/wm/nosy-varika-bridge-1-1600.jpg": [
+1280,
+961
+],
+"/images/wm/nosy-varika-bridge-1-800.jpg": [
+800,
+600
+],
+"/images/wm/pousse-pousse-madagascar-1600.jpg": [
+1274,
+978
+],
+"/images/wm/pousse-pousse-madagascar-800.jpg": [
+800,
+614
+],
+"/images/wm/ring-tailed-lemur-lemur-catta-in-tree-1600.jpg": [
+1280,
+1065
+],
+"/images/wm/ring-tailed-lemur-lemur-catta-in-tree-800.jpg": [
+800,
+665
+],
+"/images/wm/the-baobab-mahajanga-1600.jpg": [
+1280,
+719
+],
+"/images/wm/the-baobab-mahajanga-800.jpg": [
+800,
+450
+],
+"/images/wm/tsingy-de-bemaraha-madagascar-1600.jpg": [
+1280,
+1070
+],
+"/images/wm/tsingy-de-bemaraha-madagascar-800.jpg": [
+800,
+669
+],
+"/images/wm/walking-the-avenue-of-the-baobabs-1600.jpg": [
+1280,
+854
+],
+"/images/wm/walking-the-avenue-of-the-baobabs-800.jpg": [
+800,
+533
+]
+}

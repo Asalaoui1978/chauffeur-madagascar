@@ -1,7 +1,7 @@
 ---
 import { avisUi } from '../i18n/avis';
 import '../styles/global.css';
-import { site, whatsappLink } from '../data/site';
+import { site, whatsappLink, dayOffer } from '../data/site';
 import { langs, langNames, ogLocale, L, t, parseUrl } from '../i18n';
 import { getItineraires } from '../data/localized';
 import { villes, villesUi } from '../data/villes';
@@ -13,10 +13,11 @@ interface Props {
   image?: string;
   jsonLd?: object | object[];
   breadcrumb?: { name: string; url: string }[];
+  preloadImage?: string; // image principale (LCP) à précharger
   translated?: boolean; // false pour les pages qui n'existent qu'en français (blog, crédits)
 }
 
-const { title, description, image = '/images/threepac/threepac-4x4.jpg', jsonLd, breadcrumb, translated = true } = Astro.props;
+const { title, description, image = '/images/threepac/threepac-4x4.jpg', jsonLd, breadcrumb, translated = true, preloadImage } = Astro.props;
 const { lang, path: neutral } = parseUrl(Astro.url);
 const tr = t(lang);
 const itins = getItineraires(lang);
@@ -41,6 +42,10 @@ const business = {
   address: { '@type': 'PostalAddress', addressLocality: 'Antananarivo', addressCountry: 'MG' },
   founder: { '@type': 'Person', name: `${site.driverRealName} « ${site.driver} »`, jobTitle: 'Chauffeur-guide' },
   knowsLanguage: site.languages,
+  image: new URL('/images/threepac/threepac-4x4.jpg', site.url).href,
+  logo: new URL('/favicon.svg', site.url).href,
+  contactPoint: { '@type': 'ContactPoint', telephone: site.phoneDisplay, contactType: 'reservations', availableLanguage: ['English', 'French', 'Malagasy'] },
+  makesOffer: { ...dayOffer, itemOffered: { '@type': 'Service', name: 'Location de voiture avec chauffeur à Madagascar', serviceType: 'Chauffeur privé et 4x4' } },
   sameAs: [site.facebook],
 };
 
@@ -75,6 +80,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#b4441f" />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale[lang]} />

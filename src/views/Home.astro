@@ -24,10 +24,18 @@ const incontournables = ['allee-des-baobabs', 'tsingy-de-bemaraha', 'isalo', 'no
   .filter((l): l is NonNullable<typeof l> => Boolean(l));
 const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
 ---
-<Base title={tr.home_title} description={tr.home_desc}>
+<Base
+  title={tr.home_title}
+  description={tr.home_desc}
+  preloadImage={slides[0] ? photoUrl(slides[0], 1920) : undefined}
+  jsonLd={[
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tripack – Chauffeur Madagascar', url: new URL(L(lang, '/'), 'https://chauffeurmadagascar.com').href, inLanguage: lang, publisher: { '@id': 'https://chauffeurmadagascar.com/#threepac' } },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [6, 1, 2, 4].map((i) => tr.faq[i]).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  ]}
+>
   <section class="hero" style="padding:9rem 0 7rem">
     <div class="slideshow" aria-hidden="true">
-      {slides.map((p, i) => <div class={`slide ${i === 0 ? 'active' : ''}`} style={`background-image:url("${photoUrl(p, 1920)}")`}></div>)}
+      {slides.map((p, i) => i === 0 ? <div class="slide active" style={`background-image:url("${photoUrl(p, 1920)}")`}></div> : <div class="slide" data-bg={photoUrl(p, 1920)}></div>)}
     </div>
     <div class="container hero-split">
       <div>
@@ -41,7 +49,7 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
         </div>
       </div>
       <a class="hero-portrait" href={L(lang, '/tripack/')}>
-        <Photo photoKey="threepac-portrait" width={700} />
+        <Photo photoKey="threepac-portrait" width={700} eager={true} />
         <span class="hp-badge"><small>{tr.hero_badge}</small><b>Patrick « Tripack »</b><em>{tr.hero_sub}</em></span>
       </a>
     </div>
@@ -166,7 +174,9 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
   </section>
 
   <script>
-    const slides = document.querySelectorAll('.slideshow .slide');
+    const slides = document.querySelectorAll<HTMLElement>('.slideshow .slide');
+    // Les images suivantes du diaporama ne se chargent qu'une fois la page affichée
+    addEventListener('load', () => slides.forEach((s) => { if (s.dataset.bg) s.style.backgroundImage = `url("${s.dataset.bg}")`; }));
     let i = 0;
     if (slides.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setInterval(() => {

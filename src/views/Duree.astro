@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { durees, dureesUi } from '../data/durees';
 import { getItineraires } from '../data/localized';
 import { getPhoto, photoUrl } from '../data/photos';
-import { site, whatsappLink } from '../data/site';
+import { dayOffer, site, whatsappLink } from '../data/site';
 import { L, t, fill, parseUrl } from '../i18n';
 
 interface Props { slug: string }
@@ -28,6 +28,7 @@ const ld = [
     url: new URL(url, site.url).href,
     touristType: dt.options.map((o) => o.h),
     provider: { '@id': `${site.url}/#threepac` },
+    offers: dayOffer,
   },
   {
     '@context': 'https://schema.org',

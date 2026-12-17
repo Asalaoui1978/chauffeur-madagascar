@@ -2,10 +2,9 @@
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
 import { getItineraires, getLieux } from '../data/localized';
-import { site, whatsappLink } from '../data/site';
+import { dayOffer, site, whatsappLink } from '../data/site';
 import { getPhoto, photoUrl, photoPage } from '../data/photos';
 import { prixUi } from '../i18n/prix';
-import { site } from '../data/site';
 import { L, t, fill, parseUrl } from '../i18n';
 
 interface Props { slug: string }
@@ -29,6 +28,7 @@ const trip = {
   description: it.description,
   inLanguage: lang,
   provider: { '@id': `${site.url}/#threepac` },
+  offers: dayOffer,
   itinerary: {
     '@type': 'ItemList',
     itemListElement: points.map((p, i) => ({
@@ -40,6 +40,7 @@ const trip = {
 };
 ---
 <Base
+  preloadImage={heroPhoto ? photoUrl(heroPhoto, 1920) : undefined}
   title={it.title}
   description={it.description}
   image={heroPhoto ? photoUrl(heroPhoto, 1200) : undefined}

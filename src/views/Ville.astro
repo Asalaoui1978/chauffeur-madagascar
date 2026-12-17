@@ -39,6 +39,7 @@ const ld = [
 ];
 ---
 <Base
+  preloadImage={photo ? photoUrl(photo, 1920) : undefined}
   title={vt.title}
   description={vt.description}
   image={photo ? photoUrl(photo, 1200) : undefined}

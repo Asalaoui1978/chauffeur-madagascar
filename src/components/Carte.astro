@@ -9,7 +9,7 @@ const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const data = points.map((p) => ({ name: p.name, lat: p.lat, lng: p.lng, url: L(lang, `/guide/${p.slug}/`) }));
 ---
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" media="print" onload="this.media='all'" />
 <div class="map" id={id} data-points={JSON.stringify(data)} data-ligne={ligne ? '1' : '0'} data-label={tr.see_sheet} role="img" aria-label={tr.map_aria}></div>
 <script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
 <script is:inline define:vars={{ id }}>
