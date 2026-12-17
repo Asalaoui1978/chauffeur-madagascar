@@ -298,7 +298,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Morondava',
-        title: 'Chauffeur à Morondava : Allée des Baobabs, Kirindy et Tsingy en 4x4',
+        title: 'Chauffeur à Morondava : Allée des Baobabs, Kirindy, Tsingy',
         description: "Chauffeur et 4x4 pour Morondava : Allée des Baobabs, forêt de Kirindy, Belo-sur-Mer et Tsingy de Bemaraha. Circuits de 2 à 6 jours ou grande boucle côte Ouest.",
         h1: 'Chauffeur et 4x4 à Morondava',
         intro: [
@@ -314,7 +314,7 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Morondava',
-        title: 'Driver in Morondava: Avenue of the Baobabs, Kirindy and the Tsingy by 4x4',
+        title: 'Driver in Morondava: Avenue of the Baobabs, Kirindy, Tsingy',
         description: 'Driver and 4x4 in Morondava: Avenue of the Baobabs, Kirindy forest, Belo-sur-Mer and the Tsingy de Bemaraha. Tours of 2 to 6 days or the great West coast loop.',
         h1: 'Driver and 4x4 in Morondava',
         intro: [
@@ -362,7 +362,7 @@ export const villes: Ville[] = [
       },
       es: {
         name: 'Morondava',
-        title: 'Chófer en Morondava: Avenida de los Baobabs, Kirindy y Tsingy en 4x4',
+        title: 'Chófer en Morondava: Avenida de los Baobabs, Kirindy, Tsingy',
         description: 'Chófer y 4x4 en Morondava: Avenida de los Baobabs, Kirindy, Belo-sur-Mer y Tsingy de Bemaraha. Circuitos de 2 a 6 días o el gran circuito de la costa Oeste.',
         h1: 'Chófer y 4x4 en Morondava',
         intro: [
@@ -387,7 +387,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Tuléar',
-        title: 'Chauffeur à Tuléar (Toliara) : Ifaty, Anakao et piste de la côte Ouest',
+        title: 'Chauffeur à Tuléar (Toliara) : Ifaty, Anakao, côte Ouest',
         description: "Chauffeur et 4x4 à Tuléar : fin de la RN7, plages d'Ifaty et d'Anakao, et départ de la grande piste côtière vers Belo-sur-Mer, Morondava et les Tsingy.",
         h1: 'Chauffeur et 4x4 à Tuléar',
         intro: [
@@ -403,7 +403,7 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Tulear',
-        title: 'Driver in Tulear (Toliara): Ifaty, Anakao and the West coast track',
+        title: 'Driver in Tulear (Toliara): Ifaty, Anakao, West coast',
         description: 'Driver and 4x4 in Tulear: end of the RN7, the beaches of Ifaty and Anakao, and the start of the great coastal track to Belo-sur-Mer, Morondava and the Tsingy.',
         h1: 'Driver and 4x4 in Tulear',
         intro: [
@@ -419,7 +419,7 @@ export const villes: Ville[] = [
       },
       de: {
         name: "Tulear",
-        title: "Fahrer in Tulear (Toliara): Ifaty, Anakao und die Piste der Westküste",
+        title: "Fahrer in Tulear (Toliara): Ifaty, Anakao, Westküste",
         description: "Fahrer und 4x4 in Tulear: Ende der RN7, die Strände von Ifaty und Anakao und der Start der großen Küstenpiste nach Belo-sur-Mer, Morondava und zu den Tsingy.",
         h1: "Fahrer und 4x4 in Tulear",
         intro: [
@@ -435,7 +435,7 @@ export const villes: Ville[] = [
       },
       it: {
         name: 'Tulear',
-        title: 'Autista a Tulear (Toliara): Ifaty, Anakao e pista della costa Ovest',
+        title: 'Autista a Tulear (Toliara): Ifaty, Anakao, costa Ovest',
         description: "Autista e 4x4 a Tulear: fine della RN7, spiagge di Ifaty e Anakao, e partenza della grande pista costiera verso Belo-sur-Mer, Morondava e gli Tsingy.",
         h1: 'Autista e 4x4 a Tulear',
         intro: [
@@ -451,7 +451,7 @@ export const villes: Ville[] = [
       },
       es: {
         name: 'Tulear',
-        title: 'Chófer en Tulear (Toliara): Ifaty, Anakao y pista de la costa Oeste',
+        title: 'Chófer en Tulear (Toliara): Ifaty, Anakao, costa Oeste',
         description: 'Chófer y 4x4 en Tulear: final de la RN7, playas de Ifaty y Anakao, y salida de la gran pista costera hacia Belo-sur-Mer, Morondava y los Tsingy.',
         h1: 'Chófer y 4x4 en Tulear',
         intro: [
@@ -470,11 +470,11 @@ export const villes: Ville[] = [
 ];
 
 export const villesUi: Record<Lang, { nav: string; servicesH2: string; tripsH2: string; faqH2: string; guideLink: string; listTitle: string; listDesc: string; listH1: string; listLead: string; cta: string; msg: string }> = {
-  fr: { nav: 'Nos zones', servicesH2: 'Ce que Tripack propose', tripsH2: 'Les circuits au départ ou en passant par ici', faqH2: 'Questions fréquentes', guideLink: 'Que voir à {x} : la fiche du mini-guide', listTitle: 'Chauffeur à Madagascar par ville : Tana, aéroport d\'Ivato, Nosy Be, Morondava, Tuléar', listDesc: "Où Tripack vous accompagne : Antananarivo et l'aéroport d'Ivato, Nosy Be, Morondava et les Tsingy, Tuléar et la côte Ouest.", listH1: 'Où Tripack vous emmène', listLead: 'Les villes et services les plus demandés, avec tout ce qu\'il faut savoir.', cta: 'Demander un devis', msg: 'Bonjour Tripack, je voudrais un chauffeur pour {x}. Pouvez-vous me faire un devis ?' },
-  en: { nav: 'Areas', servicesH2: 'What Tripack offers', tripsH2: 'Tours starting from or passing through here', faqH2: 'Frequently asked questions', guideLink: 'What to see in {x}: the travel guide page', listTitle: 'Private driver in Madagascar by city: Tana, Ivato airport, Nosy Be, Morondava, Tulear', listDesc: 'Where Tripack takes you: Antananarivo and Ivato airport, Nosy Be, Morondava and the Tsingy, Tulear and the West coast.', listH1: 'Where Tripack takes you', listLead: 'The most requested cities and services, with everything you need to know.', cta: 'Request a quote', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote?' },
-  de: { nav: 'Regionen', servicesH2: 'Was Tripack anbietet', tripsH2: 'Rundreisen ab hier oder mit Halt hier', faqH2: 'Häufige Fragen', guideLink: 'Sehenswertes in {x}: die Seite im Reiseführer', listTitle: 'Privatfahrer in Madagaskar nach Stadt: Tana, Flughafen Ivato, Nosy Be, Morondava, Tulear', listDesc: 'Wohin Tripack Sie begleitet: Antananarivo und der Flughafen Ivato, Nosy Be, Morondava und die Tsingy, Tulear und die Westküste.', listH1: 'Wohin Tripack Sie bringt', listLead: 'Die gefragtesten Städte und Leistungen, mit allem, was Sie wissen müssen.', cta: 'Angebot anfragen', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your German website)' },
-  it: { nav: 'Zone', servicesH2: 'Cosa propone Tripack', tripsH2: 'I circuiti in partenza o di passaggio da qui', faqH2: 'Domande frequenti', guideLink: 'Cosa vedere a {x}: la scheda della mini-guida', listTitle: "Autista in Madagascar per città: Tana, aeroporto di Ivato, Nosy Be, Morondava, Tulear", listDesc: "Dove vi accompagna Tripack: Antananarivo e l'aeroporto di Ivato, Nosy Be, Morondava e gli Tsingy, Tulear e la costa Ovest.", listH1: 'Dove vi porta Tripack', listLead: 'Le città e i servizi più richiesti, con tutto quello che c\'è da sapere.', cta: 'Chiedi un preventivo', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your Italian website)' },
-  es: { nav: 'Zonas', servicesH2: 'Lo que ofrece Tripack', tripsH2: 'Circuitos que salen o pasan por aquí', faqH2: 'Preguntas frecuentes', guideLink: 'Qué ver en {x}: la ficha de la miniguía', listTitle: 'Chófer en Madagascar por ciudad: Tana, aeropuerto de Ivato, Nosy Be, Morondava, Tulear', listDesc: 'Dónde le acompaña Tripack: Antananarivo y el aeropuerto de Ivato, Nosy Be, Morondava y los Tsingy, Tulear y la costa Oeste.', listH1: 'Adónde le lleva Tripack', listLead: 'Las ciudades y servicios más solicitados, con todo lo que hay que saber.', cta: 'Pedir un presupuesto', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your Spanish website)' },
+  fr: { nav: 'Nos zones', servicesH2: 'Ce que Tripack propose', tripsH2: 'Les circuits au départ ou en passant par ici', faqH2: 'Questions fréquentes', guideLink: 'Que voir à {x} : la fiche du mini-guide', listTitle: 'Chauffeur à Madagascar par ville : Tana, Ivato, Nosy Be, Tuléar', listDesc: "Où Tripack vous accompagne : Antananarivo et l'aéroport d'Ivato, Nosy Be, Morondava et les Tsingy, Tuléar et la côte Ouest.", listH1: 'Où Tripack vous emmène', listLead: 'Les villes et services les plus demandés, avec tout ce qu\'il faut savoir.', cta: 'Demander un devis', msg: 'Bonjour Tripack, je voudrais un chauffeur pour {x}. Pouvez-vous me faire un devis ?' },
+  en: { nav: 'Areas', servicesH2: 'What Tripack offers', tripsH2: 'Tours starting from or passing through here', faqH2: 'Frequently asked questions', guideLink: 'What to see in {x}: the travel guide page', listTitle: 'Private driver in Madagascar by city: Tana, Nosy Be, Tulear', listDesc: 'Where Tripack takes you: Antananarivo and Ivato airport, Nosy Be, Morondava and the Tsingy, Tulear and the West coast.', listH1: 'Where Tripack takes you', listLead: 'The most requested cities and services, with everything you need to know.', cta: 'Request a quote', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote?' },
+  de: { nav: 'Regionen', servicesH2: 'Was Tripack anbietet', tripsH2: 'Rundreisen ab hier oder mit Halt hier', faqH2: 'Häufige Fragen', guideLink: 'Sehenswertes in {x}: die Seite im Reiseführer', listTitle: 'Privatfahrer in Madagaskar nach Stadt: Tana, Nosy Be, Tulear', listDesc: 'Wohin Tripack Sie begleitet: Antananarivo und der Flughafen Ivato, Nosy Be, Morondava und die Tsingy, Tulear und die Westküste.', listH1: 'Wohin Tripack Sie bringt', listLead: 'Die gefragtesten Städte und Leistungen, mit allem, was Sie wissen müssen.', cta: 'Angebot anfragen', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your German website)' },
+  it: { nav: 'Zone', servicesH2: 'Cosa propone Tripack', tripsH2: 'I circuiti in partenza o di passaggio da qui', faqH2: 'Domande frequenti', guideLink: 'Cosa vedere a {x}: la scheda della mini-guida', listTitle: "Autista in Madagascar per città: Tana, Ivato, Nosy Be, Tulear", listDesc: "Dove vi accompagna Tripack: Antananarivo e l'aeroporto di Ivato, Nosy Be, Morondava e gli Tsingy, Tulear e la costa Ovest.", listH1: 'Dove vi porta Tripack', listLead: 'Le città e i servizi più richiesti, con tutto quello che c\'è da sapere.', cta: 'Chiedi un preventivo', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your Italian website)' },
+  es: { nav: 'Zonas', servicesH2: 'Lo que ofrece Tripack', tripsH2: 'Circuitos que salen o pasan por aquí', faqH2: 'Preguntas frecuentes', guideLink: 'Qué ver en {x}: la ficha de la miniguía', listTitle: 'Chófer en Madagascar por ciudad: Tana, Ivato, Nosy Be, Tulear', listDesc: 'Dónde le acompaña Tripack: Antananarivo y el aeropuerto de Ivato, Nosy Be, Morondava y los Tsingy, Tulear y la costa Oeste.', listH1: 'Adónde le lleva Tripack', listLead: 'Las ciudades y servicios más solicitados, con todo lo que hay que saber.', cta: 'Pedir un presupuesto', msg: 'Hello Tripack, I would like a driver for {x}. Could you send me a quote? (from your Spanish website)' },
 };
 
 // Fiches du mini-guide → pages ville les plus utiles (maillage interne)

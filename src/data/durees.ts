@@ -55,7 +55,7 @@ export const durees: Duree[] = [
         ],
       },
       en: {
-        title: 'Madagascar in 2 weeks with a driver: 3 tried-and-tested itineraries',
+        title: 'Madagascar in 2 weeks with a driver: 3 tested itineraries',
         description: 'What to do in Madagascar in 2 weeks? Three 14-day tours with a driver: RN7 and Andasibe, West coast and Tsingy, or the northern road to Nosy Be.',
         h1: 'Madagascar in 2 weeks',
         short: 'Madagascar in 2 weeks',
@@ -234,7 +234,7 @@ export const durees: Duree[] = [
     photo: 'tsingy-de-bemaraha',
     text: {
       fr: {
-        title: 'Circuit Madagascar 3 semaines avec chauffeur : 3 itinéraires testés',
+        title: 'Circuit Madagascar 3 semaines avec chauffeur : 3 itinéraires',
         description: "Que faire à Madagascar en 3 semaines ? Trois circuits de 21 jours avec chauffeur : RN7 et côte Ouest jusqu'aux Tsingy, RN7 et Sud-Est, ou Hautes Terres et Nosy Be.",
         h1: 'Madagascar en 3 semaines',
         short: 'Madagascar en 3 semaines',

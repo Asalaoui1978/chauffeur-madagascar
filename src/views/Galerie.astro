@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import { galerie, videos, getPhoto, photoUrl, altFor } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
+import sizes from '../data/img-sizes.json';
+const dims = sizes as Record<string, number[]>;
 
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
@@ -51,7 +53,10 @@ const videoLd = videos.map((v, i) => ({
       <div class="mosaic" id="galerie">
         {items.map((p) => (
           <a class="mosaic-item" href={photoUrl(p)} data-alt={p.alt}>
-            <figure class="photo"><img src={photoUrl(p)} alt={p.alt} loading="lazy" decoding="async" /></figure>
+            <figure class="photo"><picture>
+              {photoUrl(p, 800).endsWith('.jpg') && photoUrl(p, 800).startsWith('/') && <source srcset={photoUrl(p, 800).replace(/\.jpg$/, '.webp')} type="image/webp" />}
+              <img src={photoUrl(p, 800)} alt={p.alt} width={dims[photoUrl(p, 800)]?.[0]} height={dims[photoUrl(p, 800)]?.[1]} loading="lazy" decoding="async" />
+            </picture></figure>
           </a>
         ))}
       </div>
@@ -62,7 +67,7 @@ const videoLd = videos.map((v, i) => ({
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <button type="button" aria-label={tr.close}>×</button>
-    <div><img alt="" /><p></p></div>
+    <div><img alt="" width="1600" height="1067" /><p></p></div>
   </div>
 
   <script>

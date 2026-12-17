@@ -6,6 +6,7 @@ import { dayOffer, site, whatsappLink } from '../data/site';
 import { getPhoto, photoUrl, photoPage } from '../data/photos';
 import { prixUi } from '../i18n/prix';
 import { L, t, fill, parseUrl } from '../i18n';
+import { seoTitles } from '../data/i18n/seo-titles';
 
 interface Props { slug: string }
 const { slug } = Astro.props;
@@ -41,7 +42,7 @@ const trip = {
 ---
 <Base
   preloadImage={heroPhoto ? photoUrl(heroPhoto, 1920) : undefined}
-  title={it.title}
+  title={seoTitles[lang]?.[`itin:${it.slug}`] ?? it.title}
   description={it.description}
   image={heroPhoto ? photoUrl(heroPhoto, 1200) : undefined}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.il_h1, url: L(lang, '/itineraires/') }, { name: it.short, url }]}

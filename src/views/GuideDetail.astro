@@ -67,7 +67,7 @@ const attraction = {
 ---
 <Base
   preloadImage={heroPhoto ? photoUrl(heroPhoto, 1920) : undefined}
-  title={seoTitles[lang]?.[l.slug] ?? fill(tr.gd_title, { x: l.name })}
+  title={seoTitles[lang]?.[l.slug] ?? [fill(tr.gd_title, { x: l.name }), fill(tr.gd_title_s, { x: l.name })].find((x) => x.length <= 65) ?? l.name}
   description={l.description}
   image={l.image ?? (heroPhoto ? photoUrl(heroPhoto, 1200) : undefined)}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.gl_h1, url: L(lang, '/guide/') }, { name: l.name, url }]}

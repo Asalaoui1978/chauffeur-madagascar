@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/Article.astro
 title: "Anakao: das Fischerdorf der Vezo zum Abschluss Ihrer RN7-Reise"
-description: "Anakao, südlich von Tulear: Anreise per Boot, was man zwischen Vezo-Pirogen, Nosy Ve und Stränden unternimmt und wie viele Tage man bleiben sollte. Tipps von Tripack."
+description: "Anakao, südlich von Tulear: Anreise per Boot, was man zwischen Vezo-Pirogen, Nosy Ve und Stränden unternimmt und wie viele Tage man bleiben sollte."
 date: "2026-12-10"
 photo: "anakao"
 keywords: ["Anakao", "Anakao Madagaskar", "Anakao Anreise", "Boot Tulear Anakao", "Nosy Ve", "Strand Tulear", "Vezo-Dorf"]
