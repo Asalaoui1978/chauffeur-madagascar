@@ -18,9 +18,15 @@ jobs:
           import { chromium, firefox } from 'playwright';
           for (const [name, bt] of [['chromium', chromium], ['firefox', firefox]]) {
             const b = await bt.launch(); const p = await b.newPage({ viewport: { width: 1600, height: 1000 } });
+            p.on('response', (r) => { if (r.status() >= 400) console.log(name, 'HTTP', r.status(), r.url()); });
+            p.on('requestfailed', (r) => console.log(name, 'ECHEC', r.url(), r.failure()?.errorText));
             for (const path of ['/', '/itineraires/']) {
               await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
+              // Défile toute la page pour déclencher le chargement différé des images
+              await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 150)); } scrollTo(0, 0); });
               await p.waitForTimeout(3500);
+              const bad = await p.evaluate(() => [...document.images].filter((i) => i.complete && i.naturalWidth === 0).map((i) => i.currentSrc || i.src));
+              console.log(name, path, 'images cassées :', bad.length, bad.slice(0, 5).join(' '));
               await p.screenshot({ path: `shots/${name}${path.replace(/\//g, '_')}.png`, fullPage: true });
             }
             await b.close();

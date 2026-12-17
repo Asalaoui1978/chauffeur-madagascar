@@ -70,7 +70,7 @@ const fr = {
   ga_desc: 'Photos et vidéos des voyages de Tripack, chauffeur-guide à Madagascar : pistes rouges, lémuriens, sifakas, marchés aux zébus, plages du Sud et couchers de soleil.',
   ga_h1: 'En route avec Tripack', ga_lead: "Des images prises sur la route, au fil des voyages : pistes, lémuriens, villages et océan.", ga_videos: 'Les vidéos', ga_photos: 'Les photos', ga_go: 'Partir avec Tripack', close: 'Fermer',
   // Infos pratiques
-  in_title: 'Infos pratiques Madagascar avec chauffeur : saison, routes, budget',
+  in_title: 'Infos pratiques Madagascar avec chauffeur : saison, routes',
   in_desc: "Préparer son voyage à Madagascar : meilleure saison, routes, argent, santé, visa, pourboires et bagages. Les réponses de Tripack, chauffeur local.",
   in_h1: 'Infos pratiques', in_lead: "Tout ce qu'il faut savoir avant de prendre la route avec Tripack.",
   roads_h2: 'Les routes à Madagascar',

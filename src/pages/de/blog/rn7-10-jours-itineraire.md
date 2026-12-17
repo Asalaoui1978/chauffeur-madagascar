@@ -1,4 +1,5 @@
 ---
+seoTitle: "Die RN7 in 10 Tagen mit Fahrer: Route Tana–Tulear"
 layout: ../../../layouts/Article.astro
 title: "Die RN7 in 10 Tagen: die ideale Route von Tana nach Tulear mit Fahrer"
 description: "Die RN7 in 10 Tagen: Etappen, Fahrzeiten, Nationalparks und Tipps eines Fahrers, der diese Straße seit 20 Jahren fährt."

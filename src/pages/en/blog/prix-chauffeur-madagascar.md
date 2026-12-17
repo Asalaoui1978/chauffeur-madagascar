@@ -1,4 +1,5 @@
 ---
+seoTitle: "Madagascar driver cost: prices and what's included"
 layout: ../../../layouts/Article.astro
 title: "How much does a driver cost in Madagascar? Prices and what's included"
 description: "Price of a car or 4x4 with driver in Madagascar, what is (and isn't) included, fuel, pitfalls to avoid and how to get a clear quote."

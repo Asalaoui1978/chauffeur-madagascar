@@ -1,4 +1,5 @@
 ---
+seoTitle: "La RN7 in 10 giorni con autista: itinerario Tana–Tulear"
 layout: ../../../layouts/Article.astro
 title: "La RN7 in 10 giorni: l'itinerario ideale da Tana a Tulear con autista"
 description: "La RN7 in 10 giorni: tappe, tempi di guida, parchi nazionali da non perdere e consigli di un autista che fa questa strada da 20 anni."

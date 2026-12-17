@@ -1,4 +1,5 @@
 ---
+seoTitle: "Prix d'un chauffeur à Madagascar : tarif et ce qui est inclus"
 layout: ../../layouts/Article.astro
 title: "Combien coûte un chauffeur à Madagascar ? Prix et ce qui est inclus"
 description: "Prix d'une voiture ou d'un 4x4 avec chauffeur à Madagascar, ce qui est compris (ou pas), le carburant, les pièges à éviter et comment obtenir un devis clair."

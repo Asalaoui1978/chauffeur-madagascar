@@ -8,7 +8,7 @@ import { L, t, parseUrl } from '../i18n';
 import { blogUi } from '../i18n/blog';
 
 const { frontmatter } = Astro.props;
-const { title, description, date, photo, keywords = [] } = frontmatter;
+const { title, seoTitle, description, date, photo, keywords = [] } = frontmatter;
 const { lang } = parseUrl(Astro.url);
 const b = blogUi[lang];
 const p = getPhoto(photo);
@@ -32,7 +32,7 @@ const ld = {
 };
 ---
 <Base
-  title={title}
+  title={seoTitle ?? title}
   description={description}
   image={img}
   jsonLd={ld}

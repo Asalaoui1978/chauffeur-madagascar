@@ -1,4 +1,5 @@
 ---
+seoTitle: "La RN7 en 10 días con chófer: itinerario Tana–Tulear"
 layout: ../../../layouts/Article.astro
 title: "La RN7 en 10 días: el itinerario ideal de Tana a Tulear con chófer"
 description: "La RN7 en 10 días: etapas, tiempos de conducción, parques imprescindibles y consejos de un chófer que hace esta ruta desde hace 20 años."
