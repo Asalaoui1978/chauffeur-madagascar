@@ -238,3 +238,9 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .avis-card { margin: 0; background: #fff; border-radius: var(--radius); padding: 1.4rem 1.5rem; box-shadow: 0 6px 20px rgb(31 26 23 / .07); border-top: 4px solid var(--laterite); }
 .avis-card blockquote { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.55; }
 .avis-card figcaption { font-size: .92rem; }
+
+/* Encadré de réservation (fin des fiches du guide) */
+.cta-box { margin: 2.5rem 0 1rem; padding: 1.6rem 1.7rem; border-radius: var(--radius); background: linear-gradient(135deg, var(--laterite), var(--ocre)); color: #fff; box-shadow: var(--shadow); }
+.cta-box h2 { color: #fff; margin: 0 0 .6rem; font-size: 1.45rem; }
+.cta-box p { margin: 0 0 1rem; color: rgb(255 255 255 / .92); }
+.cta-box .btn-ghost { color: #fff; border-color: rgb(255 255 255 / .7); }

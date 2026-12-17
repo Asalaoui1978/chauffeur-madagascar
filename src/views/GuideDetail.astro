@@ -1,4 +1,5 @@
 ---
+import { ctaUi } from '../i18n/cta';
 import { seoTitles } from '../data/i18n/seo-titles';
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
@@ -142,9 +143,14 @@ const attraction = {
         </>
       )}
 
-      <div class="actions">
-        <a class="btn btn-whatsapp" href={whatsappLink(fill(tr.go_msg, { x: l.name }))} target="_blank" rel="noopener">{tr.go_with}</a>
-      </div>
+      <aside class="cta-box">
+        <h2>{ctaUi[lang].h(l.name)}</h2>
+        <p>{ctaUi[lang].p}</p>
+        <div class="actions">
+          <a class="btn btn-whatsapp" href={whatsappLink(fill(tr.go_msg, { x: l.name }))} target="_blank" rel="noopener">{ctaUi[lang].btn}</a>
+          <a class="btn btn-ghost" href={L(lang, '/itineraires/')}>{ctaUi[lang].itin}</a>
+        </div>
+      </aside>
 
       {voisins.length > 0 && (
         <p style="margin-top:2.5rem">{tr.read_more} {voisins.map((v, i) => <>{i > 0 && ' · '}<a href={L(lang, `/guide/${v.slug}/`)}>{v.name}</a></>)}</p>
