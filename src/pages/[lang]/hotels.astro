@@ -1,0 +1,7 @@
+---
+import View from '../../views/Hotels.astro';
+export function getStaticPaths() {
+  return ['en', 'de', 'it', 'es'].map((lang) => ({ params: { lang } }));
+}
+---
+<View />

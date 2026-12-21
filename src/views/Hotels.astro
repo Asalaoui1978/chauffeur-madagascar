@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { hotels, hotelsUi } from '../data/hotels';
+import { L, t, parseUrl } from '../i18n';
+
+const { lang } = parseUrl(Astro.url);
+const tr = t(lang);
+const ui = hotelsUi[lang];
+---
+<Base
+  title={ui.title}
+  description={ui.desc}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: ui.nav, url: L(lang, '/hotels/') }]}
+  jsonLd={{
+    '@context': 'https://schema.org', '@type': 'ItemList', name: ui.title,
+    itemListElement: hotels.map((h, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Hotel', name: h.nom, address: { '@type': 'PostalAddress', addressLocality: h.ville, addressCountry: 'MG' } } })),
+  }}
+>
+  <section class="hero small">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{ui.nav}</li></ol></nav>
+      <h1>{ui.h1}</h1>
+      <p class="lead">{ui.intro}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        {hotels.map((h) => (
+          <article class="card">
+            <div class="card-body">
+              <p class="muted" style="margin:0">{h.ville}</p>
+              <h2 style="margin:.2rem 0 .5rem;font-size:1.3rem">{h.nom}</h2>
+              <p>{h.d[lang]}</p>
+              {h.lieu && <a href={L(lang, `/guide/${h.lieu}/`)}>{ui.guide}</a>}
+            </div>
+          </article>
+        ))}
+      </div>
+      <p class="muted" style="margin-top:2rem">{ui.note}</p>
+      <aside class="cta-box">
+        <p>{ui.cta}</p>
+        <a class="btn btn-primary" href={L(lang, '/contact/')}>{ui.ctaBtn}</a>
+      </aside>
+    </div>
+  </section>
+</Base>

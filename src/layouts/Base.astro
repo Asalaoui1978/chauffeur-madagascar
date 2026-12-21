@@ -1,5 +1,6 @@
 ---
 import { avisUi } from '../i18n/avis';
+import { hotelsUi } from '../data/hotels';
 import '../styles/global.css';
 import { site, whatsappLink, dayOffer } from '../data/site';
 import { langs, langNames, ogLocale, L, t, parseUrl } from '../i18n';
@@ -141,6 +142,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
             {site.email && <li><a href={`mailto:${site.email}`}>{site.email}</a></li>}
             <li><a href={L(lang, '/contact/')}>{tr.footer_quote}</a></li>
             <li><a href={L(lang, '/avis/')}>{avisUi[lang].nav}</a></li>
+            <li><a href={L(lang, '/hotels/')}>{hotelsUi[lang].nav}</a></li>
           </ul>
         </div>
       </div>

@@ -12,6 +12,7 @@ import { L, t, fill, parseUrl } from '../i18n';
 import { getGuideLong, pratiqueH2, guideUi } from '../data/guide-long';
 import { guideFaq } from '../data/i18n/guide-faq';
 import { villes, villesParLieu } from '../data/villes';
+import { hotels, hotelsUi } from '../data/hotels';
 
 interface Props { slug: string }
 const { slug } = Astro.props;
@@ -22,6 +23,8 @@ const lieux = getLieux(lang);
 const l = lieux.find((x) => x.slug === slug)!;
 const url = L(lang, `/guide/${l.slug}/`);
 const heroPhoto = getPhoto(l.slug);
+const hotelsIci = hotels.filter((h) => h.lieu === l.slug);
+const hu = hotelsUi[lang];
 const lieuThemes = themesParLieu[l.slug] ?? [];
 const galeries: Record<string, string[]> = {
   'nosy-be': ['nosy-komba'],
@@ -134,6 +137,14 @@ const attraction = {
         <>
           <h2>{gu.driver}</h2>
           <ul>{villesLiees.map((v) => <li><a href={L(lang, `/chauffeur/${v.slug}/`)}>{v.text[lang].h1}</a></li>)}</ul>
+        </>
+      )}
+
+      {hotelsIci.length > 0 && (
+        <>
+          <h2>{hu.sleep}</h2>
+          <ul>{hotelsIci.map((h) => <li><strong>{h.nom}</strong> : {h.d[lang]}</li>)}</ul>
+          <p><a href={L(lang, '/hotels/')}>{hu.all}</a></p>
         </>
       )}
 
