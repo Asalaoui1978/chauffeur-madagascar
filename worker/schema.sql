@@ -1,0 +1,15 @@
+-- Avis des voyageurs déposés sur le site (base Cloudflare D1 « avis-tripack »)
+CREATE TABLE IF NOT EXISTS avis (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  cree TEXT NOT NULL DEFAULT (datetime('now')),
+  statut TEXT NOT NULL DEFAULT 'en_attente', -- en_attente | publie | refuse
+  prenom TEXT NOT NULL,
+  pays TEXT NOT NULL,
+  voyage TEXT,
+  mois TEXT,
+  note INTEGER,
+  texte TEXT NOT NULL,
+  langue TEXT NOT NULL,
+  ip_hash TEXT
+);
+CREATE INDEX IF NOT EXISTS avis_statut ON avis (statut, cree);

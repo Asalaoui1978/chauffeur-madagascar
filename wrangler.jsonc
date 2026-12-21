@@ -1,6 +1,7 @@
 {
-  // Déploiement sur Cloudflare Workers (site statique Astro)
+  // Déploiement sur Cloudflare Workers : site statique Astro + petit Worker pour les avis
   "name": "chauffeur-madagascar",
+  "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "routes": [
@@ -10,6 +11,13 @@
   ],
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Le Worker ne passe en premier que pour les avis ; tout le reste est servi directement
+    "run_worker_first": ["/api/*", "/admin/*"]
+  },
+  // Base des avis (schéma : worker/schema.sql). Secret ADMIN_TOKEN = clé de la page /admin/avis
+  "d1_databases": [
+    { "binding": "DB", "database_name": "avis-tripack", "database_id": "A_REMPLIR" }
+  ]
 }

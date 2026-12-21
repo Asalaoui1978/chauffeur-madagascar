@@ -1,7 +1,7 @@
 ---
-// Formulaire « Laisser un avis » : le voyageur remplit les champs sur le site,
-// puis l'avis part tout rédigé vers le WhatsApp de Patrick (pas de base de données :
-// chaque avis est relu avant publication, voir src/data/avis.ts).
+// Formulaire « Laisser un avis » : l'avis est enregistré sur le site (Worker + base D1,
+// voir worker/index.js) et reste en attente jusqu'à sa validation sur /admin/avis.
+// Si l'enregistrement échoue, le voyageur peut l'envoyer par WhatsApp, déjà rédigé.
 import { site } from '../data/site';
 import type { Lang } from '../i18n';
 
@@ -9,14 +9,15 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 
 const T = {
-  fr: { name: 'Prénom', country: 'Pays ou ville', trip: 'Circuit (ex. RN7, 12 jours)', month: 'Mois du voyage', rating: 'Note', text: 'Votre avis', consent: "J'accepte que mon avis soit publié sur ce site avec mon prénom et mon pays.", send: 'Envoyer mon avis', how: "Le bouton ouvre WhatsApp avec votre avis déjà rédigé : il ne reste qu'à appuyer sur « Envoyer ». Patrick le publie ici après lecture.", head: 'Bonjour Patrick, voici mon avis pour le site (je suis d’accord pour qu’il soit publié) :', l_name: 'Prénom', l_country: 'Pays', l_trip: 'Circuit', l_month: 'Mois', l_rating: 'Note' },
-  en: { name: 'First name', country: 'Country or city', trip: 'Route (e.g. RN7, 12 days)', month: 'Month of the trip', rating: 'Rating', text: 'Your review', consent: 'I agree that my review may be published on this site with my first name and country.', send: 'Send my review', how: 'The button opens WhatsApp with your review already written: just press "Send". Patrick publishes it here after reading it.', head: 'Hi Patrick, here is my review for the website (I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  de: { name: 'Vorname', country: 'Land oder Stadt', trip: 'Route (z. B. RN7, 12 Tage)', month: 'Reisemonat', rating: 'Bewertung', text: 'Ihre Bewertung', consent: 'Ich bin einverstanden, dass meine Bewertung mit Vornamen und Land auf dieser Website veröffentlicht wird.', send: 'Bewertung senden', how: 'Der Button öffnet WhatsApp mit Ihrer fertig geschriebenen Bewertung: Sie müssen nur noch auf „Senden“ tippen. Patrick veröffentlicht sie hier, nachdem er sie gelesen hat.', head: 'Hi Patrick, here is my review for the website (from your German website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  it: { name: 'Nome', country: 'Paese o città', trip: 'Itinerario (es. RN7, 12 giorni)', month: 'Mese del viaggio', rating: 'Voto', text: 'La vostra recensione', consent: 'Accetto che la mia recensione sia pubblicata su questo sito con il mio nome e il mio paese.', send: 'Invia la recensione', how: 'Il pulsante apre WhatsApp con la recensione già scritta: basta premere «Invia». Patrick la pubblica qui dopo averla letta.', head: 'Hi Patrick, here is my review for the website (from your Italian website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  es: { name: 'Nombre', country: 'País o ciudad', trip: 'Recorrido (p. ej. RN7, 12 días)', month: 'Mes del viaje', rating: 'Nota', text: 'Su opinión', consent: 'Acepto que mi opinión se publique en este sitio con mi nombre y mi país.', send: 'Enviar mi opinión', how: 'El botón abre WhatsApp con su opinión ya redactada: solo tiene que pulsar «Enviar». Patrick la publica aquí después de leerla.', head: 'Hi Patrick, here is my review for the website (from your Spanish website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  fr: { ok: 'Merci ! Votre avis est bien reçu. Il apparaîtra sur cette page après relecture.', err: "L'envoi n'a pas fonctionné. Vous pouvez l'envoyer par WhatsApp, il est déjà rédigé :", wa: 'Envoyer par WhatsApp', wait: 'Envoi…', name: 'Prénom', country: 'Pays ou ville', trip: 'Circuit (ex. RN7, 12 jours)', month: 'Mois du voyage', rating: 'Note', text: 'Votre avis', consent: "J'accepte que mon avis soit publié sur ce site avec mon prénom et mon pays.", send: 'Envoyer mon avis', how: "Votre avis est relu par Patrick avant d'être publié sur cette page.", head: 'Bonjour Patrick, voici mon avis pour le site (je suis d’accord pour qu’il soit publié) :', l_name: 'Prénom', l_country: 'Pays', l_trip: 'Circuit', l_month: 'Mois', l_rating: 'Note' },
+  en: { ok: 'Thank you! Your review has been received. It will appear on this page once it has been read.', err: 'Sending failed. You can send it on WhatsApp instead, it is already written:', wa: 'Send on WhatsApp', wait: 'Sending…', name: 'First name', country: 'Country or city', trip: 'Route (e.g. RN7, 12 days)', month: 'Month of the trip', rating: 'Rating', text: 'Your review', consent: 'I agree that my review may be published on this site with my first name and country.', send: 'Send my review', how: "Patrick reads every review before it is published on this page.", head: 'Hi Patrick, here is my review for the website (I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  de: { ok: 'Vielen Dank! Ihre Bewertung ist angekommen. Sie erscheint auf dieser Seite, sobald sie gelesen wurde.', err: 'Das Senden hat nicht funktioniert. Sie können sie per WhatsApp schicken, sie ist bereits geschrieben:', wa: 'Per WhatsApp senden', wait: 'Wird gesendet…', name: 'Vorname', country: 'Land oder Stadt', trip: 'Route (z. B. RN7, 12 Tage)', month: 'Reisemonat', rating: 'Bewertung', text: 'Ihre Bewertung', consent: 'Ich bin einverstanden, dass meine Bewertung mit Vornamen und Land auf dieser Website veröffentlicht wird.', send: 'Bewertung senden', how: "Patrick liest jede Bewertung, bevor sie auf dieser Seite veröffentlicht wird.", head: 'Hi Patrick, here is my review for the website (from your German website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  it: { ok: 'Grazie! La vostra recensione è arrivata. Apparirà su questa pagina dopo la lettura.', err: "L'invio non è riuscito. Potete inviarla su WhatsApp, è già scritta:", wa: 'Invia su WhatsApp', wait: 'Invio…', name: 'Nome', country: 'Paese o città', trip: 'Itinerario (es. RN7, 12 giorni)', month: 'Mese del viaggio', rating: 'Voto', text: 'La vostra recensione', consent: 'Accetto che la mia recensione sia pubblicata su questo sito con il mio nome e il mio paese.', send: 'Invia la recensione', how: "Patrick legge ogni recensione prima di pubblicarla su questa pagina.", head: 'Hi Patrick, here is my review for the website (from your Italian website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  es: { ok: '¡Gracias! Hemos recibido su opinión. Aparecerá en esta página después de leerla.', err: 'El envío no ha funcionado. Puede enviarla por WhatsApp, ya está redactada:', wa: 'Enviar por WhatsApp', wait: 'Enviando…', name: 'Nombre', country: 'País o ciudad', trip: 'Recorrido (p. ej. RN7, 12 días)', month: 'Mes del viaje', rating: 'Nota', text: 'Su opinión', consent: 'Acepto que mi opinión se publique en este sitio con mi nombre y mi país.', send: 'Enviar mi opinión', how: "Patrick lee cada opinión antes de publicarla en esta página.", head: 'Hi Patrick, here is my review for the website (from your Spanish website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
 }[lang];
 ---
-<form class="devis avis-form" data-wa={site.whatsapp} data-head={T.head} data-labels={JSON.stringify([T.l_name, T.l_country, T.l_trip, T.l_month, T.l_rating])}>
+<form class="devis avis-form" data-lang={lang} data-ok={T.ok} data-err={T.err} data-wait={T.wait} data-wa={site.whatsapp} data-head={T.head} data-labels={JSON.stringify([T.l_name, T.l_country, T.l_trip, T.l_month, T.l_rating])}>
+  <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" />
   <div class="row2">
     <label>{T.name}<input name="prenom" required maxlength="40" autocomplete="given-name" /></label>
     <label>{T.country}<input name="pays" required maxlength="60" autocomplete="country-name" /></label>
@@ -31,33 +32,58 @@ const T = {
   </fieldset>
   <label>{T.text}<textarea name="texte" required rows="6" maxlength="2000"></textarea></label>
   <label class="check"><input type="checkbox" name="accord" required /> {T.consent}</label>
-  <button class="btn btn-whatsapp" type="submit">{T.send}</button>
+  <button class="btn btn-primary" type="submit">{T.send}</button>
   <p class="muted" style="font-size:.9rem">{T.how}</p>
+  <div class="avis-msg" role="status" aria-live="polite"></div>
+  <p class="avis-wa" hidden><a class="btn btn-whatsapp" target="_blank" rel="noopener">{T.wa}</a></p>
 </form>
 
 <script>
   document.querySelectorAll<HTMLFormElement>('form.avis-form').forEach((f) => {
-    f.addEventListener('submit', (e) => {
+    const debut = Date.now();
+    const msg = f.querySelector<HTMLElement>('.avis-msg')!;
+    const wa = f.querySelector<HTMLElement>('.avis-wa')!;
+    const btn = f.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    f.addEventListener('submit', async (e) => {
       e.preventDefault();
       const d = new FormData(f);
       const lab = JSON.parse(f.dataset.labels || '[]') as string[];
       const note = Number(d.get('note') || 0);
-      const lignes = [
+      const texteWa = [
         f.dataset.head,
         `${lab[0]}: ${d.get('prenom')}`,
         `${lab[1]}: ${d.get('pays')}`,
         d.get('voyage') ? `${lab[2]}: ${d.get('voyage')}` : '',
         d.get('mois') ? `${lab[3]}: ${d.get('mois')}` : '',
         note ? `${lab[4]}: ${'★'.repeat(note)}${'☆'.repeat(5 - note)} (${note}/5)` : '',
-        '',
-        String(d.get('texte') || ''),
-      ].filter((x, i) => x !== '' || i === 6);
-      window.open(`https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(lignes.join('\n'))}`, '_blank', 'noopener');
+        '\n' + String(d.get('texte') || ''),
+      ].filter(Boolean).join('\n');
+      btn.disabled = true; btn.textContent = f.dataset.wait || '…';
+      try {
+        const r = await fetch('/api/avis', {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ ...Object.fromEntries(d), note, accord: d.get('accord') === 'on', langue: f.dataset.lang, t: debut }),
+        });
+        if (!r.ok) throw new Error(String(r.status));
+        f.querySelectorAll('input, textarea, fieldset, button, .muted').forEach((el) => ((el as HTMLElement).hidden = true));
+        f.querySelectorAll('label, .row2').forEach((el) => ((el as HTMLElement).hidden = true));
+        msg.textContent = f.dataset.ok || '';
+        msg.className = 'avis-msg ok';
+      } catch {
+        msg.textContent = f.dataset.err || '';
+        msg.className = 'avis-msg err';
+        wa.hidden = false;
+        wa.querySelector('a')!.href = `https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(texteWa)}`;
+        btn.disabled = false; btn.hidden = true;
+      }
     });
   });
 </script>
 
 <style>
+  .avis-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+  .avis-msg.ok { font-weight: 600; color: var(--foret, #2e7d4f); font-size: 1.1rem; }
+  .avis-msg.err { font-weight: 600; }
   .avis-form .row2 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
   .avis-form .check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; }
   .avis-form .check input { margin-top: .3rem; }
