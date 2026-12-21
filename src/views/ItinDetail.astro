@@ -74,7 +74,7 @@ const trip = {
       <p><strong>{tr.ideal_for} :</strong> {it.idealPour}.</p>
 
       <h2>{tr.map_h2}</h2>
-      <Carte points={points} />
+      <Carte points={points} traces={[{ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }]} />
 
       <h2>{tr.program_h2}</h2>
       <ol class="timeline">

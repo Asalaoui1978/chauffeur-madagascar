@@ -1,0 +1,17 @@
+name: routes-geo
+on:
+  workflow_dispatch:
+  push:
+    paths: ['src/data/itineraires.ts', 'scripts/routes-geo.py']
+permissions:
+  contents: write
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/routes-geo.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add src/data/routes-geo.json
+          git diff --cached --quiet || (git commit -qm "Carte : tracés routiers des itinéraires (OSRM / OpenStreetMap)" && git push)

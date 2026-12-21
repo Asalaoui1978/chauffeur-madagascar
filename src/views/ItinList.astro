@@ -29,7 +29,7 @@ const tous = [...new Set(itineraires.flatMap((it) => it.route))].map((s) => lieu
   <section class="section">
     <div class="container">
       <h2 style="margin-top:0">{tr.il_all}</h2>
-      <Carte points={tous} ligne={false} />
+      <Carte points={tous} ligne={false} traces={itineraires.map((it) => ({ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }))} />
 
       <div class="filters" id="filtres" role="group" aria-label={tr.filter_aria}>
         <button class="on" data-f="tous">{tr.filter_all}</button>
