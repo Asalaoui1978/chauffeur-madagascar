@@ -7,10 +7,10 @@ const fr = {
   footer_itin: 'Itinéraires', footer_contact: 'Contact', footer_quote: 'Demander un devis', footer_belo: 'Découvrir Belo-sur-Mer', footer_note: 'Distances et durées indicatives.', credits: 'Crédits photos', guide_all: 'Mini-guide de Madagascar',
   write_wa: 'Écrire sur WhatsApp', see_itins: 'Voir les itinéraires', wa_default: 'Bonjour Tripack, je prépare un voyage à Madagascar et je voudrais un devis.',
   // Accueil
-  home_title: 'Location voiture avec chauffeur à Madagascar | Tripack', home_h1: 'Location de voiture avec chauffeur à Madagascar', home_faq_h2: 'Questions fréquentes', home_faq_more: 'Toutes les questions pratiques', home_faq_ivato: 'Accueil à l’aéroport d’Ivato',
+  home_title: 'Chauffeur guide à Madagascar, location voiture avec chauffeur', home_h1: 'Chauffeur guide à Madagascar : location de voiture avec chauffeur', home_faq_h2: 'Questions fréquentes', home_faq_more: 'Toutes les questions pratiques', home_faq_ivato: 'Accueil à l’aéroport d’Ivato',
   home_desc: "Location de 4x4 avec chauffeur-guide à Madagascar dès 50 €/jour : RN7, Tsingy, Morondava, Nosy Be. Circuits privés sur mesure, devis gratuit.",
   hero_sub: '20 ans de route · Kia Sportage 4x4 climatisé · malgache, français et anglais · 50 €/jour hors carburant', hero_badge: 'Votre chauffeur', home_eyebrow: 'Chauffeur-guide privé · Madagascar', home_h1a: 'Vous connaissez Tupac ?', home_h1b: "Moi, c'est Tripack.",
-  home_lead: "Découvrez Madagascar avec Patrick, votre chauffeur-guide francophone (il parle aussi anglais) fort de 20 ans d'expérience. Profitez d'un 4x4 climatisé avec chauffeur dès 50 € par jour pour explorer la RN7, les Tsingy de Bemaraha, Morondava et Nosy Be. Circuits privés, itinéraires personnalisés et devis gratuit.",
+  home_lead: "Découvrez Madagascar avec Patrick, chauffeur guide indépendant et francophone (il parle aussi anglais) fort de 20 ans d'expérience. Profitez d'un 4x4 climatisé avec chauffeur dès 50 € par jour pour explorer la RN7, les Tsingy de Bemaraha, Morondava et Nosy Be. Circuits privés, itinéraires personnalisés et devis gratuit.",
   stat_years: 'ans de métier', stat_routes: 'grandes routes', stat_stops: 'étapes dans le mini-guide', stat_custom: 'sur mesure',
   itins_eyebrow: 'Les itinéraires', itins_h2: 'Quatre routes, quatre Madagascar',
   driver_eyebrow: 'Votre chauffeur', driver_h2: '20 ans de route, zéro passager oublié',
