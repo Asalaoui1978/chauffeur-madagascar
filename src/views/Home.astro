@@ -19,7 +19,7 @@ const slides = ['sifaka-danseur', 'allee-des-baobabs', 'piste-rouge', 'tsingy-de
   .map((k) => getPhoto(k))
   .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
-const incontournables = ['allee-des-baobabs', 'tsingy-de-bemaraha', 'isalo', 'nosy-be', 'ranomafana', 'canal-des-pangalanes']
+const incontournables = ['allee-des-baobabs', 'tsingy-de-bemaraha', 'isalo', 'nosy-be', 'ranomafana', 'canal-des-pangalanes', 'anakao', 'andavadoaka']
   .map((s) => lieux.find((l) => l.slug === s))
   .filter((l): l is NonNullable<typeof l> => Boolean(l));
 const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
@@ -135,7 +135,7 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
     <div class="container">
       <p class="eyebrow">{tr.guide_eyebrow}</p>
       <h2>{tr.guide_h2}</h2>
-      <div class="grid grid-3">
+      <div class="grid grid-4">
         {incontournables.map((l) => (
           <a class="card reveal" href={L(lang, `/guide/${l.slug}/`)}>
             <div class="card-media"><Photo photoKey={l.slug} width={700} label={l.name} /></div>
