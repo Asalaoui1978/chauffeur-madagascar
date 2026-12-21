@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import AvisList from '../components/AvisList.astro';
+import AvisForm from '../components/AvisForm.astro';
 import { avis } from '../data/avis';
-import { whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { avisUi } from '../i18n/avis';
 
@@ -26,11 +26,10 @@ const ui = avisUi[lang];
     <div class="container narrow">
       {avis.length > 0 ? <AvisList items={avis} lang={lang} /> : <p class="muted">{ui.empty}</p>}
 
-      <div class="conseil" style="margin-top:2.5rem">
+      <div class="conseil" id="laisser-un-avis" style="margin-top:2.5rem">
         <h2 style="margin-top:0">{ui.leave_h2}</h2>
         <p>{ui.leave_p}</p>
-        <div class="actions"><a class="btn btn-whatsapp" href={whatsappLink(ui.wa_msg)} target="_blank" rel="noopener">{ui.leave_btn}</a></div>
-        <p class="muted" style="font-size:.9rem">{ui.leave_note}</p>
+        <AvisForm lang={lang} />
       </div>
     </div>
   </section>
