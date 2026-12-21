@@ -13,3 +13,6 @@ CREATE TABLE IF NOT EXISTS avis (
   ip_hash TEXT
 );
 CREATE INDEX IF NOT EXISTS avis_statut ON avis (statut, cree);
+
+-- Réglages : admin_hash = empreinte SHA-256 de la clé de la page /admin/avis
+CREATE TABLE IF NOT EXISTS config (cle TEXT PRIMARY KEY, valeur TEXT NOT NULL);

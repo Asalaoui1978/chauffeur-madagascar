@@ -16,8 +16,8 @@
     // Le Worker ne passe en premier que pour les avis ; tout le reste est servi directement
     "run_worker_first": ["/api/*", "/admin/*"]
   },
-  // Base des avis (schéma : worker/schema.sql). Secret ADMIN_TOKEN = clé de la page /admin/avis
+  // Base des avis (schéma : worker/schema.sql). Clé de /admin/avis : empreinte dans la table config
   "d1_databases": [
-    { "binding": "DB", "database_name": "avis-tripack", "database_id": "A_REMPLIR" }
+    { "binding": "DB", "database_name": "avis-tripack", "database_id": "508bdbef-0e00-49ef-a8d0-a4afd1e8465a" }
   ]
 }

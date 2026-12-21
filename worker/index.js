@@ -1,7 +1,7 @@
 // Worker du site : sert les pages statiques (dist/) et gère les avis des voyageurs.
 // - POST /api/avis : dépôt d'un avis (mis en attente, jamais publié sans validation)
 // - GET  /api/avis : avis validés (affichés sur la page Avis)
-// - /admin/avis?cle=... : page de modération (clé = secret ADMIN_TOKEN)
+// - /admin/avis?cle=... : page de modération (empreinte de la clé dans la table config)
 
 const LANGS = ['fr', 'en', 'de', 'it', 'es'];
 const json = (data, status = 200) =>
@@ -48,8 +48,10 @@ async function publies(env) {
 }
 
 async function admin(request, env, url) {
+  // La clé n'est jamais stockée en clair : on compare son empreinte SHA-256 à celle de la table config
   const cle = url.searchParams.get('cle') || '';
-  if (!sameKey(cle, env.ADMIN_TOKEN || '')) return new Response('Accès refusé', { status: 403 });
+  const ref = await env.DB.prepare("SELECT valeur FROM config WHERE cle = 'admin_hash'").first();
+  if (!cle || !ref || !sameKey(await sha(cle), ref.valeur)) return new Response('Accès refusé', { status: 403 });
   if (request.method === 'POST') {
     const f = await request.formData();
     const id = parseInt(f.get('id'), 10);
