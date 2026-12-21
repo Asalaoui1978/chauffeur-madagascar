@@ -103,6 +103,7 @@ a.card:hover { transform: translateY(-4px); color: inherit; }
 
 /* Carte */
 .map { height: 420px; border-radius: var(--radius); box-shadow: var(--shadow); margin: 1.5rem 0; z-index: 1; }
+@media (min-width: 800px) { .map { height: 600px; } }
 
 /* Formulaire */
 form.devis { display: grid; gap: 1rem; background: #fff; padding: 1.6rem; border-radius: var(--radius); box-shadow: var(--shadow); }

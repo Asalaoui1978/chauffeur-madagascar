@@ -22,7 +22,7 @@ const data = points.map((p) => ({ name: p.name, lat: p.lat, lng: p.lng, url: L(l
     const el = document.getElementById(id);
     if (!el || !window.L) return;
     const pts = JSON.parse(el.dataset.points || '[]');
-    const map = L.map(el, { scrollWheelZoom: false });
+    const map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.25 });
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18,
       attribution: '&copy; contributeurs OpenStreetMap',
@@ -48,7 +48,14 @@ const data = points.map((p) => ({ name: p.name, lat: p.lat, lng: p.lng, url: L(l
     if (el.dataset.ligne === '1' && latlngs.length > 1) {
       L.polyline(latlngs, { color: '#b4441f', weight: 4, opacity: 0.8, dashArray: '8 8' }).addTo(map);
     }
-    if (latlngs.length > 1) map.fitBounds(latlngs, { padding: [30, 30] });
-    else if (latlngs.length === 1) map.setView(latlngs[0], 10);
+    const cadrer = () => {
+      map.invalidateSize();
+      if (latlngs.length > 1) map.fitBounds(latlngs, { padding: [20, 20] });
+      else if (latlngs.length === 1) map.setView(latlngs[0], 10);
+    };
+    cadrer();
+    // Recadre une fois la mise en page terminée (la carte peut s'afficher avant d'avoir sa taille finale)
+    setTimeout(cadrer, 400);
+    new ResizeObserver(() => cadrer()).observe(el);
   });
 </script>
