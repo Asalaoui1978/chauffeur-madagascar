@@ -4,6 +4,7 @@ import { durees, dureesUi } from '../data/durees';
 import { getItineraires } from '../data/localized';
 import { getPhoto, photoUrl } from '../data/photos';
 import { dayOffer, site, whatsappLink } from '../data/site';
+import { prestaUi } from '../i18n/prestations';
 import { L, t, fill, parseUrl } from '../i18n';
 
 interface Props { slug: string }
@@ -70,6 +71,7 @@ const ld = [
 
       <div class="actions">
         <a class="btn btn-whatsapp" href={whatsappLink(fill(ui.msg, { x: String(d.jours) }))} target="_blank" rel="noopener">{ui.cta}</a>
+        <a class="btn btn-ghost" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
       </div>
 
       <h2>{ui.faqH2}</h2>

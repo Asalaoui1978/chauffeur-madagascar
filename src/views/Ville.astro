@@ -5,6 +5,7 @@ import { villes, villesUi } from '../data/villes';
 import { getItineraires, getLieux } from '../data/localized';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
+import { prestaUi } from '../i18n/prestations';
 import { L, t, fill, parseUrl } from '../i18n';
 
 interface Props { slug: string }
@@ -62,6 +63,7 @@ const ld = [
 
       <div class="actions">
         <a class="btn btn-whatsapp" href={whatsappLink(fill(ui.msg, { x: vt.name }))} target="_blank" rel="noopener">{ui.cta}</a>
+        <a class="btn btn-ghost" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
       </div>
 
       {itins.length > 0 && (

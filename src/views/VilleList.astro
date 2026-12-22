@@ -1,27 +1,66 @@
 ---
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
-import { villes, villesUi } from '../data/villes';
+import { villes } from '../data/villes';
+import { durees } from '../data/durees';
+import { getItineraires } from '../data/localized';
+import { dayOffer, site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
+import { tarifUi } from '../i18n/tarif';
+import { prestaUi } from '../i18n/prestations';
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
-const ui = villesUi[lang];
+const pr = prestaUi[lang];
+const ta = tarifUi[lang];
+const itins = getItineraires(lang);
+const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
 ---
-<Base title={ui.listTitle} description={ui.listDesc} breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: ui.listH1, url: L(lang, '/chauffeur/') }]}>
+<Base
+  title={pr.title}
+  description={pr.desc}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: pr.nav, url: L(lang, '/chauffeur/') }]}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'Service', name: pr.h1, description: pr.desc, url: pageUrl, serviceType: pr.nav, areaServed: { '@type': 'Country', name: 'Madagascar' }, provider: { '@id': `${site.url}/#threepac` }, offers: dayOffer }}
+>
   <section class="hero small">
     <div class="container">
-      <h1>{ui.listH1}</h1>
-      <p class="lead">{ui.listLead}</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{pr.nav}</li></ol></nav>
+      <h1>{pr.h1}</h1>
+      <p class="lead">{pr.lead}</p>
+      <div class="actions">
+        <a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a>
+        <a class="btn btn-whatsapp" href={whatsappLink(tr.wa_default)} target="_blank" rel="noopener">{tr.write_wa}</a>
+      </div>
     </div>
   </section>
   <section class="section">
-    <div class="container grid grid-3">
-      {villes.map((v) => (
-        <a class="card" href={L(lang, `/chauffeur/${v.slug}/`)}>
-          <div class="card-media"><Photo photoKey={v.photo} width={700} /></div>
-          <div class="card-body"><h2 style="font-size:1.25rem">{v.text[lang].h1}</h2><p>{v.text[lang].description}</p></div>
-        </a>
-      ))}
+    <div class="container">
+      <h2>{pr.villesH2}</h2>
+      <div class="grid grid-3">
+        {villes.map((v) => (
+          <a class="card" href={L(lang, `/chauffeur/${v.slug}/`)}>
+            <div class="card-media"><Photo photoKey={v.photo} width={700} /></div>
+            <div class="card-body"><h3>{v.text[lang].h1}</h3><p>{v.text[lang].description}</p></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container narrow">
+      <h2>{ta.h}</h2>
+      <ul>{ta.oui.map((x) => <li>{x}</li>)}</ul>
+      <h3>{ta.nonH}</h3>
+      <ul>{ta.non.map((x) => <li>{x}</li>)}</ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <h2>{pr.circuitsH2}</h2>
+      <ul>
+        {itins.map((it) => <li><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.title}</a> ({it.duree})</li>)}
+        {durees.map((d) => <li><a href={L(lang, `/circuits/${d.slug}/`)}>{d.text[lang].short}</a></li>)}
+      </ul>
+      <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a></div>
     </div>
   </section>
 </Base>

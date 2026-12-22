@@ -4,6 +4,7 @@
 import Base from './Base.astro';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
+import { prestaUi } from '../i18n/prestations';
 import { L, t, parseUrl } from '../i18n';
 import { blogUi } from '../i18n/blog';
 
@@ -53,6 +54,7 @@ const ld = {
         <strong>{b.ctaTitle}</strong> {b.ctaText}
         <div class="actions" style="margin-top:.8rem">
           <a class="btn btn-whatsapp" href={whatsappLink(t(lang).wa_default)} target="_blank" rel="noopener">{b.ctaWa}</a>
+        <a class="btn btn-ghost" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
           <a class="btn btn-ghost" href={L(lang, '/itineraires/')}>{b.ctaItin}</a>
         </div>
       </div>

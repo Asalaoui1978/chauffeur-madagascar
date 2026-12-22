@@ -4,6 +4,8 @@ import { avis } from '../data/avis';
 import AvisLive from '../components/AvisLive.astro';
 import { avisUi } from '../i18n/avis';
 import Base from '../layouts/Base.astro';
+import { villes } from '../data/villes';
+import { prestaUi } from '../i18n/prestations';
 import Photo from '../components/Photo.astro';
 import { getItineraires, getLieux } from '../data/localized';
 import { getPhoto, photoUrl, videos, galerie } from '../data/photos';
@@ -14,6 +16,7 @@ const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const itineraires = getItineraires(lang);
 const lieux = getLieux(lang);
+const pr = prestaUi[lang];
 const tt = (k: string) => (tr as Record<string, unknown>)[k] as string ?? k;
 
 const slides = ['sifaka-danseur', 'allee-des-baobabs', 'piste-rouge', 'tsingy-de-bemaraha', 'coucher-soleil', 'isalo', 'nosy-be']
@@ -46,7 +49,7 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
         <p class="lead">{tr.home_lead}</p>
         <div class="actions">
           <a class="btn btn-whatsapp" href={whatsappLink(tr.wa_default)} target="_blank" rel="noopener">{tr.write_wa}</a>
-          <a class="btn btn-ghost" href={L(lang, '/tripack/')}>{tr.meet}</a>
+          <a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a>
         </div>
       </div>
       <a class="hero-portrait" href={L(lang, '/tripack/')}>
@@ -68,6 +71,30 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
         <p>{tr.driver_p1}</p>
         <p>{tr.driver_p2}</p>
         <div class="actions"><a class="btn btn-primary" href={L(lang, '/tripack/')}>{tr.meet}</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <p class="eyebrow">{pr.nav}</p>
+      <h2>{pr.homeH2}</h2>
+      <p class="lead">{pr.homeP}</p>
+      <div class="grid grid-3">
+        {villes.map((v) => (
+          <a class="card" href={L(lang, `/chauffeur/${v.slug}/`)}>
+            <div class="card-media"><Photo photoKey={v.photo} width={700} /></div>
+            <div class="card-body"><h3>{v.text[lang].h1}</h3></div>
+          </a>
+        ))}
+        <a class="card" href={L(lang, '/itineraires/')}>
+          <div class="card-media"><Photo photoKey="threepac-4x4" width={700} /></div>
+          <div class="card-body"><h3>{pr.circuitsH2}</h3></div>
+        </a>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a>
+        <a class="btn btn-ghost" href={L(lang, '/chauffeur/')}>{pr.homeAll}</a>
       </div>
     </div>
   </section>

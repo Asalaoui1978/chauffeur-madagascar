@@ -13,8 +13,8 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // Le Worker ne passe en premier que pour les avis ; tout le reste est servi directement
-    "run_worker_first": ["/api/*", "/admin/*"]
+    // Le Worker passe en premier sur les pages (adresse unique + avis) ; images, vidéos et scripts sont servis directement
+    "run_worker_first": ["/*", "!/_astro/*", "!/images/*", "!/videos/*"]
   },
   // Base des avis (schéma : worker/schema.sql). Clé de /admin/avis : empreinte dans la table config
   "d1_databases": [

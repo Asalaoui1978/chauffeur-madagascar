@@ -3,6 +3,8 @@
 // - GET  /api/avis : avis validés (affichés sur la page Avis)
 // - /admin/avis?cle=... : page de modération (empreinte de la clé dans la table config)
 
+const HOTE = 'chauffeurmadagascar.com';
+const ANCIENS_HOTES = ['www.chauffeurmadagascar.com', 'chauffeur.visitbelosurmer.com'];
 const LANGS = ['fr', 'en', 'de', 'it', 'es'];
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
@@ -76,6 +78,11 @@ async function admin(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // Une seule adresse pour Google : www, l'ancien sous-domaine et http renvoient vers https://chauffeurmadagascar.com
+    const doublon = ANCIENS_HOTES.includes(url.hostname) || (url.hostname === HOTE && url.protocol === 'http:');
+    if (doublon && ['GET', 'HEAD'].includes(request.method)) {
+      return Response.redirect(`https://${HOTE}${url.pathname}${url.search}`, 301);
+    }
     try {
       if (url.pathname === '/api/avis' && request.method === 'POST') return await deposer(request, env);
       if (url.pathname === '/api/avis' && request.method === 'GET') return await publies(env);

@@ -1,4 +1,5 @@
 ---
+import { prestaUi } from '../i18n/prestations';
 import { avisUi } from '../i18n/avis';
 import { hotelsUi } from '../data/hotels';
 import '../styles/global.css';
@@ -59,13 +60,13 @@ const crumbs = breadcrumb && breadcrumb.length > 0 ? {
 const ld = [business, crumbs, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])].filter(Boolean);
 
 const nav = [
+  { href: L(lang, '/chauffeur/'), label: prestaUi[lang].nav },
   { href: L(lang, '/tripack/'), label: tr.nav_tripack },
   { href: L(lang, '/itineraires/'), label: tr.nav_itin },
   { href: L(lang, '/guide/'), label: tr.nav_guide },
-  { href: L(lang, '/galerie/'), label: tr.nav_galerie },
   { href: L(lang, '/blog/'), label: tr.nav_blog },
   { href: L(lang, '/infos-pratiques/'), label: tr.nav_infos },
-  { href: L(lang, '/contact/'), label: tr.nav_contact },
+  { href: L(lang, '/contact/'), label: tr.nav_contact, cta: true },
 ];
 const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', es: 'ES' };
 ---
@@ -104,7 +105,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
         <a class="logo" href={L(lang, '/')}><span aria-hidden="true">🚙</span><span>Tri<b style="color:var(--laterite)">pack</b></span></a>
         <button class="menu-toggle" aria-label={tr.menu_open} aria-expanded="false" id="menu-toggle">☰</button>
         <nav class="nav" id="nav" aria-label="Menu principal">
-          {nav.map((n) => <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
+          {nav.map((n) => <a class={n.cta ? 'nav-cta' : undefined} href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
           <span class="langs">
             {langs.map((l) => <a href={translated ? L(l, neutral) : L(l, '/')} hreflang={l} lang={l} title={langNames[l]} aria-current={l === lang ? 'true' : undefined}>{flags[l]}</a>)}
           </span>
@@ -122,7 +123,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
           <h3>{tr.footer_about_title}</h3>
           <p>{tr.footer_about}</p>
           <h3>{villesUi[lang].nav}</h3>
-          <ul>{villes.map((v) => <li><a href={L(lang, `/chauffeur/${v.slug}/`)}>{v.text[lang].h1}</a></li>)}</ul>
+          <ul><li><a href={L(lang, '/chauffeur/')}>{prestaUi[lang].homeAll}</a></li>{villes.map((v) => <li><a href={L(lang, `/chauffeur/${v.slug}/`)}>{v.text[lang].h1}</a></li>)}</ul>
         </div>
         <div>
           <h3>{tr.footer_itin}</h3>
@@ -131,6 +132,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
             {durees.map((d) => <li><a href={L(lang, `/circuits/${d.slug}/`)}>{d.text[lang].short}</a></li>)}
             <li><a href={L(lang, '/guide/')}>{tr.guide_all}</a></li>
             <li><a href={L(lang, '/blog/')}>{tr.nav_blog}</a></li>
+            <li><a href={L(lang, '/galerie/')}>{tr.nav_galerie}</a></li>
             <li><a href={site.beloSurMerSite}>{tr.footer_belo}</a></li>
           </ul>
         </div>

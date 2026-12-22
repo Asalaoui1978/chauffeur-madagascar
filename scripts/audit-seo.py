@@ -34,6 +34,25 @@ for f in pages:
         if href.endswith(('.jpg','.png','.webp','.svg','.xml','.txt','.ico','.css','.js','.mp4','.pdf','.json','.webmanifest')): continue
         h = href if href.endswith('/') else href + '/'
         if h not in urls: issues['lien interne cassé'].append(f'{rel} → {href}')
+# Contrôle des langues : 5 versions + x-default, liens réciproques, <html lang> cohérent, og:locale
+alts = {}
+for f in pages:
+    t = f.read_text(); rel = ('/' + str(f.parent.relative_to(root)) + '/').replace('/./', '/').replace('//', '/')
+    alts[rel] = {l: re.sub(r'^https?://[^/]+', '', h) for l, h in re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', t)}
+    seg = rel.split('/')[1]; attendu = seg if seg in ('en', 'de', 'it', 'es') else 'fr'
+    m = re.search(r'<html lang="([^"]+)"', t)
+    if not m or m.group(1) != attendu: issues['langue <html> incorrecte'].append(rel)
+    m = re.search(r'<link rel="canonical" href="https://chauffeurmadagascar\.com([^"]*)"', t)
+    if not m or m.group(1) != rel: issues['canonical ≠ page'].append(rel)
+for rel, a in alts.items():
+    if not a:
+        issues['sans hreflang'].append(rel); continue
+    if set(a) != {'fr', 'en', 'de', 'it', 'es', 'x-default'}: issues['hreflang incomplet'].append(f'{rel} {sorted(a)}')
+    if rel not in a.values(): issues['hreflang sans auto-référence'].append(rel)
+    for l, h in a.items():
+        if h not in alts: issues['hreflang vers page inexistante'].append(f'{rel} → {h}')
+        elif l != 'x-default' and alts[h] != a: issues['hreflang non réciproque'].append(f'{rel} ↔ {h}')
+print('hreflang :', sum(1 for a in alts.values() if len(a) == 6), 'pages avec 5 langues + x-default')
 for k, v in titles.items():
     if len(v) > 1: issues['titre en double'].append(f'{k[:70]} : {v[:3]}')
 for k, v in descs.items():
