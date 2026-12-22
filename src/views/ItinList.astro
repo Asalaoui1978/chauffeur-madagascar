@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import Carte from '../components/Carte.astro';
+import { carteUi } from '../i18n/carte';
 import { getItineraires, getLieux } from '../data/localized';
 import { themes } from '../data/lieux';
 import { L, t, parseUrl } from '../i18n';
@@ -30,6 +31,7 @@ const tous = [...new Set(itineraires.flatMap((it) => it.route))].map((s) => lieu
     <div class="container">
       <h2 style="margin-top:0">{tr.il_all}</h2>
       <Carte points={tous} ligne={false} traces={itineraires.map((it) => ({ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }))} />
+      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></p>
 
       <div class="filters" id="filtres" role="group" aria-label={tr.filter_aria}>
         <button class="on" data-f="tous">{tr.filter_all}</button>

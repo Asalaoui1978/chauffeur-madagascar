@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import { getItineraires, getLieux } from '../data/localized';
+import { site } from '../data/site';
+import { L, t, parseUrl } from '../i18n';
+import { carteUi } from '../i18n/carte';
+import { prestaUi } from '../i18n/prestations';
+const { lang } = parseUrl(Astro.url);
+const tr = t(lang);
+const c = carteUi[lang];
+const itins = getItineraires(lang);
+const lieux = getLieux(lang);
+const points = [...new Set(itins.flatMap((it) => it.route))].map((s) => lieux.find((l) => l.slug === s)).filter((l): l is NonNullable<typeof l> => Boolean(l));
+const img = `/images/carte/${c.img}`;
+// Un trajet commun à deux itinéraires n'est listé qu'une fois
+const vus = new Set<string>();
+const groupes = itins.map((it) => ({ it, trajets: it.jours.filter((j) => j.route && !vus.has(j.titre) && vus.add(j.titre)) }));
+---
+<Base
+  title={c.title}
+  description={c.desc}
+  image={`${img}.jpg`}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: c.nav, url: L(lang, '/carte/') }]}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'ImageObject', name: c.nav, caption: c.alt, contentUrl: new URL(`${img}.jpg`, site.url).href, width: 1400, height: 2000, inLanguage: lang, creditText: site.name, creator: { '@id': `${site.url}/#threepac` } }}
+>
+  <section class="hero small">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{c.nav}</li></ol></nav>
+      <h1>{c.h1}</h1>
+      <p class="lead">{c.lead}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid grid-2">
+      <figure class="carte-img">
+        <a href={`${img}.jpg`}><picture><source srcset={`${img}.webp`} type="image/webp" /><img src={`${img}.jpg`} alt={c.alt} width="1400" height="2000" fetchpriority="high" /></picture></a>
+      </figure>
+      <div>
+        <h2 style="margin-top:0">{c.imgH}</h2>
+        <p>{c.imgP}</p>
+        <div class="actions"><a class="btn btn-primary" href={`${img}.jpg`} download>{c.dl}</a></div>
+        <h2>{c.tipsH}</h2>
+        <ul>{c.tips.map((x) => <li>{x}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container">
+      <h2>{c.interH}</h2>
+      <p>{c.interP}</p>
+      <Carte points={points} ligne={false} traces={itins.map((it) => ({ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }))} />
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow prose">
+      <h2>{c.distH}</h2>
+      <p>{c.distP}</p>
+      {groupes.map(({ it, trajets }) => (
+        <>
+          <h3>{it.title}</h3>
+          <table>
+            <thead><tr><th>{c.col1}</th><th>{c.col2}</th></tr></thead>
+            <tbody>{trajets.map((j) => <tr><td>{j.titre}</td><td>{j.route}</td></tr>)}</tbody>
+          </table>
+          <p><a href={L(lang, `/itineraires/${it.slug}/`)}>{c.voir}</a></p>
+        </>
+      ))}
+      <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a></div>
+    </div>
+  </section>
+</Base>

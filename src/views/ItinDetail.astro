@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
+import { carteUi } from '../i18n/carte';
 import { getItineraires, getLieux } from '../data/localized';
 import { dayOffer, site, whatsappLink } from '../data/site';
 import { getPhoto, photoUrl, photoPage } from '../data/photos';
@@ -75,6 +76,7 @@ const trip = {
 
       <h2>{tr.map_h2}</h2>
       <Carte points={points} traces={[{ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }]} />
+      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></p>
 
       <h2>{tr.program_h2}</h2>
       <ol class="timeline">

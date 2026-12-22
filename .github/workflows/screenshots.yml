@@ -30,7 +30,7 @@ jobs:
               await p.screenshot({ path: `shots/${name}${path.replace(/\//g, '_')}.png`, fullPage: true });
             }
             if (name === 'chromium') {
-              for (const [w, path] of [[1120, '/de/chauffeur/'], [1280, '/'], [390, '/'], [390, '/chauffeur/']]) {
+              for (const [w, path] of [[1120, '/de/chauffeur/'], [1280, '/'], [390, '/'], [390, '/chauffeur/'], [390, '/carte/'], [1280, '/de/carte/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight));
