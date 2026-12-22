@@ -1,0 +1,41 @@
+---
+// Avis déposés sur le site et validés (base D1, voir worker/index.js), chargés à l'affichage.
+// max : nombre d'avis montrés ; sauf : identifiants à ne pas montrer ici.
+import { parseUrl } from '../i18n';
+import { avisUi } from '../i18n/avis';
+interface Props { max?: number; sauf?: number[] }
+const { max = 100, sauf = [] } = Astro.props;
+const { lang } = parseUrl(Astro.url);
+const ui = avisUi[lang];
+---
+<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-trip={ui.trip} data-months={JSON.stringify(ui.months)}></div>
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-avis-live]');
+  if (box) {
+    fetch('/api/avis').then((r) => (r.ok ? r.json() : [])).then((tous: any[]) => {
+      if (!Array.isArray(tous)) return;
+      const sauf = JSON.parse(box.dataset.sauf || '[]') as number[];
+      const liste = tous.filter((a) => !sauf.includes(a.id)).slice(0, Number(box.dataset.max));
+      if (!liste.length) return;
+      const mois = JSON.parse(box.dataset.months || '[]') as string[];
+      const nomPays = (p: string) => {
+        if (!/^[A-Z]{2}$/.test(p)) return p;
+        try { return new Intl.DisplayNames([box.dataset.lang || 'fr'], { type: 'region' }).of(p) || p; } catch { return p; }
+      };
+      for (const a of liste) {
+        const fig = document.createElement('figure'); fig.className = 'avis-card';
+        const q = document.createElement('blockquote'); q.lang = a.langue; q.style.whiteSpace = 'pre-line';
+        q.textContent = `${a.note ? '★'.repeat(a.note) + ' ' : ''}« ${String(a.texte).trim()} »`;
+        const cap = document.createElement('figcaption');
+        const b = document.createElement('strong'); b.textContent = a.prenom;
+        const sp = document.createElement('span'); sp.className = 'muted';
+        const [y, m] = String(a.mois || '').split('-');
+        const details = [a.voyage, m ? `${mois[Number(m) - 1]} ${y}` : ''].filter(Boolean).join(', ');
+        if (details) sp.textContent = ` · ${box.dataset.trip} : ${details}`;
+        cap.append(b, `, ${nomPays(a.pays)}`, sp); fig.append(q, cap); box.append(fig);
+      }
+      document.getElementById('avis-vide')?.remove();
+    }).catch(() => {});
+  }
+</script>

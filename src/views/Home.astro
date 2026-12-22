@@ -1,6 +1,7 @@
 ---
 import AvisList from '../components/AvisList.astro';
 import { avis } from '../data/avis';
+import AvisLive from '../components/AvisLive.astro';
 import { avisUi } from '../i18n/avis';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
@@ -168,7 +169,8 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
     <div class="container narrow">
       <p class="eyebrow">{tr.reviews_eyebrow}</p>
       <h2>{tr.reviews_h2}</h2>
-      {/* [À COMPLÉTER] ajouter de vrais avis clients ou le lien vers la fiche Google. Ne pas inventer d'avis. */}
+      {/* Avis n° 1 : écrit par le créateur du site, réservé à la page Avis */}
+      <AvisLive max={3} sauf={[1]} />
       <p class="muted">{tr.reviews_p} <a href={L(lang, '/avis/#laisser-un-avis')}>{tr.reviews_link}</a>.</p>
     </div>
   </section>

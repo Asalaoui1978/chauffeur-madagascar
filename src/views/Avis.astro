@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import AvisList from '../components/AvisList.astro';
+import AvisLive from '../components/AvisLive.astro';
 import AvisForm from '../components/AvisForm.astro';
 import { avis } from '../data/avis';
 import { L, t, parseUrl } from '../i18n';
@@ -24,7 +25,7 @@ const ui = avisUi[lang];
   </section>
   <section class="section">
     <div class="container narrow">
-      <div class="avis-grid" id="avis-live" data-trip={ui.trip} data-months={JSON.stringify(ui.months)}></div>
+      <AvisLive />
       {avis.length > 0 ? <AvisList items={avis} lang={lang} /> : <p class="muted" id="avis-vide">{ui.empty}</p>}
 
       <div class="conseil" id="laisser-un-avis" style="margin-top:2.5rem">
@@ -35,27 +36,3 @@ const ui = avisUi[lang];
     </div>
   </section>
 </Base>
-
-<script>
-  // Avis déposés sur le site et validés (base D1, voir worker/index.js)
-  const box = document.getElementById('avis-live');
-  if (box) {
-    fetch('/api/avis').then((r) => (r.ok ? r.json() : [])).then((liste: any[]) => {
-      if (!Array.isArray(liste) || !liste.length) return;
-      const mois = JSON.parse(box.dataset.months || '[]') as string[];
-      for (const a of liste) {
-        const fig = document.createElement('figure'); fig.className = 'avis-card';
-        const q = document.createElement('blockquote'); q.lang = a.langue;
-        q.textContent = `${a.note ? '★'.repeat(a.note) + ' ' : ''}« ${a.texte} »`;
-        const cap = document.createElement('figcaption');
-        const b = document.createElement('strong'); b.textContent = a.prenom;
-        const sp = document.createElement('span'); sp.className = 'muted';
-        const [y, m] = String(a.mois || '').split('-');
-        const quand = m ? `${mois[Number(m) - 1]} ${y}` : '';
-        sp.textContent = ` · ${box.dataset.trip}${a.voyage ? ` : ${a.voyage}` : ''}${quand ? `, ${quand}` : ''}`;
-        cap.append(b, `, ${a.pays}`, sp); fig.append(q, cap); box.append(fig);
-      }
-      document.getElementById('avis-vide')?.remove();
-    }).catch(() => {});
-  }
-</script>
