@@ -46,7 +46,7 @@ for lang, (titre, sous, leg, ouest, est, note) in T.items():
     for i, (s, l) in enumerate(zip(COL, leg)):
         y = 0.872 - i * 0.023
         ax.plot([0.04, 0.09], [y, y], transform=ax.transAxes, color=COL[s], lw=3); ax.text(0.105, y, l, transform=ax.transAxes, fontsize=9.2, va='center', color='#1f1a17')
-    ax.text(0.04, 0.774, note, transform=ax.transAxes, fontsize=7.6, color='#4d443d')
+    if any(g['approx'] for v in R.values() for g in v): ax.text(0.04, 0.774, note, transform=ax.transAxes, fontsize=7.6, color='#4d443d')
     ax.text(0.13, 0.56, ouest, transform=ax.transAxes, fontsize=12, style='italic', color='#5b8798', ha='center'); ax.text(0.87, 0.36, est, transform=ax.transAxes, fontsize=12, style='italic', color='#5b8798', ha='center')
     x0, y0, km = 48.9, -25.75, 200; d = km / (111.32 * 0.9)  # échelle à ~25° S corrigée
     ax.plot([x0, x0 + d], [y0, y0], color='#1f1a17', lw=2); ax.text(x0 + d / 2, y0 + .1, f'≈ {km} km', ha='center', fontsize=8.5)
