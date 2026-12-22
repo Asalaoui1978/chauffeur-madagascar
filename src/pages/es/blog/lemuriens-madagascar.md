@@ -47,7 +47,7 @@ Es el lémur más conocido y el más fácil de ver de cerca, porque pasa mucho t
 ### El sifaka, el bailarín
 Hecho para los árboles, cruza las pistas de pie, a saltos laterales. Se encuentra en el Oeste y en el Sur.
 
-<figure><picture><source srcset="/images/threepac/sifaka-danseur-piste-rouge.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-piste-rouge.jpg" alt="Un sifaka cruza la pista roja bailando" width="960" height="1280" loading="lazy" /></picture><figcaption>Un sifaka en la pista, en el Oeste de Madagascar.</figcaption></figure>
+<figure><picture><source srcset="/images/threepac/sifaka-danseur-gros-plan.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-gros-plan.jpg" alt="Un sifaka cruza la pista roja bailando" width="680" height="510" loading="lazy" /></picture><figcaption>Un sifaka en la pista.</figcaption></figure>
 
 ### El lémur dorado del bambú, el superviviente
 Se descubrió en 1986, y el parque de Ranomafana nació para protegerlo. Se alimenta sobre todo de bambú. Hace falta un buen guía y algo de suerte.

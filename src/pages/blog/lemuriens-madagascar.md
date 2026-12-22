@@ -49,7 +49,7 @@ C'est le lémurien le plus connu et le plus facile à approcher, car il passe be
 ### Le sifaka, le danseur
 Trop bien fait pour les arbres, il traverse les pistes debout, par bonds de côté. On le croise dans l'Ouest et le Sud.
 
-<figure><picture><source srcset="/images/threepac/sifaka-danseur-piste-rouge.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-piste-rouge.jpg" alt="Un sifaka traverse la piste rouge en dansant" width="960" height="1280" loading="lazy" /></picture><figcaption>Un sifaka sur la piste, dans l'Ouest de Madagascar.</figcaption></figure>
+<figure><picture><source srcset="/images/threepac/sifaka-danseur-gros-plan.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-gros-plan.jpg" alt="Un sifaka traverse la piste rouge en dansant" width="680" height="510" loading="lazy" /></picture><figcaption>Un sifaka sur la piste.</figcaption></figure>
 
 ### Le lémur bambou doré, le miraculé
 Il a été découvert en 1986, et le parc de Ranomafana a été créé pour le protéger. Il se nourrit surtout de bambou. Il faut un bon guide et un peu de chance.

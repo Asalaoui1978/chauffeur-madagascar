@@ -47,7 +47,7 @@ It is the best-known lemur and the easiest to see up close, because it spends a 
 ### The sifaka, the dancer
 Built for the trees, it crosses tracks upright, hopping sideways. You meet it in the West and the South.
 
-<figure><picture><source srcset="/images/threepac/sifaka-danseur-piste-rouge.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-piste-rouge.jpg" alt="A sifaka dancing across the red track" width="960" height="1280" loading="lazy" /></picture><figcaption>A sifaka on the track, in western Madagascar.</figcaption></figure>
+<figure><picture><source srcset="/images/threepac/sifaka-danseur-gros-plan.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-gros-plan.jpg" alt="A sifaka dancing across the red track" width="680" height="510" loading="lazy" /></picture><figcaption>A sifaka on the track.</figcaption></figure>
 
 ### The golden bamboo lemur, the survivor
 It was discovered in 1986, and Ranomafana park was created to protect it. It feeds mainly on bamboo. You need a good guide and a little luck.

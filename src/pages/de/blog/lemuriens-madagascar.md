@@ -47,7 +47,7 @@ Er ist der bekannteste Lemur und am leichtesten aus der Nähe zu sehen, weil er 
 ### Der Sifaka, der Tänzer
 Er ist für die Bäume gebaut und überquert Pisten aufrecht, in seitlichen Sprüngen. Man trifft ihn im Westen und im Süden.
 
-<figure><picture><source srcset="/images/threepac/sifaka-danseur-piste-rouge.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-piste-rouge.jpg" alt="Ein Sifaka tanzt über die rote Piste" width="960" height="1280" loading="lazy" /></picture><figcaption>Ein Sifaka auf der Piste im Westen Madagaskars.</figcaption></figure>
+<figure><picture><source srcset="/images/threepac/sifaka-danseur-gros-plan.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-gros-plan.jpg" alt="Ein Sifaka tanzt über die rote Piste" width="680" height="510" loading="lazy" /></picture><figcaption>Ein Sifaka auf der Piste.</figcaption></figure>
 
 ### Der Goldene Bambuslemur, die Entdeckung
 Er wurde 1986 entdeckt, und der Park Ranomafana entstand zu seinem Schutz. Er frisst vor allem Bambus. Man braucht einen guten Guide und etwas Glück.

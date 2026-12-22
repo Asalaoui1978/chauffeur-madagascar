@@ -47,7 +47,7 @@ Allo stato selvatico i lemuri vivono solo in Madagascar e nelle vicine Comore, d
 ### Il sifaka, il ballerino
 Fatto per gli alberi, attraversa le piste in piedi, a balzi laterali. Si incontra nell'Ovest e nel Sud.
 
-<figure><picture><source srcset="/images/threepac/sifaka-danseur-piste-rouge.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-piste-rouge.jpg" alt="Un sifaka attraversa la pista rossa danzando" width="960" height="1280" loading="lazy" /></picture><figcaption>Un sifaka sulla pista, nell'Ovest del Madagascar.</figcaption></figure>
+<figure><picture><source srcset="/images/threepac/sifaka-danseur-gros-plan.webp" type="image/webp" /><img src="/images/threepac/sifaka-danseur-gros-plan.jpg" alt="Un sifaka attraversa la pista rossa danzando" width="680" height="510" loading="lazy" /></picture><figcaption>Un sifaka sulla pista.</figcaption></figure>
 
 ### Il lemure dorato del bambù, il sopravvissuto
 È stato scoperto nel 1986, e il parco di Ranomafana è nato per proteggerlo. Si nutre soprattutto di bambù. Servono una buona guida e un po' di fortuna.
