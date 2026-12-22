@@ -29,6 +29,15 @@ jobs:
               console.log(name, path, 'images cassées :', bad.length, bad.slice(0, 5).join(' '));
               await p.screenshot({ path: `shots/${name}${path.replace(/\//g, '_')}.png`, fullPage: true });
             }
+            if (name === 'chromium') {
+              for (const [w, path] of [[1120, '/de/chauffeur/'], [1280, '/'], [390, '/'], [390, '/chauffeur/']]) {
+                await p.setViewportSize({ width: w, height: 1000 });
+                await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
+                console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight));
+                if (w === 390) { await p.click('#menu-toggle'); await p.screenshot({ path: `shots/menu${path.replace(/\//g, '_')}.png` }); await p.click('#menu-toggle'); }
+                await p.screenshot({ path: `shots/w${w}${path.replace(/\//g, '_')}.png`, clip: { x: 0, y: 0, width: w, height: 2600 }, fullPage: true });
+              }
+            }
             await b.close();
           }
           J
