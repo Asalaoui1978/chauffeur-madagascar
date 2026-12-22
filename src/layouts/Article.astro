@@ -9,7 +9,8 @@ import { L, t, parseUrl } from '../i18n';
 import { blogUi } from '../i18n/blog';
 
 const { frontmatter } = Astro.props;
-const { title, seoTitle, description, date, photo, keywords = [] } = frontmatter;
+const { title, seoTitle, description, date, photo, keywords = [], faq = [], faqTitle } = frontmatter;
+const questions = faq as { q: string; a: string }[]; // FAQ facultative, dans le frontmatter : faqTitle + faq [{ q, a }]
 const { lang } = parseUrl(Astro.url);
 const b = blogUi[lang];
 const p = getPhoto(photo);
@@ -36,7 +37,7 @@ const ld = {
   title={seoTitle ?? title}
   description={description}
   image={img}
-  jsonLd={ld}
+  jsonLd={questions.length ? [ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : ld}
   breadcrumb={[{ name: b.home, url: L(lang, '/') }, { name: 'Blog', url: blog }, { name: title, url }]}
 >
   <section class="hero small" style={img ? `--hero-img:url("${img}");padding:8rem 0 4rem` : undefined}>
@@ -50,6 +51,7 @@ const ld = {
     <article class="container narrow prose">
       <p class="lead">{description}</p>
       <slot />
+      {questions.length > 0 && <><h2>{faqTitle}</h2>{questions.map((x) => (<details><summary>{x.q}</summary><p>{x.a}</p></details>))}</>}
       <div class="conseil">
         <strong>{b.ctaTitle}</strong> {b.ctaText}
         <div class="actions" style="margin-top:.8rem">

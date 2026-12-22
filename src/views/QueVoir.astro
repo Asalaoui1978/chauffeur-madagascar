@@ -19,6 +19,7 @@ const bySlug = (s: string) => lieux.find((l) => l.slug === s);
 const phares = lieuxPhares.map((s) => ({ s, l: bySlug(s)!, x: q.lieux[s] }));
 const plus = queVoirPlus[lang];
 const faq = [...q.faq, ...plus.faq];
+const lemur = { fr: 'Lémuriens : lesquels voir, où et quand', en: 'Lemurs: which ones, where and when', de: 'Lemuren: welche, wo und wann', it: 'Lemuri: quali, dove e quando', es: 'Lémures: cuáles, dónde y cuándo' };
 const p0 = getPhoto('allee-des-baobabs');
 const abs = (p: string) => new URL(p, site.url).href;
 ---
@@ -95,6 +96,7 @@ const abs = (p: string) => new URL(p, site.url).href;
         <>
           <h3>{h}</h3>
           <ul>{envies[i]!.map((s) => bySlug(s)).filter(Boolean).map((l) => <li><a href={L(lang, `/guide/${l!.slug}/`)}>{l!.name}</a></li>)}</ul>
+          {i === 0 && <p><a href={L(lang, '/blog/lemuriens-madagascar/')}>{lemur[lang]}</a></p>}
         </>
       ))}
 
