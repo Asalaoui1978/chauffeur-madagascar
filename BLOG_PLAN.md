@@ -14,6 +14,7 @@ Règles d'écriture (pour chaque article) :
 - Dans les traductions, les liens internes sont préfixés par la langue : `/en/itineraires/...`, `/de/guide/...`, `/it/guide/...`, `/es/contact/`. Les noms de chemin restent en français.
 - Statut « prêt (drafts/blog/) » : l'article est déjà écrit dans `drafts/blog/{fr,en,de,it,es}/<slug>.md`. Ne le réécris pas : déplace les 5 fichiers vers `src/pages/blog/` et `src/pages/{en,de,it,es}/blog/`, mets la date du jour de publication, vérifie les faits (horaires, saisons) et corrige seulement ce qui a changé.
 - Les 5 versions doivent être publiées ensemble (les balises hreflang supposent que les 5 existent).
+- Pages à fort potentiel à citer dans chaque article quand c'est pertinent : `/que-voir/` (que voir à Madagascar) et `/carte/` (carte de Madagascar).
 - Pages ville à citer quand c'est pertinent : `/chauffeur/antananarivo/`, `/chauffeur/aeroport-ivato/`, `/chauffeur/nosy-be/`, `/chauffeur/morondava/`, `/chauffeur/tulear/` (préfixées par la langue dans les traductions).
 
 | # | Mois | Statut | Titre | Mot-clé principal | Photo | Liens internes clés |

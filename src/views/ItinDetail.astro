@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
+import { cartePlus, carteItin } from '../i18n/carte-plus';
 import { carteUi } from '../i18n/carte';
 import { getItineraires, getLieux } from '../data/localized';
 import { dayOffer, site, whatsappLink } from '../data/site';
@@ -76,7 +77,10 @@ const trip = {
 
       <h2>{tr.map_h2}</h2>
       <Carte points={points} traces={[{ slug: it.slug, nom: it.title, url: L(lang, `/itineraires/${it.slug}/`) }]} />
-      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></p>
+      <figure class="carte-img" style="max-width:460px;margin:1.5rem auto">
+        <a href={`${carteItin(lang, it.slug)}.jpg`}><picture><source srcset={`${carteItin(lang, it.slug)}.webp`} type="image/webp" /><img src={`${carteItin(lang, it.slug)}.jpg`} alt={cartePlus[lang].noms[it.slug as keyof typeof cartePlus.fr.noms]} width="1400" height="1900" loading="lazy" /></picture></a>
+        <figcaption><a href={`${carteItin(lang, it.slug)}.jpg`} download>{cartePlus[lang].dl}</a> · <a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></figcaption>
+      </figure>
 
       <h2>{tr.program_h2}</h2>
       <ol class="timeline">

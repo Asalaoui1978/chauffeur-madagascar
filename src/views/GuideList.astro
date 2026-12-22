@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
+import { queVoirUi } from '../i18n/que-voir';
 import { carteUi } from '../i18n/carte';
 import Photo from '../components/Photo.astro';
 import { getItineraires, getLieux } from '../data/localized';
@@ -29,7 +30,7 @@ const routeDe = (slug: string) => itineraires.filter((it) => it.route.includes(s
   <section class="section">
     <div class="container">
       <Carte points={lieux} ligne={false} />
-      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></p>
+      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a> · <a href={L(lang, '/que-voir/')}>{queVoirUi[lang].nav}</a></p>
 
       <p style="margin:1.5rem 0 0;font-weight:600">{tr.by_theme}</p>
       <div class="filters" data-group="theme" role="group">

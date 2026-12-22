@@ -5,6 +5,7 @@ import AvisLive from '../components/AvisLive.astro';
 import { avisUi } from '../i18n/avis';
 import Base from '../layouts/Base.astro';
 import { villes } from '../data/villes';
+import { queVoirUi } from '../i18n/que-voir';
 import { carteUi } from '../i18n/carte';
 import { prestaUi } from '../i18n/prestations';
 import Photo from '../components/Photo.astro';
@@ -172,7 +173,7 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
           </a>
         ))}
       </div>
-      <div class="actions"><a class="btn btn-ghost" href={L(lang, '/guide/')}>{tr.all_guide}</a><a class="btn btn-ghost" href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></div>
+      <div class="actions"><a class="btn btn-primary" href={L(lang, '/que-voir/')}>{queVoirUi[lang].nav}</a><a class="btn btn-ghost" href={L(lang, '/guide/')}>{tr.all_guide}</a><a class="btn btn-ghost" href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></div>
     </div>
   </section>
 

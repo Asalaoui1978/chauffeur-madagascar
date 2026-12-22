@@ -42,6 +42,7 @@ export const photos: Record<string, Photo> = {
   'baie-pirogues': { src: '/images/threepac/baie-pirogues.jpg', author: '', alt: 'Baie et village de pêcheurs avec ses pirogues' },
   'coucher-soleil': { src: '/images/threepac/coucher-soleil-mer.jpg', author: '', alt: 'Coucher de soleil sur la mer' },
 
+  'belo-sur-mer': { file: 'Boutre, Belo sur Mer, Madagascar (25965101002).jpg', author: 'krishna naudin', alt: 'Boutre à la coque bleue, voilier traditionnel, au mouillage à Belo-sur-Mer' },
   'allee-des-baobabs': { file: 'Allée des baobabs Morondava Madagascar.jpg', author: 'Cactus0625', alt: "L'Allée des Baobabs au lever du jour, près de Morondava" },
   morondava: { file: 'Walking the Avenue of the Baobabs.jpg', author: 'Gavin Evans', alt: "Habitants marchant sur l'Allée des Baobabs à Morondava" },
   'tsingy-de-bemaraha': { file: 'Tsingy de Bemaraha, Madagascar.jpg', author: 'Cactus0625', alt: 'Les pics calcaires des Tsingy de Bemaraha' },

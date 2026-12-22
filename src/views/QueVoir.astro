@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import Photo from '../components/Photo.astro';
+import { getLieux } from '../data/localized';
+import { durees } from '../data/durees';
+import { getPhoto, photoUrl } from '../data/photos';
+import { site, whatsappLink } from '../data/site';
+import { L, t, parseUrl } from '../i18n';
+import { carteUi } from '../i18n/carte';
+import { prestaUi } from '../i18n/prestations';
+import { queVoirUi, lieuxPhares, envies } from '../i18n/que-voir';
+const { lang } = parseUrl(Astro.url);
+const tr = t(lang);
+const q = queVoirUi[lang];
+const lieux = getLieux(lang);
+const bySlug = (s: string) => lieux.find((l) => l.slug === s);
+const phares = lieuxPhares.map((s) => ({ s, l: bySlug(s)!, x: q.lieux[s] }));
+const p0 = getPhoto('allee-des-baobabs');
+const abs = (p: string) => new URL(p, site.url).href;
+---
+<Base
+  title={q.title}
+  description={q.desc}
+  image={p0 ? photoUrl(p0, 1200) : undefined}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: q.nav, url: L(lang, '/que-voir/') }]}
+  jsonLd={[
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: q.h1, numberOfItems: phares.length, itemListElement: phares.map(({ s, l }, i) => ({ '@type': 'ListItem', position: i + 1, name: l.name, url: abs(L(lang, `/guide/${s}/`)) })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: q.faq.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } })) },
+  ]}
+>
+  <section class="hero small">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{q.nav}</li></ol></nav>
+      <h1>{q.h1}</h1>
+      <p class="lead">{q.lead}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <p class="narrow" style="margin:0 0 1.5rem">{q.intro}</p>
+      <h2>{q.listH}</h2>
+      <div class="grid grid-3">
+        {phares.map(({ s, l, x }, i) => (
+          <a class="card" href={L(lang, `/guide/${s}/`)}>
+            <div class="card-media"><Photo photoKey={s} width={700} label={l.name} eager={i === 0} /></div>
+            <div class="card-body">
+              <h3>{i + 1}. {l.name}</h3>
+              <p>{x.t}</p>
+              <p class="muted" style="font-size:.92rem;margin-bottom:0">⏱ {x.d} · 🗓 {x.s}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container">
+      <h2>{q.mapH}</h2>
+      <Carte points={phares.map((x) => x.l)} ligne={false} />
+      <p><a href={L(lang, '/carte/')}>{carteUi[lang].nav}</a></p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow prose">
+      <h2>{q.tabH}</h2>
+      <p>{q.tabP}</p>
+      <table>
+        <thead><tr><th>{q.c1}</th><th>{q.c2}</th><th>{q.c3}</th></tr></thead>
+        <tbody>{phares.map(({ s, l, x }) => <tr><td><a href={L(lang, `/guide/${s}/`)}>{l.name}</a></td><td>{x.d}</td><td>{x.s}</td></tr>)}</tbody>
+      </table>
+      <p><a href={L(lang, '/blog/quand-partir-madagascar/')}>{q.quand}</a></p>
+
+      <h2>{q.envH}</h2>
+      {q.env.map((h, i) => (
+        <>
+          <h3>{h}</h3>
+          <ul>{envies[i]!.map((s) => bySlug(s)).filter(Boolean).map((l) => <li><a href={L(lang, `/guide/${l!.slug}/`)}>{l!.name}</a></li>)}</ul>
+        </>
+      ))}
+
+      <h2>{q.tpsH}</h2>
+      <ul>
+        <li>{q.tps.un}</li>
+        <li><a href={L(lang, `/circuits/${durees[0]!.slug}/`)}>{q.tps.deux}</a></li>
+        <li><a href={L(lang, `/circuits/${durees[1]!.slug}/`)}>{q.tps.trois}</a></li>
+      </ul>
+
+      <h2>{q.horsH}</h2>
+      <p>{q.horsP}</p>
+
+      <h2>{q.faqH}</h2>
+      {q.faq.map(([a, b]) => (<details><summary>{a}</summary><p>{b}</p></details>))}
+
+      <div class="actions">
+        <a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
+        <a class="btn btn-whatsapp" href={whatsappLink(tr.wa_default)} target="_blank" rel="noopener">{tr.write_wa}</a>
+      </div>
+    </div>
+  </section>
+</Base>

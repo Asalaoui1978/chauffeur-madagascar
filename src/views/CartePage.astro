@@ -5,6 +5,8 @@ import { getItineraires, getLieux } from '../data/localized';
 import { site } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { carteUi } from '../i18n/carte';
+import { cartePlus, carteItin } from '../i18n/carte-plus';
+import { queVoirUi } from '../i18n/que-voir';
 import { prestaUi } from '../i18n/prestations';
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
@@ -14,6 +16,10 @@ const lieux = getLieux(lang);
 const points = [...new Set(itins.flatMap((it) => it.route))].map((s) => lieux.find((l) => l.slug === s)).filter((l): l is NonNullable<typeof l> => Boolean(l));
 const img = `/images/carte/${c.img}`;
 // Un trajet commun à deux itinéraires n'est listé qu'une fois
+const cp = cartePlus[lang];
+const pageUrl = new URL(L(lang, '/carte/'), site.url).href;
+// Crédit de marque simple (pas de mot-clé forcé dans le lien, contraire aux règles de Google)
+const code = `<figure><a href="${pageUrl}"><img src="${new URL(`${img}.jpg`, site.url).href}" alt="${c.nav}" width="700" height="1000" style="max-width:100%;height:auto"></a><figcaption>${cp.credit} : <a href="${pageUrl}">Chauffeur Madagascar</a></figcaption></figure>`;
 const vus = new Set<string>();
 const groupes = itins.map((it) => ({ it, trajets: it.jours.filter((j) => j.route && !vus.has(j.titre) && vus.add(j.titre)) }));
 ---
@@ -53,6 +59,23 @@ const groupes = itins.map((it) => ({ it, trajets: it.jours.filter((j) => j.route
     </div>
   </section>
   <section class="section">
+    <div class="container">
+      <h2>{cp.h}</h2>
+      <p>{cp.p}</p>
+      <div class="grid grid-4">
+        {itins.map((it) => {
+          const f = carteItin(lang, it.slug); const nom = cp.noms[it.slug as keyof typeof cp.noms];
+          return (
+            <figure class="carte-img">
+              <a href={`${f}.jpg`}><picture><source srcset={`${f}.webp`} type="image/webp" /><img src={`${f}.jpg`} alt={nom} width="1400" height="1900" loading="lazy" /></picture></a>
+              <figcaption><strong>{nom}</strong><br /><a href={`${f}.jpg`} download>{cp.dl}</a> · <a href={L(lang, `/itineraires/${it.slug}/`)}>{it.short}</a></figcaption>
+            </figure>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+  <section class="section alt">
     <div class="container narrow prose">
       <h2>{c.distH}</h2>
       <p>{c.distP}</p>
@@ -66,7 +89,24 @@ const groupes = itins.map((it) => ({ it, trajets: it.jours.filter((j) => j.route
           <p><a href={L(lang, `/itineraires/${it.slug}/`)}>{c.voir}</a></p>
         </>
       ))}
-      <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a></div>
+      <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a><a class="btn btn-ghost" href={L(lang, '/que-voir/')}>{queVoirUi[lang].nav}</a></div>
     </div>
   </section>
+  <section class="section">
+    <div class="container narrow">
+      <h2 id="partager">{cp.shareH}</h2>
+      <p>{cp.shareP}</p>
+      <textarea class="code-carte" id="code-carte" rows="6" readonly aria-label={cp.shareH}>{code}</textarea>
+      <div class="actions"><button class="btn btn-primary" id="copier" type="button" data-ok={cp.copied}>{cp.copy}</button></div>
+    </div>
+  </section>
+  <script>
+    const b = document.getElementById('copier') as HTMLButtonElement | null;
+    const z = document.getElementById('code-carte') as HTMLTextAreaElement | null;
+    b?.addEventListener('click', async () => {
+      if (!z) return;
+      try { await navigator.clipboard.writeText(z.value); } catch { z.select(); document.execCommand('copy'); }
+      b.textContent = b.dataset.ok ?? '';
+    });
+  </script>
 </Base>

@@ -1,0 +1,7 @@
+---
+import View from '../../views/QueVoir.astro';
+export function getStaticPaths() {
+  return ['en', 'de', 'it', 'es'].map((lang) => ({ params: { lang } }));
+}
+---
+<View />
