@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import CarteTouristique from '../components/CarteTouristique.astro';
 import Carte from '../components/Carte.astro';
 import Photo from '../components/Photo.astro';
 import { getLieux } from '../data/localized';
@@ -53,6 +54,9 @@ const abs = (p: string) => new URL(p, site.url).href;
         ))}
       </div>
     </div>
+  </section>
+  <section class="section">
+    <div class="container"><CarteTouristique lang={lang} /></div>
   </section>
   <section class="section alt">
     <div class="container">

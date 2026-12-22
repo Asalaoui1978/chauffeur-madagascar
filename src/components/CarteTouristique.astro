@@ -1,0 +1,16 @@
+---
+import { carteTour } from '../i18n/carte-touristique';
+import type { Lang } from '../i18n';
+interface Props { lang: Lang; eager?: boolean }
+const { lang, eager = false } = Astro.props;
+const c = carteTour[lang];
+---
+<h2 id="carte-touristique">{c.h}</h2>
+<p>{c.p}</p>
+<figure class="carte-img">
+  <a href={`${c.img}.jpg`}><picture><source srcset={`${c.img}.webp`} type="image/webp" /><img src={`${c.img}.jpg`} alt={c.alt} width="2200" height="2520" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} /></picture></a>
+</figure>
+<div class="actions">
+  <a class="btn btn-primary" href={`${c.img}.jpg`}>{c.jpg}</a>
+  <a class="btn btn-ghost" href={`${c.img}.pdf`}>{c.pdf}</a>
+</div>
