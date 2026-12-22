@@ -30,6 +30,9 @@ jobs:
               await p.screenshot({ path: `shots/${name}${path.replace(/\//g, '_')}.png`, fullPage: true });
             }
             if (name === 'chromium') {
+              await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
+              await p.click('#copier'); await p.waitForTimeout(500);
+              console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
               for (const [w, path] of [[1120, '/de/chauffeur/'], [1280, '/'], [390, '/'], [390, '/chauffeur/'], [390, '/carte/'], [1280, '/de/carte/'], [390, '/que-voir/'], [1280, '/it/que-voir/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
