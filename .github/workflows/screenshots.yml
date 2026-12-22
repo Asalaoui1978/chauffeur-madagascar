@@ -35,7 +35,9 @@ jobs:
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight));
                 if (w === 390) { await p.click('#menu-toggle'); await p.screenshot({ path: `shots/menu${path.replace(/\//g, '_')}.png` }); await p.click('#menu-toggle'); }
-                await p.screenshot({ path: `shots/w${w}${path.replace(/\//g, '_')}.png`, clip: { x: 0, y: 0, width: w, height: 2600 }, fullPage: true });
+                await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } scrollTo(0, 0); });
+                await p.waitForTimeout(1500);
+                await p.screenshot({ path: `shots/w${w}${path.replace(/\//g, '_')}.png`, clip: { x: 0, y: 0, width: w, height: Math.min(9000, await p.evaluate(() => document.body.scrollHeight)) }, fullPage: true });
               }
             }
             await b.close();
