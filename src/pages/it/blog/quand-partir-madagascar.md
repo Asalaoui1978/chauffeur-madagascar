@@ -89,3 +89,5 @@ Sì, adattando il percorso. Restate sulle strade asfaltate, scegliete il Sud-Ove
 - **Tra gennaio e marzo:** meglio il Sud-Ovest
 
 Avete già le date? [Scrivetemi](/it/contact/) in inglese o in francese: vi dico con sincerità quali strade sono percorribili in quel periodo e vi propongo un itinerario adatto. Il resto è nelle [info pratiche](/it/infos-pratiques/).
+
+Da leggere anche: [i 12 luoghi da vedere in Madagascar](/it/que-voir/), con durata e stagione, e la [cartina turistica da scaricare](/it/carte/).

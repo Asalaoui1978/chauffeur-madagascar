@@ -89,3 +89,5 @@ Oui, à condition d'adapter le circuit. Restez sur les routes goudronnées, vise
 - **Entre janvier et mars :** plutôt le Sud-Ouest
 
 Vous avez déjà vos dates ? [Envoyez-les-moi](/contact/) : je vous dis franchement quelles routes sont praticables à ce moment-là et je vous propose un itinéraire adapté. Le reste est dans les [infos pratiques](/infos-pratiques/).
+
+À lire aussi : [les 12 lieux à voir à Madagascar](/que-voir/), avec la durée et la saison de chacun, et la [carte touristique à télécharger](/carte/).

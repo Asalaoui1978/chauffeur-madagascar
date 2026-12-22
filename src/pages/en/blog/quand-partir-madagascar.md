@@ -89,3 +89,5 @@ Yes, if you adapt the route. Stay on paved roads, head for the South-West, set o
 - **January to March:** choose the South-West
 
 Already have your dates? [Send them to me](/en/contact/): I will tell you honestly which roads are passable at that time and suggest a suitable itinerary. You will find the rest in the [practical info](/en/infos-pratiques/).
+
+Read next: [the 12 best places to see in Madagascar](/en/que-voir/), with time needed and season, and the [tourist map to download](/en/carte/).

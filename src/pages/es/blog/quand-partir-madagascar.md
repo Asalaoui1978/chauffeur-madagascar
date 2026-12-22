@@ -89,3 +89,5 @@ Sí, si adapta el recorrido. Quédese en carreteras asfaltadas, elija el Suroest
 - **Entre enero y marzo:** mejor el Suroeste
 
 ¿Ya tiene sus fechas? [Escríbame](/es/contact/) en inglés o en francés: le diré con franqueza qué carreteras son transitables en ese momento y le propondré un itinerario adecuado. El resto está en la [información práctica](/es/infos-pratiques/).
+
+Lea también: [los 12 lugares que ver en Madagascar](/es/que-voir/), con duración y temporada, y el [mapa turístico para descargar](/es/carte/).

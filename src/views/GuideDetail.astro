@@ -1,4 +1,5 @@
 ---
+import { queVoirPlus } from '../i18n/que-voir-plus';
 import { ctaUi } from '../i18n/cta';
 import { ctaHorsRoutes } from '../i18n/cta-hors-routes';
 import { seoTitles } from '../data/i18n/seo-titles';
@@ -159,6 +160,7 @@ const attraction = {
       <aside class="cta-box">
         <h2>{l.horsRoutes ? ctaHorsRoutes[lang].h : ctaUi[lang].h(l.name)}</h2>
         <p>{l.horsRoutes ? ctaHorsRoutes[lang].p : ctaUi[lang].p}</p>
+        <p><a href={L(lang, '/que-voir/')}>{queVoirPlus[lang].vers}</a></p>
         <div class="actions">
           <a class="btn btn-whatsapp" href={whatsappLink(fill(tr.go_msg, { x: l.name }))} target="_blank" rel="noopener">{ctaUi[lang].btn}</a>
           <a class="btn btn-ghost" href={L(lang, '/itineraires/')}>{ctaUi[lang].itin}</a>

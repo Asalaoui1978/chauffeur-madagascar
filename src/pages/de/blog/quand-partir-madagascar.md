@@ -89,3 +89,5 @@ Ja, wenn Sie die Route anpassen. Bleiben Sie auf Asphaltstraßen, wählen Sie de
 - **Januar bis März:** am besten der Südwesten
 
 Ihre Reisedaten stehen schon fest? [Schreiben Sie mir](/de/contact/) auf Englisch oder Französisch: Ich sage Ihnen ehrlich, welche Straßen dann befahrbar sind, und schlage Ihnen eine passende Route vor. Mehr dazu finden Sie in den [praktischen Infos](/de/infos-pratiques/).
+
+Lesen Sie auch: [die 12 schönsten Sehenswürdigkeiten Madagaskars](/de/que-voir/) mit Dauer und Reisezeit sowie die [Touristenkarte zum Herunterladen](/de/carte/).

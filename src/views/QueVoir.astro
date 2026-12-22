@@ -4,12 +4,12 @@ import CarteTouristique from '../components/CarteTouristique.astro';
 import Carte from '../components/Carte.astro';
 import Photo from '../components/Photo.astro';
 import { getLieux } from '../data/localized';
-import { durees } from '../data/durees';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { carteUi } from '../i18n/carte';
 import { prestaUi } from '../i18n/prestations';
+import { queVoirPlus } from '../i18n/que-voir-plus';
 import { queVoirUi, lieuxPhares, envies } from '../i18n/que-voir';
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
@@ -17,6 +17,8 @@ const q = queVoirUi[lang];
 const lieux = getLieux(lang);
 const bySlug = (s: string) => lieux.find((l) => l.slug === s);
 const phares = lieuxPhares.map((s) => ({ s, l: bySlug(s)!, x: q.lieux[s] }));
+const plus = queVoirPlus[lang];
+const faq = [...q.faq, ...plus.faq];
 const p0 = getPhoto('allee-des-baobabs');
 const abs = (p: string) => new URL(p, site.url).href;
 ---
@@ -27,7 +29,7 @@ const abs = (p: string) => new URL(p, site.url).href;
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: q.nav, url: L(lang, '/que-voir/') }]}
   jsonLd={[
     { '@context': 'https://schema.org', '@type': 'ItemList', name: q.h1, numberOfItems: phares.length, itemListElement: phares.map(({ s, l }, i) => ({ '@type': 'ListItem', position: i + 1, name: l.name, url: abs(L(lang, `/guide/${s}/`)) })) },
-    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: q.faq.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } })) },
+    { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([a, b]) => ({ '@type': 'Question', name: a, acceptedAnswer: { '@type': 'Answer', text: b } })) },
   ]}
 >
   <section class="hero small">
@@ -67,6 +69,19 @@ const abs = (p: string) => new URL(p, site.url).href;
   </section>
   <section class="section">
     <div class="container narrow prose">
+      <h2>{plus.itiH}</h2>
+      {plus.itis.map((x) => (
+        <>
+          <h3>{x.h}</h3>
+          <ul>{x.e.map((e) => <li>{e}</li>)}</ul>
+          <p><a href={L(lang, x.href)}>{x.lien}</a></p>
+        </>
+      ))}
+      <p><a href={L(lang, '/circuits/madagascar-3-semaines/')}>{q.tps.trois}</a></p>
+
+      <h2>{plus.faireH}</h2>
+      <ul>{plus.faire.map(([x, s]) => <li><a href={L(lang, `/guide/${s}/`)}>{x}</a></li>)}</ul>
+
       <h2>{q.tabH}</h2>
       <p>{q.tabP}</p>
       <table>
@@ -83,18 +98,13 @@ const abs = (p: string) => new URL(p, site.url).href;
         </>
       ))}
 
-      <h2>{q.tpsH}</h2>
-      <ul>
-        <li>{q.tps.un}</li>
-        <li><a href={L(lang, `/circuits/${durees[0]!.slug}/`)}>{q.tps.deux}</a></li>
-        <li><a href={L(lang, `/circuits/${durees[1]!.slug}/`)}>{q.tps.trois}</a></li>
-      </ul>
-
-      <h2>{q.horsH}</h2>
-      <p>{q.horsP}</p>
+      <h2>{plus.horsH}</h2>
+      <p>{plus.horsP}</p>
+      <ul>{plus.hors.map((x) => <li>{x}</li>)}</ul>
 
       <h2>{q.faqH}</h2>
-      {q.faq.map(([a, b]) => (<details><summary>{a}</summary><p>{b}</p></details>))}
+      {faq.map(([a, b]) => (<details><summary>{a}</summary><p>{b}</p></details>))}
+      <p><a href={plus.officielUrl} target="_blank" rel="noopener">{plus.officiel}</a></p>
 
       <div class="actions">
         <a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
