@@ -7,8 +7,9 @@ interface Props { max?: number; sauf?: number[] }
 const { max = 100, sauf = [] } = Astro.props;
 const { lang } = parseUrl(Astro.url);
 const ui = avisUi[lang];
+const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a client of Patrick’s who then built this website', de: 'Kunde von Patrick und danach Ersteller dieser Website', it: 'cliente di Patrick, poi creatore di questo sito', es: 'cliente de Patrick y después creador de este sitio' }[lang];
 ---
-<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-trip={ui.trip} data-months={JSON.stringify(ui.months)}></div>
+<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)}></div>
 
 <script>
   const box = document.querySelector<HTMLElement>('[data-avis-live]');
@@ -32,7 +33,7 @@ const ui = avisUi[lang];
         const sp = document.createElement('span'); sp.className = 'muted';
         const [y, m] = String(a.mois || '').split('-');
         const details = [a.voyage, m ? `${mois[Number(m) - 1]} ${y}` : ''].filter(Boolean).join(', ');
-        if (details) sp.textContent = ` · ${box.dataset.trip} : ${details}`;
+        sp.textContent = (a.mention === 'createur' ? ` · ${box.dataset.createur}` : '') + (details ? ` · ${box.dataset.trip} : ${details}` : '');
         cap.append(b, `, ${nomPays(a.pays)}`, sp); fig.append(q, cap); box.append(fig);
       }
       document.getElementById('avis-vide')?.remove();

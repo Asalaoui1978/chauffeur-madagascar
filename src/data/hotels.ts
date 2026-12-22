@@ -66,7 +66,7 @@ export const hotels: Hotel[] = [
     de: 'Klimatisierte Zimmer mit Gartenblick, 2 km vom Bahnhof.',
     it: 'Camere climatizzate con vista sul giardino, a 2 km dalla stazione.',
     es: 'Habitaciones climatizadas con vistas al jardín, a 2 km de la estación.' } },
-  { nom: 'La Croix du Sud', ville: 'Fort-Dauphin', d: {
+  { nom: 'La Croix du Sud', ville: 'Fort-Dauphin', lieu: 'fort-dauphin', d: {
     fr: 'Au centre-ville, 32 chambres autour d’un jardin intérieur.',
     en: 'In the town centre, 32 rooms around an inner garden.',
     de: 'Im Stadtzentrum, 32 Zimmer rund um einen Innengarten.',

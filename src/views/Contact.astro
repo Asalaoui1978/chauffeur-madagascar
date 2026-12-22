@@ -4,11 +4,13 @@ import { getItineraires } from '../data/localized';
 import { site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { prixUi } from '../i18n/prix';
+import { tarifUi } from '../i18n/tarif';
 
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const itineraires = getItineraires(lang);
 const pu = prixUi[lang];
+const ta = tarifUi[lang];
 const joursParItin = Object.fromEntries(itineraires.map((it) => [it.slug, it.joursMin]));
 const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin: tr.m_itin };
 ---
@@ -28,6 +30,12 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
     <div class="container narrow">
       <h2>{tr.prices_h2}</h2>
       <p>{tr.prices_p}</p>
+      <h3>{ta.h}</h3>
+      <ul>{ta.oui.map((x) => <li>{x}</li>)}</ul>
+      <h3>{ta.nonH}</h3>
+      <ul>{ta.non.map((x) => <li>{x}</li>)}</ul>
+      <h3>{ta.cmpH}</h3>
+      <p>{ta.cmp}</p>
 
       <h2>{tr.project_h2}</h2>
       <form class="devis" id="devis">

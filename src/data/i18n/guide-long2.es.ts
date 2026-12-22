@@ -358,4 +358,8 @@ export const guideLong2: Record<string, GuideLong> = {
       ['Después', 'Barco Ankify–Nosy Be (≈ 45 min)'],
     ],
   },
+  'fort-dauphin': {
+    sections: [{"h": "Una ciudad nacida de un fuerte", "p": ["Fort-Dauphin debe su nombre al fuerte construido aquí en 1643 por la Compañía francesa de las Indias Orientales, en honor del Delfín, el futuro Luis XIV. Fue el primer asentamiento francés en Madagascar, abandonado en 1674.", "Hoy la ciudad es la capital de la región de Anosy, tierra de los antanosy. Más al oeste empieza Androy, la tierra seca de los antandroy, el «pueblo de las espinas»."]}, {"h": "Cuánto tiempo quedarse", "p": ["Calcule de 4 a 5 días: uno para la ciudad, Libanona y el Pic Saint-Louis, uno para la bahía de Lokaro, medio día para Nahampoana y dos días más si quiere dormir en Berenty.", "La subida al Pic Saint-Louis lleva unas horas: salga temprano, antes del calor, con agua y un guía local."]}, {"h": "¿Se puede ir en coche?", "p": ["Es posible, pero difícil. La RN13 sale de la RN7 en Ihosy y baja durante casi 500 km. Solo los últimos 108 km, entre Ambovombe y Fort-Dauphin, se han rehecho y se inauguraron en junio de 2026. El resto está en muy mal estado.", "La seguridad importa tanto como la carretera. Francia informa de enfrentamientos por robos de ganado en la zona de Anosy y Betroka: aconseja evitar los desplazamientos en la región y no viajar nunca de noche. El avión desde Antananarivo sigue siendo la opción más segura."]}],
+    pratique: [["Cómo llegar", "Se recomienda el avión desde Antananarivo"], ["Carretera", "RN13 desde Ihosy: casi 500 km, unos 400 en muy mal estado"], ["Estancia recomendada", "De 4 a 5 días"], ["Seguridad", "Consulte las recomendaciones oficiales antes de reservar; nunca viaje de noche"]],
+  },
 };

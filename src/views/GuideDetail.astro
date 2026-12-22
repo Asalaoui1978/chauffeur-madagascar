@@ -1,5 +1,6 @@
 ---
 import { ctaUi } from '../i18n/cta';
+import { ctaHorsRoutes } from '../i18n/cta-hors-routes';
 import { seoTitles } from '../data/i18n/seo-titles';
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
@@ -156,8 +157,8 @@ const attraction = {
       )}
 
       <aside class="cta-box">
-        <h2>{ctaUi[lang].h(l.name)}</h2>
-        <p>{ctaUi[lang].p}</p>
+        <h2>{l.horsRoutes ? ctaHorsRoutes[lang].h : ctaUi[lang].h(l.name)}</h2>
+        <p>{l.horsRoutes ? ctaHorsRoutes[lang].p : ctaUi[lang].p}</p>
         <div class="actions">
           <a class="btn btn-whatsapp" href={whatsappLink(fill(tr.go_msg, { x: l.name }))} target="_blank" rel="noopener">{ctaUi[lang].btn}</a>
           <a class="btn btn-ghost" href={L(lang, '/itineraires/')}>{ctaUi[lang].itin}</a>

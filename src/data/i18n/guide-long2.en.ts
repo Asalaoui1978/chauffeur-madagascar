@@ -358,4 +358,8 @@ export const guideLong2: Record<string, GuideLong> = {
       ['Next', 'Ankify–Nosy Be boat (≈ 45 min)'],
     ],
   },
+  'fort-dauphin': {
+    sections: [{"h": "A town born of a fort", "p": ["Fort Dauphin takes its name from the fort built here in 1643 by the French East India Company, in honour of the Dauphin, the future Louis XIV. It was the first French settlement in Madagascar and was abandoned in 1674.", "Today the town is the capital of the Anosy region, home of the Antanosy. Further west lies Androy, the dry land of the Antandroy, the \"people of the thorns\"."]}, {"h": "How long to stay", "p": ["Allow 4 to 5 days: one for the town, Libanona and Pic Saint-Louis, one for Lokaro Bay, half a day for Nahampoana, then two days if you want to sleep at Berenty.", "The climb up Pic Saint-Louis takes a few hours: start early, before the heat, with water and a local guide."]}, {"h": "Can you drive there?", "p": ["It is possible, but hard. The RN13 leaves the RN7 at Ihosy and runs south for nearly 500 km. Only the last 108 km, between Ambovombe and Fort Dauphin, have been rebuilt, and they opened in June 2026. The rest is in very poor condition.", "Safety matters as much as the road. France reports clashes linked to cattle theft in the Anosy and Betroka area: it advises avoiding travel in the region and says never to travel there at night. Flying from Antananarivo remains the safest option."]}],
+    pratique: [["Getting there", "Flying from Antananarivo is recommended"], ["By road", "RN13 from Ihosy: nearly 500 km, about 400 of them in very poor condition"], ["Suggested stay", "4 to 5 days"], ["Safety", "Check official travel advice before booking; never drive at night"]],
+  },
 };

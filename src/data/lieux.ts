@@ -1,5 +1,6 @@
 // Mini-guide : une fiche par lieu. Ajouter un lieu = ajouter un objet dans ce tableau.
 export type Lieu = {
+  horsRoutes?: boolean; // fiche du guide en dehors des circuits de Patrick
   slug: string;
   name: string;
   region: string;
@@ -462,6 +463,17 @@ export const lieux: Lieu[] = [
     ],
     conseil: "Sur l'île, pas besoin de mon 4x4 : on organise ensemble vos excursions en bateau, et je vous attends à Ankify pour la suite du voyage.",
   },
+  {
+    slug: 'fort-dauphin',
+    horsRoutes: true,
+    name: "Fort-Dauphin",
+    region: 'Anosy',
+    lat: -25.032, lng: 46.983,
+    description: "Fort-Dauphin (Tolagnaro), dans le Sud-Est de Madagascar : plages, pic Saint-Louis, baie de Lokaro, lémuriens, accès et conseils de sécurité.",
+    intro: "Entourée de plages sur trois côtés et dominée par le pic Saint-Louis, Fort-Dauphin (Tolagnaro en malgache) est la grande ville de l'extrême Sud-Est. On y vient pour l'océan, la montagne et les lémuriens, dans une région encore peu visitée.",
+    aVoir: ["La plage de Libanona, au pied de la ville", "Le pic Saint-Louis (529 m) et sa vue sur la ville et l'océan", "La baie de Lokaro et ses criques, près du village d'Evatra", "La réserve de Nahampoana, à 7 km : 50 hectares de jardin tropical et des lémuriens", "Le parc national d'Andohahela, à une quarantaine de kilomètres", "La réserve privée de Berenty, à prévoir sur 2 jours"],
+    conseil: "Venez de préférence en avion et lisez les conseils aux voyageurs de votre pays avant de réserver : la France recommande d'éviter les déplacements dans la région d'Anosy.",
+  },
 ];
 
 // Thèmes de chaque lieu, utilisés pour les filtres du mini-guide.
@@ -498,6 +510,7 @@ export const themesParLieu: Record<string, string[]> = {
   antsohihy: ['Aventure'],
   ambanja: ['Culture'],
   'nosy-be': ['Plages', 'Lémuriens'],
+  'fort-dauphin': ['Plages', 'Lémuriens', 'Randonnée'],
 };
 
 export const getLieu = (slug: string) => lieux.find((l) => l.slug === slug);

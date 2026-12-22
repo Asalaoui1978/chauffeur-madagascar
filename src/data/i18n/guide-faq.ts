@@ -5,6 +5,7 @@ type QA = [string, string][];
 
 export const guideFaq: Record<Lang, Record<string, QA>> = {
   fr: {
+    'fort-dauphin': [["Fort-Dauphin est-elle une destination sûre ?", "La France recommande d'éviter les déplacements dans la région d'Anosy et de Betroka, et proscrit la route de nuit. Lisez les conseils officiels à jour de votre pays avant de réserver, et arrivez plutôt en avion."], ["Où voir des lémuriens près de Fort-Dauphin ?", "À la réserve de Nahampoana, à 7 km de la ville, ou à la réserve privée de Berenty, à environ trois heures de route vers l'ouest."]],
     andasibe: [
       ["Peut-on visiter Andasibe en une journée depuis Tana ?", "Oui, mais on passe 6 à 8 heures sur la route aller-retour. Une nuit sur place permet la balade de nuit et l'entrée en forêt au lever du jour, quand les indris chantent."],
       ["Est-on sûr de voir l'indri ?", "Presque toujours dans la réserve d'Analamazaotra : plusieurs familles sont habituées aux visiteurs et les guides savent où les trouver."],
@@ -37,6 +38,7 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   en: {
+    'fort-dauphin': [["Is Fort Dauphin safe to visit?", "France advises avoiding travel in the Anosy and Betroka region, and never at night. Read your own government's current advice before booking, and fly in rather than drive."], ["Where can I see lemurs near Fort Dauphin?", "At Nahampoana reserve, 7 km from town, or at Berenty private reserve, about three hours' drive to the west."]],
     andasibe: [
       ['Can you visit Andasibe as a day trip from Tana?', 'Yes, but you spend 6 to 8 hours on the road there and back. A night there allows the night walk and entering the forest at daybreak, when the indris sing.'],
       ['Are you sure to see the indri?', 'Almost always in the Analamazaotra reserve: several families are used to visitors and the guides know where to find them.'],
@@ -69,6 +71,7 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   de: {
+    'fort-dauphin': [["Ist Fort-Dauphin ein sicheres Reiseziel?", "Frankreich rät von Reisen in der Region Anosy und Betroka ab und warnt vor Nachtfahrten. Lesen Sie vor der Buchung die aktuellen Hinweise Ihres Landes und reisen Sie lieber mit dem Flugzeug an."], ["Wo sieht man Lemuren bei Fort-Dauphin?", "Im Reservat Nahampoana, 7 km von der Stadt, oder im Privatreservat Berenty, etwa drei Fahrstunden westlich."]],
     andasibe: [
       ["Kann man Andasibe als Tagesausflug ab Tana besuchen?", "Ja, aber man verbringt hin und zurück 6 bis 8 Stunden auf der Straße. Eine Nacht vor Ort ermöglicht die Nachtwanderung und den Gang in den Wald bei Tagesanbruch, wenn die Indris singen."],
       ["Sieht man den Indri sicher?", "Im Reservat Analamazaotra fast immer: Mehrere Familien sind an Besucher gewöhnt, und die Guides wissen, wo sie zu finden sind."],
@@ -101,6 +104,7 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   it: {
+    'fort-dauphin': [["Fort-Dauphin è una destinazione sicura?", "La Francia raccomanda di evitare gli spostamenti nella regione di Anosy e Betroka, e di non viaggiare mai di notte. Leggete gli avvisi aggiornati del vostro paese prima di prenotare e arrivate piuttosto in aereo."], ["Dove vedere i lemuri vicino a Fort-Dauphin?", "Nella riserva di Nahampoana, a 7 km dalla città, o nella riserva privata di Berenty, a circa tre ore di strada verso ovest."]],
     andasibe: [
       ['Si può visitare Andasibe in giornata da Tana?', "Sì, ma si passano 6-8 ore in strada tra andata e ritorno. Una notte sul posto permette l'escursione notturna e l'ingresso nella foresta all'alba, quando gli indri cantano."],
       ["Si è sicuri di vedere l'indri?", 'Quasi sempre nella riserva di Analamazaotra: diverse famiglie sono abituate ai visitatori e le guide sanno dove trovarle.'],
@@ -133,6 +137,7 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   es: {
+    'fort-dauphin': [["¿Es seguro viajar a Fort-Dauphin?", "Francia aconseja evitar los desplazamientos en la región de Anosy y Betroka, y nunca viajar de noche. Lea las recomendaciones actualizadas de su país antes de reservar y llegue mejor en avión."], ["¿Dónde ver lémures cerca de Fort-Dauphin?", "En la reserva de Nahampoana, a 7 km de la ciudad, o en la reserva privada de Berenty, a unas tres horas por carretera hacia el oeste."]],
     andasibe: [
       ['¿Se puede visitar Andasibe en un día desde Tana?', 'Sí, pero se pasan de 6 a 8 horas en la carretera ida y vuelta. Una noche allí permite el paseo nocturno y entrar en el bosque al amanecer, cuando cantan los indris.'],
       ['¿Es seguro ver al indri?', 'Casi siempre en la reserva de Analamazaotra: varias familias están acostumbradas a los visitantes y los guías saben dónde encontrarlas.'],

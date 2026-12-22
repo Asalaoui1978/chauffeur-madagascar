@@ -16,3 +16,6 @@ CREATE INDEX IF NOT EXISTS avis_statut ON avis (statut, cree);
 
 -- Réglages : admin_hash = empreinte SHA-256 de la clé de la page /admin/avis
 CREATE TABLE IF NOT EXISTS config (cle TEXT PRIMARY KEY, valeur TEXT NOT NULL);
+
+-- Lien de l'auteur avec le projet, affiché à côté du nom ('createur' = créateur du site)
+-- ALTER TABLE avis ADD COLUMN mention TEXT;

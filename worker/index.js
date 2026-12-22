@@ -43,7 +43,7 @@ async function deposer(request, env) {
 }
 
 async function publies(env) {
-  const { results } = await env.DB.prepare("SELECT id, prenom, pays, voyage, mois, note, texte, langue FROM avis WHERE statut = 'publie' ORDER BY cree DESC LIMIT 100").all();
+  const { results } = await env.DB.prepare("SELECT id, prenom, pays, voyage, mois, note, texte, langue, mention FROM avis WHERE statut = 'publie' ORDER BY cree DESC LIMIT 100").all();
   return new Response(JSON.stringify(results), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
 }
 
