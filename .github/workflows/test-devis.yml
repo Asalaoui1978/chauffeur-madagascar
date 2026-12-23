@@ -1,0 +1,40 @@
+# Test réel du formulaire de devis sur le site en ligne (à la demande). Crée des lignes « TEST AUTO » à supprimer ensuite.
+name: Test du formulaire de devis
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+      - run: |
+          cat > t.mjs <<'JS'
+          import { chromium } from 'playwright';
+          const H = 'https://chauffeurmadagascar.com';
+          const b = await chromium.launch();
+          let echec = 0;
+          for (const [w, path] of [[390, '/contact/'], [1190, '/de/contact/']]) {
+            const p = await b.newPage({ viewport: { width: w, height: 850 } });
+            await p.addInitScript(() => localStorage.setItem('interne', '1'));
+            const err = []; p.on('pageerror', (e) => err.push(e.message));
+            await p.goto(H + path, { waitUntil: 'load' });
+            await p.fill('[name=prenom]', 'TEST AUTO');
+            await p.fill('[name=contact]', 'abc');
+            await p.click('#devis button[type=submit]');
+            const refuse = await p.evaluate(() => !document.getElementById('contact').checkValidity());
+            await p.fill('[name=contact]', 'test@example.com');
+            await p.fill('[name=debut]', '2027-06-01'); await p.fill('[name=fin]', '2027-06-10');
+            await p.fill('[name=message]', 'Test automatique, à supprimer');
+            await p.waitForTimeout(3500);
+            await p.click('#devis button[type=submit]');
+            await p.waitForSelector('#devis-ok:not([hidden])', { timeout: 15000 });
+            const r = await p.evaluate(() => ({ titre: document.getElementById('devis-titre').textContent, wa: decodeURIComponent(document.getElementById('devis-wa').href), cache: document.getElementById('devis').hidden, debord: document.documentElement.scrollWidth - innerWidth }));
+            console.log('DEVIS', path, 'adresse invalide refusée:', refuse, JSON.stringify(r), 'erreurs', err);
+            if (!r.cache || !refuse || err.length) echec = 1;
+            await p.close();
+          }
+          await b.close(); process.exit(echec);
+          JS
+          node t.mjs

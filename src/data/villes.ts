@@ -31,7 +31,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Antananarivo',
-        title: 'Location voiture Antananarivo avec chauffeur : 50 €/jour, 4x4',
+        title: 'Location voiture Antananarivo avec chauffeur : 50 €/jour',
         description: "Location de 4x4 avec chauffeur à Antananarivo (Tana), 50 €/jour hors carburant : accueil à Ivato, visites, excursions et départ des circuits. Devis gratuit.",
         h1: 'Location de voiture avec chauffeur à Antananarivo',
         intro: [
@@ -168,7 +168,7 @@ export const villes: Ville[] = [
       },
       it: {
         name: 'Aeroporto di Ivato',
-        title: "Trasferimento dall'aeroporto di Ivato (Tana) con autista privato",
+        title: "Transfer aeroporto Ivato (Tana) con autista privato",
         description: "Trasferimento privato dall'aeroporto di Ivato (Tana): accoglienza all'uscita, aiuto con i bagagli, tragitto verso l'hotel o partenza diretta per il circuito.",
         h1: "Trasferimento dall'aeroporto di Ivato",
         intro: [
@@ -184,7 +184,7 @@ export const villes: Ville[] = [
       },
       es: {
         name: 'Aeropuerto de Ivato',
-        title: 'Traslado desde el aeropuerto de Ivato (Tana) con chófer privado',
+        title: 'Traslado aeropuerto de Ivato (Tana) con chófer privado',
         description: 'Traslado privado desde el aeropuerto de Ivato (Tana): recibimiento a la salida, ayuda con el equipaje, trayecto al hotel o salida directa al circuito.',
         h1: 'Traslado desde el aeropuerto de Ivato',
         intro: [
@@ -330,7 +330,7 @@ export const villes: Ville[] = [
       },
       de: {
         name: "Morondava",
-        title: "Fahrer in Morondava: Baobab-Allee, Kirindy und die Tsingy im 4x4",
+        title: "4x4 mit Fahrer in Morondava: Baobab-Allee, Kirindy, Tsingy",
         description: "Fahrer und 4x4 in Morondava: Baobab-Allee, Wald von Kirindy, Belo-sur-Mer und die Tsingy de Bemaraha. Ausflüge von 2 bis 6 Tagen oder die große Westküstenschleife.",
         h1: "Fahrer und 4x4 in Morondava",
         intro: [
@@ -346,7 +346,7 @@ export const villes: Ville[] = [
       },
       it: {
         name: 'Morondava',
-        title: 'Autista a Morondava: Viale dei Baobab, Kirindy e Tsingy in 4x4',
+        title: '4x4 con autista a Morondava: Baobab, Kirindy, Tsingy',
         description: 'Autista e 4x4 a Morondava: Viale dei Baobab, foresta di Kirindy, Belo-sur-Mer e Tsingy de Bemaraha. Circuiti da 2 a 6 giorni o il grande anello della costa Ovest.',
         h1: 'Autista e 4x4 a Morondava',
         intro: [
