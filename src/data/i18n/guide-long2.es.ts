@@ -100,6 +100,10 @@ export const guideLong2: Record<string, GuideLong> = {
         "La meseta está a unos 950 metros de altitud media, a lo largo de unos 90 kilómetros de la RN7 entre Ihosy y Ranohira. La sabana está salpicada de termiteros gigantes y se pueden ver aguiluchos y lechuzas campestres.",
         "Ihosy, al principio de la meseta, es la capital histórica de los bara, pastores seminómadas cuya cultura gira en torno al cebú. También es un cruce: de aquí sale la RN13 hacia Fort-Dauphin.",
       ]},
+      { h: "¿Horombe o Ihorombe?", p: [
+        "Se usan los dos nombres. Horombe, o Ihorombe, designa la meseta. Ihorombe es también el nombre oficial de la región, cuya capital es Ihosy: casi 420.000 habitantes en el censo de 2018, en su gran mayoría bara.",
+        "En la RN7, Ihosy está en el kilómetro 604 desde Tana, y Ranohira, la puerta del Isalo, en el kilómetro 697.",
+      ]},
       { h: 'El salvaje oeste malgache', p: [
         'Después de Ihosy, la RN7 avanza en línea recta por la meseta de Horombe, una inmensa sabana de hierba dorada sin árboles y casi sin pueblos durante decenas de kilómetros. Es uno de los paisajes más impactantes del viaje: un cielo inmenso, rebaños de cebúes y, a lo lejos, las primeras crestas de Isalo.',
         'Llenamos el depósito en Ihosy, porque después no hay nada. Siempre paro para una foto en medio de la nada: un verdadero momento de silencio y espacio.',
@@ -184,23 +188,29 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
-      { h: "El pueblo que inventó las reservas de pulpo", p: [
-        "En 2004, los pescadores de Andavadoaka cerraron temporalmente una zona de pesca de pulpo, con la ONG Blue Ventures, para que el recurso se recuperara. Al reabrirla, las capturas aumentaron mucho, y este modelo de cierre temporal se ha reproducido desde entonces más de 300 veces en Madagascar y otros lugares.",
-        "Andavadoaka se unió después a sus vecinos para crear Velondriake, la primera área marina gestionada localmente de Madagascar. Velondriake significa «vivir con el mar» en lengua vezo.",
+      { h: "Qué ver y qué hacer en Andavadoaka", p: [
+        "El bosque de baobabs: árboles bajos y panzudos en medio del matorral espinoso, muy cerca del pueblo. Vaya temprano por la mañana o al final de la tarde, cuando la luz enrojece los troncos.",
+        "La laguna: se nada y se observan los peces con gafas y tubo. Traiga los suyos, no siempre hay material allí.",
+        "Una salida en piragua de vela con un pescador vezo, hacia islotes como Nosy Hao.",
+        "El propio pueblo: el regreso de las piraguas a la playa y, con marea baja, las mujeres que pescan pulpo en el arrecife.",
       ]},
-      { h: 'El fin del mundo', p: [
-        'Andavadoaka es un pueblo vezo aislado en la pista de arena entre Tulear y Morombe. Lagunas turquesa, arrecifes de coral, baobabs y casi ningún turista: es una de las etapas más bonitas de la costa Oeste. El pueblo es conocido por la protección del mar gestionada por las comunidades.',
-        'Se viene por la calma, el buceo y el snorkel, los paseos en piragua y las puestas de sol sobre el océano.',
+      { h: "Cómo llegar a Andavadoaka", p: [
+        "Desde Tulear, calcule unos 200 km de pista de arena por Ifaty, es decir, de 7 a 9 horas. Salimos al amanecer, solo en 4x4 y en la estación seca.",
+        "Desde Morombe, al norte, son unos cincuenta kilómetros y unas dos horas. Andavadoaka es, por tanto, una etapa natural entre Tulear, Belo-sur-Mer y Morondava.",
       ]},
-      { h: 'La pista', p: [
-        'La pista desde Tulear es larga y arenosa: salimos al amanecer, solo en 4x4 y en la estación seca. Andavadoaka es una etapa natural de la gran travesía costera Tulear–Morondava.',
+      { h: "El pueblo de las reservas de pulpo", p: [
+        "En noviembre de 2004, con la ONG Blue Ventures, los pescadores de Andavadoaka cerraron una zona de pesca de pulpo durante siete meses. Al reabrirla, los pulpos eran claramente más grandes. Desde entonces, el modelo se ha repetido más de 300 veces en Madagascar y en otros lugares.",
+        "En 2006, los pueblos vecinos se unieron para crear Velondriake, un área marina gestionada por sus habitantes, donde viven más de 7.000 personas. Velondriake significa «vivir con el mar» en lengua vezo.",
       ]},
     ],
     pratique: [
-      ['Acceso', 'Pista de arena desde Tulear, un largo día en 4x4'],
-      ['Estancia recomendada', '2 noches'],
-      ['Temporada', 'De abril a noviembre'],
-      ['Vehículo', '4x4 obligatorio'],
+      ["Dónde", "Costa Suroeste, al sur de Morombe"],
+      ["Desde Tulear", "≈ 200 km de pista, de 7 a 9 h"],
+      ["Desde Morombe", "≈ 50 km, unas 2 h"],
+      ["Estancia recomendada", "2 noches"],
+      ["Temporada", "De abril a noviembre"],
+      ["Vehículo", "4x4 obligatorio"],
+      ["Qué llevar", "Efectivo, gafas y tubo, protección solar, linterna"],
     ],
   },
   morombe: {

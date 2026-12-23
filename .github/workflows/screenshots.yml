@@ -33,7 +33,7 @@ jobs:
               await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
               await p.click('#copier'); await p.waitForTimeout(500);
               console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
-              for (const [w, path] of [[1190, '/tripack/'], [1280, '/guide/'], [1280, '/'], [1280, '/chauffeur/'], [1280, '/chauffeur/antananarivo/'], [1280, '/guide/fort-dauphin/'], [1280, '/guide/kirindy/'], [1280, '/que-voir/'], [1280, '/blog/'], [390, '/']]) {
+              for (const [w, path] of [[1190, '/guide/andavadoaka/'], [390, '/it/guide/andavadoaka/'], [390, '/en/guide/andavadoaka/'], [1190, '/de/guide/andavadoaka/'], [390, '/guide/plateau-horombe/'], [1190, '/es/guide/plateau-horombe/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight), 'écart logo-menu', await p.evaluate(() => { const c = document.querySelector('.site-header .container'); return Math.round(document.querySelector('.nav').getBoundingClientRect().left - c.children[0].getBoundingClientRect().right); }));

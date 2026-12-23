@@ -136,7 +136,7 @@ export const lieux: Lieu[] = [
     name: "Plateau de l'Horombe",
     region: 'Ihorombe',
     lat: -22.6, lng: 45.95,
-    description: "Le plateau de l'Horombe : une immense savane traversée par la RN7, entre Ihosy et Ranohira. Le Far West malgache.",
+    description: "Le plateau de l'Horombe (ou Ihorombe) : 90 km de savane sur la RN7, entre Ihosy et l'Isalo. Paysages, pays bara, temps de route et conseils de sécurité.",
     intro: "Après Ihosy, la route file tout droit à travers une savane infinie. Pas un village pendant des dizaines de kilomètres : c'est le grand vide, le ciel à perte de vue.",
     aVoir: [
       'Les lignes droites et les horizons immenses',
@@ -234,7 +234,7 @@ export const lieux: Lieu[] = [
     name: 'Andavadoaka',
     region: 'Atsimo-Andrefana',
     lat: -22.070, lng: 43.240,
-    description: "Andavadoaka, village vezo isolé sur la piste de la côte Ouest de Madagascar : lagons, récifs et calme absolu.",
+    description: "Andavadoaka, village vezo de la côte Ouest de Madagascar : forêt de baobabs, lagon, pirogue. Que faire, combien de temps rester et comment venir en 4x4.",
     intro: "Sur la piste de sable entre Tuléar et Morombe, Andavadoaka est un bout du monde : lagons turquoise, récifs, villages vezo, et presque pas de touristes.",
     aVoir: [
       'Les lagons et la barrière de corail',

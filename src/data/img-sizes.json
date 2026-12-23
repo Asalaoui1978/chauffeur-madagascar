@@ -378,5 +378,21 @@
   "/images/wm/ifaty-beach-madagascar-1600.jpg": [
     1600,
     1200
+  ],
+  "/images/wm/baobab-forest-andavadoaka-madagascar-panoramio-1600.jpg": [
+    1600,
+    800
+  ],
+  "/images/wm/baobab-forest-andavadoaka-madagascar-panoramio-800.jpg": [
+    800,
+    400
+  ],
+  "/images/wm/paysage-a-andavadoaka-baobab-et-vegetation-xerophyte-region-atsimo-andrefana-madagascar-1600.jpg": [
+    1600,
+    1067
+  ],
+  "/images/wm/paysage-a-andavadoaka-baobab-et-vegetation-xerophyte-region-atsimo-andrefana-madagascar-800.jpg": [
+    800,
+    533
   ]
 }

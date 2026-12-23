@@ -5,6 +5,17 @@ type QA = [string, string][];
 
 export const guideFaq: Record<Lang, Record<string, QA>> = {
   fr: {
+    "andavadoaka": [
+      ["Combien de jours rester à Andavadoaka ?", "Deux nuits : la journée entière entre les deux permet de voir les baobabs, de nager dans le lagon et de sortir en pirogue. Une seule nuit, c'est surtout de la route."],
+      ["Peut-on aller à Andavadoaka sans 4x4 ?", "Non, pas avec une voiture ordinaire : la piste depuis Tuléar est du sable sur presque toute sa longueur. Il faut un 4x4 et un chauffeur qui la connaît."],
+      ["Quelle est la meilleure période pour Andavadoaka ?", "La saison sèche, d'avril à novembre. En saison des pluies, certaines portions de piste deviennent impraticables."],
+      ["Peut-on combiner Andavadoaka avec l'Allée des Baobabs ?", "Oui : en remontant la côte par Morombe et Belo-sur-Mer, on rejoint Morondava et l'Allée des Baobabs. C'est l'itinéraire Côte Ouest de Tripack."],
+    ],
+    "plateau-horombe": [
+      ["Où se trouve le plateau de l'Horombe ?", "Dans le Sud de Madagascar, sur la RN7, entre Ihosy et Ranohira. On le traverse juste avant d'arriver au parc national de l'Isalo."],
+      ["Combien de temps faut-il pour traverser l'Horombe ?", "Environ 1 h 30 à 2 h pour les 93 km entre Ihosy et Ranohira, sans compter les arrêts photo."],
+      ["La traversée de l'Horombe est-elle sûre ?", "La région connaît des vols de zébus, et des attaques ont déjà eu lieu sur la route. On traverse donc toujours de jour, plein fait à Ihosy. Consultez aussi les conseils aux voyageurs de votre pays avant de partir."],
+    ],
     'fort-dauphin': [["Fort-Dauphin est-elle une destination sûre ?", "La France recommande d'éviter les déplacements dans la région d'Anosy et de Betroka, et proscrit la route de nuit. Lisez les conseils officiels à jour de votre pays avant de réserver, et arrivez plutôt en avion."], ["Où voir des lémuriens près de Fort-Dauphin ?", "À la réserve de Nahampoana, à 7 km de la ville, ou à la réserve privée de Berenty, à environ trois heures de route vers l'ouest."]],
     andasibe: [
       ["Peut-on visiter Andasibe en une journée depuis Tana ?", "Oui, mais on passe 6 à 8 heures sur la route aller-retour. Une nuit sur place permet la balade de nuit et l'entrée en forêt au lever du jour, quand les indris chantent."],
@@ -38,6 +49,17 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   en: {
+    "andavadoaka": [
+      ["How many days should I spend in Andavadoaka?", "Two nights: the full day in between leaves time for the baobabs, a swim in the lagoon and a pirogue trip. With only one night, you mostly see the road."],
+      ["Can I reach Andavadoaka without a 4x4?", "Not in an ordinary car: the track from Tulear is sand almost all the way. You need a 4x4 and a driver who knows it."],
+      ["When is the best time to visit Andavadoaka?", "The dry season, from April to November. In the rainy season, some stretches of the track become impassable."],
+      ["Can I combine Andavadoaka with the Avenue of the Baobabs?", "Yes: heading up the coast through Morombe and Belo-sur-Mer brings you to Morondava and the Avenue of the Baobabs. That is Tripack's West Coast itinerary."],
+    ],
+    "plateau-horombe": [
+      ["Where is the Horombe plateau?", "In southern Madagascar, on the RN7, between Ihosy and Ranohira. You cross it just before reaching Isalo National Park."],
+      ["How long does it take to cross the Horombe plateau?", "About 1.5 to 2 hours for the 93 km between Ihosy and Ranohira, not counting photo stops."],
+      ["Is it safe to cross the Horombe plateau?", "Zebu theft is common in the region, and there have been attacks on the road. So we always cross in daylight, with a full tank from Ihosy. Check your own government's travel advice before you go too."],
+    ],
     'fort-dauphin': [["Is Fort Dauphin safe to visit?", "France advises avoiding travel in the Anosy and Betroka region, and never at night. Read your own government's current advice before booking, and fly in rather than drive."], ["Where can I see lemurs near Fort Dauphin?", "At Nahampoana reserve, 7 km from town, or at Berenty private reserve, about three hours' drive to the west."]],
     andasibe: [
       ['Can you visit Andasibe as a day trip from Tana?', 'Yes, but you spend 6 to 8 hours on the road there and back. A night there allows the night walk and entering the forest at daybreak, when the indris sing.'],
@@ -71,6 +93,17 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   de: {
+    "andavadoaka": [
+      ["Wie viele Tage sollte man in Andavadoaka bleiben?", "Zwei Nächte: Der ganze Tag dazwischen reicht für die Baobabs, ein Bad in der Lagune und eine Pirogenfahrt. Bei nur einer Nacht sieht man vor allem die Straße."],
+      ["Kommt man ohne 4x4 nach Andavadoaka?", "Nicht mit einem normalen Auto: Die Piste ab Tulear besteht fast durchgehend aus Sand. Man braucht einen Geländewagen und einen Fahrer, der sie kennt."],
+      ["Was ist die beste Reisezeit für Andavadoaka?", "Die Trockenzeit von April bis November. In der Regenzeit werden manche Abschnitte der Piste unpassierbar."],
+      ["Lässt sich Andavadoaka mit der Baobab-Allee verbinden?", "Ja: Die Küste hinauf über Morombe und Belo-sur-Mer gelangt man nach Morondava und zur Baobab-Allee. Das ist die Westküsten-Route von Tripack."],
+    ],
+    "plateau-horombe": [
+      ["Wo liegt das Horombe-Plateau?", "Im Süden Madagaskars an der RN7, zwischen Ihosy und Ranohira. Man überquert es kurz vor dem Isalo-Nationalpark."],
+      ["Wie lange dauert die Fahrt über das Horombe-Plateau?", "Etwa 1,5 bis 2 Stunden für die 93 km zwischen Ihosy und Ranohira, ohne Fotostopps."],
+      ["Ist die Fahrt über das Horombe-Plateau sicher?", "In der Region kommt es zu Zebudiebstählen, und es gab bereits Überfälle auf der Straße. Wir fahren deshalb immer bei Tageslicht und tanken vorher in Ihosy. Lesen Sie vor der Reise auch die Reisehinweise Ihres Landes."],
+    ],
     'fort-dauphin': [["Ist Fort-Dauphin ein sicheres Reiseziel?", "Frankreich rät von Reisen in der Region Anosy und Betroka ab und warnt vor Nachtfahrten. Lesen Sie vor der Buchung die aktuellen Hinweise Ihres Landes und reisen Sie lieber mit dem Flugzeug an."], ["Wo sieht man Lemuren bei Fort-Dauphin?", "Im Reservat Nahampoana, 7 km von der Stadt, oder im Privatreservat Berenty, etwa drei Fahrstunden westlich."]],
     andasibe: [
       ["Kann man Andasibe als Tagesausflug ab Tana besuchen?", "Ja, aber man verbringt hin und zurück 6 bis 8 Stunden auf der Straße. Eine Nacht vor Ort ermöglicht die Nachtwanderung und den Gang in den Wald bei Tagesanbruch, wenn die Indris singen."],
@@ -104,6 +137,17 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   it: {
+    "andavadoaka": [
+      ["Quanti giorni restare ad Andavadoaka?", "Due notti: la giornata intera nel mezzo basta per i baobab, un bagno nella laguna e una gita in piroga. Con una sola notte si vede soprattutto la strada."],
+      ["Si può arrivare ad Andavadoaka senza 4x4?", "Non con un'auto normale: la pista da Tulear è di sabbia quasi per intero. Servono un 4x4 e un autista che la conosca."],
+      ["Qual è il periodo migliore per andare ad Andavadoaka?", "La stagione secca, da aprile a novembre. Durante le piogge alcuni tratti della pista diventano impraticabili."],
+      ["Si può abbinare Andavadoaka al Viale dei Baobab?", "Sì: risalendo la costa per Morombe e Belo-sur-Mer si raggiungono Morondava e il Viale dei Baobab. È l'itinerario Costa Ovest di Tripack."],
+    ],
+    "plateau-horombe": [
+      ["Dove si trova l'altopiano dell'Horombe?", "Nel Sud del Madagascar, sulla RN7, tra Ihosy e Ranohira. Lo si attraversa poco prima di arrivare al parco nazionale dell'Isalo."],
+      ["Quanto tempo serve per attraversare l'Horombe?", "Circa 1 ora e mezza o 2 ore per i 93 km tra Ihosy e Ranohira, senza contare le soste per le foto."],
+      ["È sicuro attraversare l'Horombe?", "Nella regione ci sono furti di zebù e in passato si sono verificati assalti sulla strada. Per questo si attraversa sempre di giorno, dopo aver fatto il pieno a Ihosy. Prima di partire consultate anche gli avvisi ufficiali del vostro Paese."],
+    ],
     'fort-dauphin': [["Fort-Dauphin è una destinazione sicura?", "La Francia raccomanda di evitare gli spostamenti nella regione di Anosy e Betroka, e di non viaggiare mai di notte. Leggete gli avvisi aggiornati del vostro paese prima di prenotare e arrivate piuttosto in aereo."], ["Dove vedere i lemuri vicino a Fort-Dauphin?", "Nella riserva di Nahampoana, a 7 km dalla città, o nella riserva privata di Berenty, a circa tre ore di strada verso ovest."]],
     andasibe: [
       ['Si può visitare Andasibe in giornata da Tana?', "Sì, ma si passano 6-8 ore in strada tra andata e ritorno. Una notte sul posto permette l'escursione notturna e l'ingresso nella foresta all'alba, quando gli indri cantano."],
@@ -137,6 +181,17 @@ export const guideFaq: Record<Lang, Record<string, QA>> = {
     ],
   },
   es: {
+    "andavadoaka": [
+      ["¿Cuántos días quedarse en Andavadoaka?", "Dos noches: el día completo entre ambas permite ver los baobabs, nadar en la laguna y salir en piragua. Con una sola noche, se ve sobre todo la carretera."],
+      ["¿Se puede llegar a Andavadoaka sin 4x4?", "No con un coche normal: la pista desde Tulear es de arena casi por completo. Hace falta un 4x4 y un conductor que la conozca."],
+      ["¿Cuál es la mejor época para ir a Andavadoaka?", "La estación seca, de abril a noviembre. En la época de lluvias, algunos tramos de la pista quedan impracticables."],
+      ["¿Se puede combinar Andavadoaka con la Avenida de los Baobabs?", "Sí: subiendo por la costa, por Morombe y Belo-sur-Mer, se llega a Morondava y a la Avenida de los Baobabs. Es el itinerario Costa Oeste de Tripack."],
+    ],
+    "plateau-horombe": [
+      ["¿Dónde está la meseta del Horombe?", "En el Sur de Madagascar, en la RN7, entre Ihosy y Ranohira. Se cruza justo antes de llegar al parque nacional del Isalo."],
+      ["¿Cuánto se tarda en cruzar el Horombe?", "Entre 1 h 30 y 2 h para los 93 km que separan Ihosy de Ranohira, sin contar las paradas para fotos."],
+      ["¿Es seguro cruzar el Horombe?", "En la región hay robos de cebúes y ya se han producido asaltos en la carretera. Por eso siempre se cruza de día y con el depósito lleno desde Ihosy. Consulte también las recomendaciones oficiales de su país antes de viajar."],
+    ],
     'fort-dauphin': [["¿Es seguro viajar a Fort-Dauphin?", "Francia aconseja evitar los desplazamientos en la región de Anosy y Betroka, y nunca viajar de noche. Lea las recomendaciones actualizadas de su país antes de reservar y llegue mejor en avión."], ["¿Dónde ver lémures cerca de Fort-Dauphin?", "En la reserva de Nahampoana, a 7 km de la ciudad, o en la reserva privada de Berenty, a unas tres horas por carretera hacia el oeste."]],
     andasibe: [
       ['¿Se puede visitar Andasibe en un día desde Tana?', 'Sí, pero se pasan de 6 a 8 horas en la carretera ida y vuelta. Una noche allí permite el paseo nocturno y entrar en el bosque al amanecer, cuando cantan los indris.'],

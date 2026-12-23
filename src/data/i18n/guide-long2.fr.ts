@@ -99,6 +99,10 @@ export const guideLong2: Record<string, GuideLong> = {
         "Le plateau s'étend à environ 950 mètres d'altitude en moyenne, sur à peu près 90 kilomètres de RN7 entre Ihosy et Ranohira. La savane est ponctuée de termitières géantes, et l'on peut y croiser des busards et des hiboux des marais.",
         "Ihosy, au début du plateau, est la capitale historique des Bara, un peuple de pasteurs semi-nomades dont la culture tourne autour du zébu. C'est aussi un carrefour : la RN13 y part vers Fort-Dauphin.",
       ]},
+      { h: "Horombe ou Ihorombe ?", p: [
+        "Les deux noms existent. L'Horombe, ou Ihorombe, désigne le plateau. Ihorombe est aussi le nom officiel de la région, dont la capitale est Ihosy : près de 420 000 habitants au recensement de 2018, en grande majorité bara.",
+        "Sur la RN7, Ihosy est au kilomètre 604 depuis Tana et Ranohira, la porte de l'Isalo, au kilomètre 697.",
+      ]},
       { h: 'Le far west malgache', p: [
         "Après Ihosy, la RN7 file tout droit à travers le plateau de l'Horombe, une immense savane d'herbes dorées sans un arbre ni presque un village sur des dizaines de kilomètres. C'est l'un des paysages les plus saisissants du voyage : un ciel immense, des troupeaux de zébus et, au loin, les premières crêtes de l'Isalo.",
         "On fait le plein à Ihosy, car il n'y a plus rien après. Je m'arrête toujours pour une photo au milieu de nulle part : c'est un vrai moment de silence et d'espace.",
@@ -183,23 +187,29 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
-      { h: "Le village qui a inventé les réserves de poulpes", p: [
-        "En 2004, les pêcheurs d'Andavadoaka ont fermé temporairement une zone de pêche au poulpe, avec l'ONG Blue Ventures, pour laisser la ressource se reconstituer. Les prises ont fortement augmenté à la réouverture, et ce modèle de fermeture temporaire a depuis été reproduit plus de 300 fois à Madagascar et ailleurs.",
-        "Andavadoaka s'est ensuite associé à ses voisins pour créer Velondriake, la première aire marine gérée localement de Madagascar. Velondriake veut dire « vivre avec la mer » en langue vezo.",
+      { h: "Que faire à Andavadoaka ?", p: [
+        "La forêt de baobabs : ils sont trapus, ventrus, et se dressent dans la brousse épineuse tout près du village. Allez-y tôt le matin ou en fin de journée, quand la lumière rougit les troncs.",
+        "Le lagon : on nage et on observe les poissons avec un masque et un tuba. Apportez les vôtres, on ne trouve pas toujours du matériel sur place.",
+        "La sortie en pirogue à voile avec un pêcheur vezo, vers les îlots au large comme Nosy Hao.",
+        "Le village lui-même : le retour des pirogues sur la plage, et à marée basse les femmes qui pêchent le poulpe sur le récif.",
       ]},
-      { h: 'Le bout du monde', p: [
-        "Andavadoaka est un village vezo isolé sur la piste de sable entre Tuléar et Morombe. Lagons turquoise, récifs coralliens, baobabs et presque pas de touristes : c'est l'une des plus belles étapes de la côte Ouest. Le village est connu pour ses actions de protection de la mer gérées par les communautés.",
-        "On y vient pour le calme, la plongée et le snorkeling, les balades en pirogue et les couchers de soleil sur l'océan.",
+      { h: "Comment aller à Andavadoaka ?", p: [
+        "Depuis Tuléar, comptez environ 200 km de piste de sable par Ifaty, soit 7 à 9 heures. On part à l'aube, en 4x4 uniquement, et en saison sèche.",
+        "Depuis Morombe, au nord, c'est une cinquantaine de kilomètres et environ deux heures. Andavadoaka est donc une étape naturelle entre Tuléar, Belo-sur-Mer et Morondava.",
       ]},
-      { h: 'La piste', p: [
-        "La piste depuis Tuléar est longue et sablonneuse : on part à l'aube, en 4x4 uniquement, et en saison sèche. Andavadoaka est une étape naturelle de la grande traversée Tuléar–Morondava par la côte.",
+      { h: "Le village des réserves de poulpes", p: [
+        "En novembre 2004, avec l'ONG Blue Ventures, les pêcheurs d'Andavadoaka ont fermé une zone de pêche au poulpe pendant sept mois. À la réouverture, les poulpes étaient nettement plus gros. Ce modèle a depuis été reproduit plus de 300 fois à Madagascar et ailleurs.",
+        "En 2006, les villages voisins se sont réunis pour créer Velondriake, une aire marine gérée par les habitants, où vivent plus de 7 000 personnes. Velondriake veut dire « vivre avec la mer » en langue vezo.",
       ]},
     ],
     pratique: [
-      ['Accès', 'Piste de sable depuis Tuléar, une longue journée en 4x4'],
-      ['Durée conseillée', '2 nuits'],
-      ['Saison', 'Avril à novembre'],
-      ['Véhicule', '4x4 obligatoire'],
+      ["Où", "Côte Sud-Ouest, au sud de Morombe"],
+      ["Depuis Tuléar", "≈ 200 km de piste, 7 à 9 h"],
+      ["Depuis Morombe", "≈ 50 km, environ 2 h"],
+      ["Durée conseillée", "2 nuits"],
+      ["Saison", "Avril à novembre"],
+      ["Véhicule", "4x4 obligatoire"],
+      ["À emporter", "Espèces, masque et tuba, protection solaire, lampe"],
     ],
   },
   morombe: {

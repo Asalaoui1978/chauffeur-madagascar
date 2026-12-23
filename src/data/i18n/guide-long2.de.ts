@@ -100,6 +100,10 @@ export const guideLong2: Record<string, GuideLong> = {
         "Das Plateau liegt im Schnitt auf etwa 950 Metern Höhe, auf rund 90 Kilometern der RN7 zwischen Ihosy und Ranohira. Die Savanne ist mit riesigen Termitenhügeln übersät, und man kann Weihen und Kurzohreulen sehen.",
         "Ihosy am Beginn des Plateaus ist die historische Hauptstadt der Bara, halbnomadischer Hirten, deren Kultur sich um das Zebu dreht. Es ist auch ein Knotenpunkt: Hier zweigt die RN13 nach Fort-Dauphin ab.",
       ]},
+      { h: "Horombe oder Ihorombe?", p: [
+        "Beide Namen sind gebräuchlich. Horombe oder Ihorombe bezeichnet das Plateau. Ihorombe ist außerdem der offizielle Name der Region mit der Hauptstadt Ihosy: knapp 420.000 Einwohner bei der Volkszählung 2018, überwiegend Bara.",
+        "An der RN7 liegt Ihosy bei Kilometer 604 ab Tana und Ranohira, das Tor zum Isalo, bei Kilometer 697.",
+      ]},
       { h: "Der Wilde Westen Madagaskars", p: [
         "Nach Ihosy verläuft die RN7 schnurgerade über das Horombe-Plateau, eine riesige Savanne aus goldenem Gras, ohne Bäume und auf Dutzenden Kilometern kaum mit Dörfern. Eine der eindrucksvollsten Landschaften der Reise: ein gewaltiger Himmel, Zebuherden und in der Ferne die ersten Grate des Isalo.",
         "Wir tanken in Ihosy, denn danach kommt nichts mehr. Ich halte immer für ein Foto mitten im Nirgendwo: ein echter Moment der Stille und Weite.",
@@ -184,23 +188,29 @@ export const guideLong2: Record<string, GuideLong> = {
   },
   andavadoaka: {
     sections: [
-      { h: "Das Dorf, das die Oktopus-Schutzzonen erfand", p: [
-        "2004 schlossen die Fischer von Andavadoaka gemeinsam mit der Organisation Blue Ventures vorübergehend ein Fanggebiet für Oktopus, damit sich die Bestände erholen. Bei der Wiedereröffnung stiegen die Fänge stark an, und dieses Modell wurde seitdem über 300-mal in Madagaskar und anderswo übernommen.",
-        "Andavadoaka gründete danach mit seinen Nachbardörfern Velondriake, das erste lokal verwaltete Meeresschutzgebiet Madagaskars. Velondriake bedeutet in der Sprache der Vezo „mit dem Meer leben“.",
+      { h: "Was kann man in Andavadoaka unternehmen?", p: [
+        "Der Baobabwald: gedrungene, bauchige Bäume im Dornbusch, ganz nah am Dorf. Am schönsten früh am Morgen oder am späten Nachmittag, wenn das Licht die Stämme rot färbt.",
+        "Die Lagune: schwimmen und mit Maske und Schnorchel Fische beobachten. Bringen Sie Ihre eigene Ausrüstung mit, vor Ort gibt es nicht immer welche.",
+        "Eine Fahrt in der Segelpiroge mit einem Vezo-Fischer, hinaus zu kleinen Inseln wie Nosy Hao.",
+        "Das Dorf selbst: die Rückkehr der Pirogen an den Strand und bei Ebbe die Frauen, die am Riff Oktopusse fangen.",
       ]},
-      { h: "Das Ende der Welt", p: [
-        "Andavadoaka ist ein abgelegenes Vezo-Dorf an der Sandpiste zwischen Tulear und Morombe. Türkisfarbene Lagunen, Korallenriffe, Baobabs und kaum Touristen: eine der schönsten Etappen der Westküste. Das Dorf ist für seinen gemeinschaftlich verwalteten Meeresschutz bekannt.",
-        "Man kommt wegen der Ruhe, zum Tauchen und Schnorcheln, für Einbaumfahrten und Sonnenuntergänge über dem Ozean.",
+      { h: "Wie kommt man nach Andavadoaka?", p: [
+        "Ab Tulear sind es rund 200 km Sandpiste über Ifaty, also 7 bis 9 Stunden. Wir starten bei Tagesanbruch, nur mit dem 4x4 und in der Trockenzeit.",
+        "Ab Morombe im Norden sind es etwa fünfzig Kilometer und zwei Stunden. Andavadoaka liegt damit ideal auf dem Weg zwischen Tulear, Belo-sur-Mer und Morondava.",
       ]},
-      { h: "Die Piste", p: [
-        "Die Piste ab Tulear ist lang und sandig: Wir starten bei Tagesanbruch, nur im 4x4, in der Trockenzeit. Andavadoaka ist eine natürliche Etappe auf der großen Küstendurchquerung Tulear–Morondava.",
+      { h: "Das Dorf der Oktopus-Schutzgebiete", p: [
+        "Im November 2004 schlossen die Fischer von Andavadoaka gemeinsam mit der NGO Blue Ventures ein Oktopus-Fanggebiet für sieben Monate. Bei der Wiedereröffnung waren die Tiere deutlich größer. Das Modell wurde seither mehr als 300 Mal in Madagaskar und anderswo übernommen.",
+        "2006 schlossen sich die Nachbardörfer zusammen und gründeten Velondriake, ein von den Bewohnern selbst verwaltetes Meeresgebiet mit über 7.000 Einwohnern. Velondriake heißt in der Sprache der Vezo „mit dem Meer leben“.",
       ]},
     ],
     pratique: [
-      ["Anreise", "Sandpiste ab Tulear, ein langer Tag im 4x4"],
-      ["Empfohlener Aufenthalt", "2 Nächte"],
+      ["Lage", "Südwestküste, südlich von Morombe"],
+      ["Ab Tulear", "≈ 200 km Piste, 7 bis 9 Std."],
+      ["Ab Morombe", "≈ 50 km, etwa 2 Std."],
+      ["Empfohlene Dauer", "2 Nächte"],
       ["Saison", "April bis November"],
-      ["Fahrzeug", "4x4 unverzichtbar"],
+      ["Fahrzeug", "4x4 unbedingt nötig"],
+      ["Mitbringen", "Bargeld, Maske und Schnorchel, Sonnenschutz, Taschenlampe"],
     ],
   },
   morombe: {

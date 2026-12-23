@@ -54,6 +54,8 @@ export const photos: Record<string, Photo> = {
   antsohihy: { file: 'Fisherman in Antsohihy, Madagascar.jpg', author: 'Kevin.szmir', alt: 'Bateau amarré au quai d\'Antsohihy' },
   ambanja: { file: 'AMBANJA.jpg', author: 'Claudia Rahary Soa', alt: 'Le panneau « Tiako Ambanja » (J\'aime Ambanja) à côté du pont, à l\'entrée de la ville' },
   'fort-dauphin': { file: 'The Port of Wrecks 01- Tolagnaro.jpg', author: 'Thelezifor', alt: 'L\'ancien port de Fort-Dauphin (Tôlanaro), la baie et les montagnes' },
+  "andavadoaka-foret": { file: "Baobab Forest Andavadoaka Madagascar - panoramio.jpg", author: "Hiroki Ogawa", alt: "Forêt de baobabs trapus à Andavadoaka" },
+  "andavadoaka-paysage": { file: "Paysage à Andavadoaka, Baobab et végétation xérophyte, région Atsimo-Andrefana, Madagascar.jpg", author: "Anai171", alt: "Baobab dominant la végétation sèche, à Andavadoaka" },
   'belo-sur-mer': { file: 'Boutre, Belo sur Mer, Madagascar (25965101002).jpg', author: 'krishna naudin', alt: 'Boutre à la coque bleue, voilier traditionnel, au mouillage à Belo-sur-Mer' },
   'allee-des-baobabs': { file: 'Allée des baobabs Morondava Madagascar.jpg', author: 'Cactus0625', alt: "L'Allée des Baobabs au lever du jour, près de Morondava" },
   morondava: { file: 'Walking the Avenue of the Baobabs.jpg', author: 'Gavin Evans', alt: "Habitants marchant sur l'Allée des Baobabs à Morondava" },
