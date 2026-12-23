@@ -43,6 +43,9 @@ export const photos: Record<string, Photo> = {
   'coucher-soleil': { src: '/images/threepac/coucher-soleil-mer.jpg', author: '', alt: 'Coucher de soleil sur la mer' },
 
   antananarivo: { file: 'Antananarivo vu en haut du palais de la Reine Manjakamiadana.jpg', author: 'Cactus0625', alt: 'Antananarivo vue depuis le palais de la Reine (Rova de Manjakamiadana)' },
+  tana2: { file: 'Panorama of Antananarivo (3953594664).jpg', author: 'x', alt: 'x' },
+  tana3: { file: 'Rova Manjakamiadana, Antananarivo Madagascar.jpg', author: 'x', alt: 'x' },
+  tana4: { file: 'Antananarivo ou cité des mille.jpg', author: 'x', alt: 'x' },
   ambatolampy: { file: 'Ambatolampy madagascar.JPG', author: 'Lemurbaby', alt: 'Les maisons d\'Ambatolampy au soleil rasant, sur les Hautes Terres' },
   'plateau-horombe': { file: 'Horombe plateau (4990810710).jpg', author: 'Paolo Crosetto', alt: 'Le plateau de l\'Horombe, vaste savane sous un ciel bleu' },
   ilakaka: { file: 'Madagascar, Nationale 7 (548576565).jpg', author: 'Jean-Louis Vandevivère', alt: 'La RN7 qui descend vers Ilakaka, la ville du saphir' },
