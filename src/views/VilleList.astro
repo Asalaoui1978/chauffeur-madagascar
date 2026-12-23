@@ -8,18 +8,21 @@ import { dayOffer, site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { tarifUi } from '../i18n/tarif';
 import { prestaUi } from '../i18n/prestations';
+import { prixCircuits, eur4 } from '../i18n/prix-circuits';
+import AvisLive from '../components/AvisLive.astro';
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const pr = prestaUi[lang];
 const ta = tarifUi[lang];
 const itins = getItineraires(lang);
+const pc = prixCircuits[lang];
 const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
 ---
 <Base
   title={pr.title}
   description={pr.desc}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: pr.nav, url: L(lang, '/chauffeur/') }]}
-  jsonLd={{ '@context': 'https://schema.org', '@type': 'Service', name: pr.h1, description: pr.desc, url: pageUrl, serviceType: pr.nav, areaServed: { '@type': 'Country', name: 'Madagascar' }, provider: { '@id': `${site.url}/#threepac` }, offers: dayOffer }}
+  jsonLd={[{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: pc.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }, { '@context': 'https://schema.org', '@type': 'Service', name: pr.h1, description: pr.desc, url: pageUrl, serviceType: pr.nav, areaServed: { '@type': 'Country', name: 'Madagascar' }, provider: { '@id': `${site.url}/#threepac` }, offers: dayOffer }]}
 >
   <section class="hero small">
     <div class="container">
@@ -33,6 +36,22 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
     </div>
   </section>
   <section class="section">
+    <div class="container narrow">
+      <h2>{pc.h}</h2>
+      <p>{pc.p}</p>
+      <div class="tableau">
+        <table>
+          <thead><tr>{pc.cols.map((c) => <th>{c}</th>)}</tr></thead>
+          <tbody>
+            {itins.map((it) => <tr><td><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.short}</a></td><td>{pc.jours(it.joursMin, it.joursMax)}</td><td>{pc.prix(it.joursMin * site.tarifJour, it.joursMax * site.tarifJour)}</td><td>{eur4(it.joursMin * site.tarifJour, lang)} – {eur4(it.joursMax * site.tarifJour, lang)}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">{pc.note}</p>
+      <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a></div>
+    </div>
+  </section>
+  <section class="section alt">
     <div class="container">
       <h2>{pr.villesH2}</h2>
       <div class="grid grid-3">
@@ -45,7 +64,7 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
       </div>
     </div>
   </section>
-  <section class="section alt">
+  <section class="section">
     <div class="container narrow">
       <h2>{ta.h}</h2>
       <ul>{ta.oui.map((x) => <li>{x}</li>)}</ul>
@@ -53,13 +72,21 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
       <ul>{ta.non.map((x) => <li>{x}</li>)}</ul>
     </div>
   </section>
-  <section class="section">
+  <section class="section alt">
     <div class="container narrow">
       <h2>{pr.circuitsH2}</h2>
       <ul>
         {itins.map((it) => <li><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.title}</a> ({it.duree})</li>)}
         {durees.map((d) => <li><a href={L(lang, `/circuits/${d.slug}/`)}>{d.text[lang].short}</a></li>)}
       </ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <h2>{pc.faqH}</h2>
+      {pc.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+      <h2>{tr.reviews_h2}</h2>
+      <AvisLive max={2} />
       <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a></div>
     </div>
   </section>

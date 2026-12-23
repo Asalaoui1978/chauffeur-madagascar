@@ -1,4 +1,5 @@
 ---
+seoTitle: "Chófer en Madagascar: precio por día y qué incluye"
 layout: ../../../layouts/Article.astro
 title: "¿Cuánto cuesta un chófer en Madagascar? Precios y qué incluye"
 description: "Precio de un coche o un 4x4 con chófer en Madagascar, qué está incluido (y qué no), el combustible, las trampas que evitar y cómo conseguir un presupuesto claro."
@@ -52,7 +53,7 @@ Un buen chófer responde a todas estas preguntas sin dudar, y por escrito.
 
 Mi tarifa es sencilla: **50 € al día** por mí y mi 4x4 Kia Sportage climatizado (hasta 4 pasajeros), **sin combustible ni peajes**. Me encargo yo mismo de mis comidas y mi alojamiento: no paga nada más por mí. El combustible depende sobre todo de la ruta: asfalto o pistas.
 
-Cada viaje es distinto, así que hago un presupuesto a medida: dígame sus fechas, cuántos son y qué quieren ver, y le envío un precio detallado con lo que está incluido y lo que no. Lo más sencillo es usar [el formulario de presupuesto](/es/contact/), que me envía su solicitud directamente por WhatsApp.
+Cada viaje es distinto, así que hago un presupuesto a medida: dígame sus fechas, cuántos son y qué quieren ver, y le envío un precio detallado con lo que está incluido y lo que no. Lo más sencillo es usar [el formulario de presupuesto](/es/contact/): basta un correo o un número de WhatsApp para recibir la respuesta.
 
 ## En resumen
 

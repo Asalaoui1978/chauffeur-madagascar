@@ -5,12 +5,15 @@ import { site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { prixUi } from '../i18n/prix';
 import { tarifUi } from '../i18n/tarif';
+import { devisUi } from '../i18n/devis';
+import AvisLive from '../components/AvisLive.astro';
 
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const itineraires = getItineraires(lang);
 const pu = prixUi[lang];
 const ta = tarifUi[lang];
+const dv = devisUi[lang];
 const joursParItin = Object.fromEntries(itineraires.map((it) => [it.slug, it.joursMin]));
 const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin: tr.m_itin };
 ---
@@ -28,21 +31,13 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
   </section>
   <section class="section">
     <div class="container narrow">
-      <h2>{tr.prices_h2}</h2>
-      <p>{tr.prices_p}</p>
-      <h3>{ta.h}</h3>
-      <ul>{ta.oui.map((x) => <li>{x}</li>)}</ul>
-      <h3>{ta.nonH}</h3>
-      <ul>{ta.non.map((x) => <li>{x}</li>)}</ul>
-      <h3>{ta.cmpH}</h3>
-      <p>{ta.cmp}</p>
-
       <h2>{tr.project_h2}</h2>
       <form class="devis" id="devis">
         <div class="row-2">
           <label>{tr.f_firstname}<input name="prenom" required autocomplete="given-name" /></label>
           <label>{tr.f_people}<input name="personnes" type="number" min="1" value="2" /></label>
         </div>
+        <label>{dv.contact}<input name="contact" id="contact" required autocomplete="email" placeholder={dv.contactPh} maxlength="120" /></label>
         <div class="row-2">
           <label>{tr.f_from}<input name="debut" type="date" /></label>
           <label>{tr.f_to}<input name="fin" type="date" /></label>
@@ -60,17 +55,36 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
           <p class="muted estim-n">{pu.est_note}</p>
         </div>
         <label>{tr.f_msg}<textarea name="message" rows="5" placeholder={tr.f_msg_ph}></textarea></label>
-        <button class="btn btn-whatsapp" type="submit">{tr.f_send}</button>
-        <p class="muted" style="font-size:.9rem;margin:0">{tr.f_note}{site.email && <> <a href={`mailto:${site.email}`}>{site.email}</a></>}</p>
+        <p class="hp" aria-hidden="true"><label>Site web<input name="site" tabindex="-1" autocomplete="off" /></label></p>
+        <button class="btn btn-primary" type="submit">{dv.send}</button>
+        <p class="muted" style="font-size:.9rem;margin:0">{dv.perso}</p>
       </form>
+      <div class="conseil" id="devis-ok" tabindex="-1" hidden>
+        <strong id="devis-titre"></strong> <span id="devis-texte"></span>
+        <div class="actions" style="margin-top:.8rem"><a class="btn btn-whatsapp" id="devis-wa" target="_blank" rel="noopener">{dv.waBtn}</a></div>
+      </div>
+
+      <p style="margin-top:2rem"><strong>{dv.ou}</strong></p>
 
       <div class="actions">
         <a class="btn btn-whatsapp" href={whatsappLink(tr.wa_default)} target="_blank" rel="noopener">WhatsApp : {site.phoneDisplay}</a>
         <a class="btn btn-ghost" href={site.facebook} target="_blank" rel="noopener">Facebook : {site.facebookName}</a>
       </div>
+
+      <h2>{tr.prices_h2}</h2>
+      <p>{tr.prices_p}</p>
+      <h3>{ta.h}</h3>
+      <ul>{ta.oui.map((x) => <li>{x}</li>)}</ul>
+      <h3>{ta.nonH}</h3>
+      <ul>{ta.non.map((x) => <li>{x}</li>)}</ul>
+      <h3>{ta.cmpH}</h3>
+      <p>{ta.cmp}</p>
+
+      <h2>{tr.reviews_h2}</h2>
+      <AvisLive max={2} />
     </div>
   </section>
-  <script is:inline define:vars={{ numero: site.whatsapp, msg, tarif: site.tarifJour, joursParItin, lang, estTpl: { fr: ['jour', 'jours'], en: ['day', 'days'], de: ['day', 'days'], it: ['day', 'days'], es: ['day', 'days'] }[lang], estLabel: (lang === 'fr' ? pu : prixUi.en).est_h, estSuffix: { fr: 'hors carburant et péages', en: 'excluding fuel and tolls', de: 'excluding fuel and tolls', it: 'excluding fuel and tolls', es: 'excluding fuel and tolls' }[lang] }}>
+  <script is:inline define:vars={{ numero: site.whatsapp, msg, dv, tarif: site.tarifJour, joursParItin, lang, estTpl: { fr: ['jour', 'jours'], en: ['day', 'days'], de: ['day', 'days'], it: ['day', 'days'], es: ['day', 'days'] }[lang], estLabel: (lang === 'fr' ? pu : prixUi.en).est_h, estSuffix: { fr: 'hors carburant et péages', en: 'excluding fuel and tolls', de: 'excluding fuel and tolls', it: 'excluding fuel and tolls', es: 'excluding fuel and tolls' }[lang] }}>
     const params = new URLSearchParams(location.search);
     const sel = document.getElementById('itineraire');
     if (sel && params.get('itineraire')) sel.value = params.get('itineraire');
@@ -91,16 +105,34 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
     const depuisItin = () => { if (!(debut.value && fin.value) && joursParItin[sel.value]) { jours.value = joursParItin[sel.value]; maj(); } };
     jours.addEventListener('input', maj); debut.addEventListener('change', depuisDates); fin.addEventListener('change', depuisDates); sel.addEventListener('change', depuisItin);
     depuisItin(); maj();
-    document.getElementById('devis')?.addEventListener('submit', (e) => {
+    const form = document.getElementById('devis'), contact = document.getElementById('contact'), debutForm = Date.now();
+    const joignable = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) || v.replace(/\D/g, '').length >= 8;
+    contact.addEventListener('input', () => contact.setCustomValidity(''));
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const f = new FormData(e.target);
+      const f = new FormData(form);
+      if (!joignable(String(f.get('contact')).trim())) { contact.setCustomValidity(dv.contactErr); contact.reportValidity(); return; }
       const opt = sel.options[sel.selectedIndex].text;
       const text = `${msg.hello} ${f.get('prenom')}.\n` +
         `${msg.we} ${f.get('personnes')} ${msg.trav} ${f.get('debut') || '?'} ${msg.to} ${f.get('fin') || '?'}.\n` +
         `${msg.itin} : ${opt}.\n` +
         `${estLabel} : ${out.textContent} (${estSuffix}).` + '\n' +
         `${f.get('message') || ''}`;
-      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(text)}`, '_blank');
+      const b = form.querySelector('button[type=submit]'), libelle = b.textContent;
+      b.disabled = true; b.textContent = dv.wait;
+      let ok = false;
+      try {
+        let page = ''; try { page = sessionStorage.getItem('arrivee') || ''; } catch {}
+        const r = await fetch('/api/devis', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...Object.fromEntries(f), itineraire: opt, langue: lang, page, t: debutForm }) });
+        ok = r.ok && (await r.json()).ok === true;
+      } catch {}
+      b.disabled = false; b.textContent = libelle;
+      const boite = document.getElementById('devis-ok');
+      document.getElementById('devis-titre').textContent = ok ? dv.ok : dv.err;
+      document.getElementById('devis-texte').textContent = ok ? dv.okP : '';
+      document.getElementById('devis-wa').href = `https://wa.me/${numero}?text=${encodeURIComponent(text)}`;
+      boite.hidden = false; if (ok) { form.hidden = true; window.compter?.('devis'); }
+      boite.focus(); boite.scrollIntoView({ block: 'center' });
     });
   </script>
 </Base>

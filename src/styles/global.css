@@ -70,7 +70,8 @@ h3 { font-size: 1.3rem; margin: 1.5rem 0 .5rem; }
 .hero h1, .hero h2 { color: #fff; }
 .hero .lead { color: rgb(255 255 255 / .9); max-width: 640px; }
 .hero.small { padding: 5rem 0 3.5rem; }
-.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; color: var(--ocre); }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; color: #8f5410; }
+.section[style*='encre'] .eyebrow { color: var(--ocre); }
 .hero .eyebrow { color: #ffd9a0; }
 
 /* Grilles et cartes */
@@ -152,6 +153,8 @@ a.card:hover .photo img { transform: scale(1.06); }
 .slideshow { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
 .slideshow .slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transition: opacity 1.6s ease; animation: kenburns 14s ease-in-out infinite alternate; }
 .slideshow .slide.active { opacity: 1; }
+.slideshow .slide-ouvre { background-image: var(--l); }
+@media (max-width: 800px) { .slideshow .slide-ouvre { background-image: var(--m); } }
 .slideshow::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(20 14 10 / .30), rgb(20 14 10 / .70)); }
 @keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.08); } }
 .hero > .container { position: relative; z-index: 1; }
@@ -274,3 +277,11 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .grid-vehicule { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
 .grid-vehicule .card-media { aspect-ratio: 4 / 3; }
 .grid-vehicule .card-media:nth-child(3) img { object-position: 50% 65%; }
+
+.devis .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+#devis[hidden], #devis-ok[hidden] { display: none; }
+#devis-ok:focus { outline: none; }
+.tableau { overflow-x: auto; }
+.tableau table { width: 100%; border-collapse: collapse; }
+.tableau th, .tableau td { text-align: left; padding: .7rem .6rem; border-bottom: 1px solid rgb(31 26 23 / .12); vertical-align: top; }
+.tableau td:nth-child(3), .tableau td:nth-child(4) { white-space: nowrap; }

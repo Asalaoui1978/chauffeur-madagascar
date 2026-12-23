@@ -1,4 +1,5 @@
 ---
+seoTitle: "Autista in Madagascar: prezzo al giorno e cosa include"
 layout: ../../../layouts/Article.astro
 title: "Quanto costa un autista in Madagascar? Prezzi e cosa è incluso"
 description: "Prezzo di un'auto o di un 4x4 con autista in Madagascar, cosa è compreso (e cosa no), il carburante, le trappole da evitare e come ottenere un preventivo chiaro."
@@ -52,7 +53,7 @@ Un buon autista risponde a tutte queste domande senza esitare, per iscritto.
 
 La mia tariffa è semplice: **50 € al giorno** per me e il mio 4x4 Kia Sportage climatizzato (fino a 4 passeggeri), **carburante e pedaggi esclusi**. Provvedo da solo a pasti e alloggio: non pagate nulla in più per me. Il carburante dipende soprattutto dalla strada: asfalto o piste.
 
-Ogni viaggio è diverso, quindi faccio un preventivo su misura: ditemi le date, quanti siete e cosa volete vedere, e vi mando un prezzo dettagliato con cosa è incluso e cosa no. La cosa più semplice è usare [il modulo di preventivo](/it/contact/), che mi invia direttamente la vostra richiesta su WhatsApp.
+Ogni viaggio è diverso, quindi faccio un preventivo su misura: ditemi le date, quanti siete e cosa volete vedere, e vi mando un prezzo dettagliato con cosa è incluso e cosa no. La cosa più semplice è usare [il modulo di preventivo](/it/contact/): basta un’e-mail o un numero WhatsApp per ricevere la risposta.
 
 ## In sintesi
 

@@ -160,6 +160,25 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
     </a>
 
     <script>
+      // Compteur anonyme (voir worker/index.js) : ni cookie, ni identifiant. Ignoré pour nos propres visites.
+      const origine = () => {
+        const r = document.referrer; if (!r) return 'direct';
+        let h = ''; try { h = new URL(r).hostname; } catch { return 'direct'; }
+        if (h === location.hostname) return 'interne';
+        if (/(^|\.)google\./.test(h)) return 'google';
+        if (/(^|\.)bing\.com$/.test(h)) return 'bing';
+        if (/duckduckgo|ecosia|qwant|yahoo|startpage|search\.brave/.test(h)) return 'autre-moteur';
+        if (/facebook|instagram/.test(h)) return 'facebook';
+        if (/chatgpt|openai|perplexity|claude\.ai|gemini|copilot/.test(h)) return 'ia';
+        return 'autre-site';
+      };
+      const src = origine();
+      let interne = false; try { interne = localStorage.getItem('interne') === '1'; if (src !== 'interne') sessionStorage.setItem('arrivee', location.pathname); } catch { /* stockage indisponible */ }
+      const compter = (type: string) => { if (!interne && location.hostname === 'chauffeurmadagascar.com') navigator.sendBeacon?.('/api/compteur', JSON.stringify({ type, page: location.pathname, source: src })); };
+      (window as unknown as { compter: typeof compter }).compter = compter;
+      compter('vue');
+      document.addEventListener('click', (e) => { if ((e.target as Element | null)?.closest?.('a[href*="wa.me/"]')) compter('whatsapp'); });
+
       const t = document.getElementById('menu-toggle');
       const n = document.getElementById('nav');
       t?.addEventListener('click', () => {

@@ -1,5 +1,5 @@
 ---
-seoTitle: "Madagascar driver cost: prices and what's included"
+seoTitle: "Madagascar car rental with driver: cost per day (from €50)"
 layout: ../../../layouts/Article.astro
 title: "How much does a driver cost in Madagascar? Prices and what's included"
 description: "Price of a car or 4x4 with driver in Madagascar, what is (and isn't) included, fuel, pitfalls to avoid and how to get a clear quote."
@@ -53,7 +53,7 @@ A good driver answers all these questions without hesitation, in writing.
 
 My rate is simple: **€50 per day** for me and my air-conditioned Kia Sportage 4x4 (up to 4 passengers), **excluding fuel and tolls**. I take care of my own meals and accommodation: you pay nothing extra for me. Fuel depends mainly on the route: paved road or tracks.
 
-Every trip is different, so I make a tailor-made quote: tell me your dates, how many of you there are and what you want to see, and I'll send you a detailed price showing what is and isn't included. The easiest way is to use [the quote form](/en/contact/), which sends your request straight to me on WhatsApp.
+Every trip is different, so I make a tailor-made quote: tell me your dates, how many of you there are and what you want to see, and I'll send you a detailed price showing what is and isn't included. The easiest way is to use [the quote form](/en/contact/): an email address or a WhatsApp number is all it takes to get a reply.
 
 ## In short
 

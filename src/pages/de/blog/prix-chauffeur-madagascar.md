@@ -1,4 +1,5 @@
 ---
+seoTitle: "Fahrer in Madagaskar: Kosten pro Tag und was inklusive ist"
 layout: ../../../layouts/Article.astro
 title: "Was kostet ein Fahrer in Madagaskar? Preise und Leistungen"
 description: "Preis für ein Auto oder einen 4x4 mit Fahrer in Madagaskar: was enthalten ist, Kraftstoff, Fallen und wie man ein klares Angebot bekommt."
@@ -52,7 +53,7 @@ Ein guter Fahrer beantwortet all diese Fragen ohne Zögern und schriftlich.
 
 Mein Tarif ist einfach: **50 € pro Tag** für mich und meinen klimatisierten Kia Sportage 4x4 (bis zu 4 Fahrgäste), **ohne Kraftstoff und Mautgebühren**. Um meine Mahlzeiten und meine Unterkunft kümmere ich mich selbst: Für mich zahlen Sie nichts extra. Der Kraftstoff hängt vor allem von der Route ab: Asphaltstraße oder Pisten.
 
-Jede Reise ist anders, deshalb mache ich ein individuelles Angebot: Nennen Sie mir Ihre Daten, wie viele Sie sind und was Sie sehen möchten, und ich schicke Ihnen einen detaillierten Preis mit allem, was enthalten ist und was nicht. Ich spreche Englisch und Französisch, kein Deutsch – Sie können mir aber gern auf Englisch schreiben. Am einfachsten ist [das Anfrageformular](/de/contact/), das Ihre Anfrage direkt per WhatsApp an mich schickt.
+Jede Reise ist anders, deshalb mache ich ein individuelles Angebot: Nennen Sie mir Ihre Daten, wie viele Sie sind und was Sie sehen möchten, und ich schicke Ihnen einen detaillierten Preis mit allem, was enthalten ist und was nicht. Ich spreche Englisch und Französisch, kein Deutsch – Sie können mir aber gern auf Englisch schreiben. Am einfachsten ist [das Anfrageformular](/de/contact/): Eine E-Mail-Adresse oder WhatsApp-Nummer genügt für die Antwort.
 
 ## Kurz gesagt
 

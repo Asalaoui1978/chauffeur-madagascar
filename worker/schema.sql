@@ -19,3 +19,11 @@ CREATE TABLE IF NOT EXISTS config (cle TEXT PRIMARY KEY, valeur TEXT NOT NULL);
 
 -- Lien de l'auteur avec le projet, affiché à côté du nom ('createur' = créateur du site)
 -- ALTER TABLE avis ADD COLUMN mention TEXT;
+
+-- Demandes de devis envoyées depuis la page Contact (effacées au bout de 12 mois)
+CREATE TABLE IF NOT EXISTS devis (id INTEGER PRIMARY KEY AUTOINCREMENT, cree TEXT NOT NULL DEFAULT (datetime('now')), statut TEXT NOT NULL DEFAULT 'nouveau', -- nouveau | repondu | classe
+  prenom TEXT NOT NULL, contact TEXT NOT NULL, personnes INTEGER, debut TEXT, fin TEXT, jours INTEGER, itineraire TEXT, message TEXT, langue TEXT NOT NULL, page TEXT, ip_hash TEXT);
+CREATE INDEX IF NOT EXISTS devis_statut ON devis (statut, cree);
+
+-- Compteur anonyme de visites et de clics (total par jour, page et origine)
+CREATE TABLE IF NOT EXISTS compteur (jour TEXT NOT NULL, type TEXT NOT NULL, page TEXT NOT NULL, source TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1, PRIMARY KEY (jour, type, page, source));

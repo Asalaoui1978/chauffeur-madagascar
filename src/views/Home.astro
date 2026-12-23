@@ -28,20 +28,24 @@ const slides = ['sifaka-danseur', 'allee-des-baobabs', 'piste-rouge', 'tsingy-de
 const incontournables = ['allee-des-baobabs', 'tsingy-de-bemaraha', 'isalo', 'nosy-be', 'ranomafana', 'canal-des-pangalanes', 'anakao', 'andavadoaka']
   .map((s) => lieux.find((l) => l.slug === s))
   .filter((l): l is NonNullable<typeof l> => Boolean(l));
+const ouvre = { mobile: '/images/accueil/sifaka-800.webp', large: '/images/accueil/sifaka-1600.webp' };
 const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
 ---
 <Base
   title={tr.home_title}
   description={tr.home_desc}
-  preloadImage={slides[0] ? photoUrl(slides[0], 1920) : undefined}
   jsonLd={[
     { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tripack – Chauffeur Madagascar', url: new URL(L(lang, '/'), 'https://chauffeurmadagascar.com').href, inLanguage: lang, publisher: { '@id': 'https://chauffeurmadagascar.com/#threepac' } },
     { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [6, 1, 2, 4].map((i) => tr.faq[i]).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ]}
 >
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={ouvre.mobile} media="(max-width: 800px)" fetchpriority="high" />
+    <link rel="preload" as="image" href={ouvre.large} media="(min-width: 801px)" fetchpriority="high" />
+  </Fragment>
   <section class="hero" style="padding:9rem 0 7rem">
     <div class="slideshow" aria-hidden="true">
-      {slides.map((p, i) => i === 0 ? <div class="slide active" style={`background-image:url("${photoUrl(p, 1920)}")`}></div> : <div class="slide" data-bg={photoUrl(p, 1920)}></div>)}
+      {slides.map((p, i) => i === 0 ? <div class="slide active slide-ouvre" style={`--m:url("${ouvre.mobile}");--l:url("${ouvre.large}")`}></div> : <div class="slide" data-bg={photoUrl(p, 1920).replace(/\.jpg$/, '.webp')} data-bg-m={photoUrl(p, p.src ? 1920 : 800).replace(/\.jpg$/, '.webp')}></div>)}
     </div>
     <div class="container hero-split">
       <div>
@@ -206,13 +210,17 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
   <script>
     const slides = document.querySelectorAll<HTMLElement>('.slideshow .slide');
     // Les images suivantes du diaporama ne se chargent qu'une fois la page affichée
-    addEventListener('load', () => slides.forEach((s) => { if (s.dataset.bg) s.style.backgroundImage = `url("${s.dataset.bg}")`; }));
+    // et une par une, juste avant leur passage
+    const petit = matchMedia('(max-width: 800px)').matches;
+    const charger = (s?: HTMLElement) => { const u = s && ((petit && s.dataset.bgM) || s.dataset.bg); if (s && u) { s.style.backgroundImage = `url("${u}")`; delete s.dataset.bg; delete s.dataset.bgM; } };
+    addEventListener('load', () => setTimeout(() => charger(slides[1]), 3000));
     let i = 0;
     if (slides.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setInterval(() => {
         slides[i].classList.remove('active');
         i = (i + 1) % slides.length;
         slides[i].classList.add('active');
+        charger(slides[(i + 1) % slides.length]);
       }, 6000);
     }
     const counters = document.querySelectorAll<HTMLElement>('[data-count]');

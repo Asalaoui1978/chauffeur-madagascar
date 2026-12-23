@@ -31,9 +31,9 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Antananarivo',
-        title: 'Chauffeur à Antananarivo (Tana) – voiture et 4x4 avec chauffeur',
-        description: "Chauffeur privé à Antananarivo : accueil à l'aéroport, visites de Tana, excursions et départ des circuits RN7, Sud-Est et Nosy Be avec Tripack.",
-        h1: 'Chauffeur privé à Antananarivo',
+        title: 'Location voiture Antananarivo avec chauffeur : 50 €/jour, 4x4',
+        description: "Location de 4x4 avec chauffeur à Antananarivo (Tana), 50 €/jour hors carburant : accueil à Ivato, visites, excursions et départ des circuits. Devis gratuit.",
+        h1: 'Location de voiture avec chauffeur à Antananarivo',
         intro: [
           "Tana est la base de Tripack. C'est d'ici que partent presque tous les circuits : la RN7 vers le Sud, la route du Sud-Est vers les Pangalanes, et la route du Nord vers Nosy Be.",
           "Circuler dans la capitale demande de l'expérience : embouteillages, collines, ruelles. Patrick connaît les horaires à éviter et les raccourcis, pour que votre voyage commence sans stress.",
@@ -47,9 +47,9 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Antananarivo',
-        title: 'Private driver in Antananarivo (Tana) – car and 4x4 with driver',
-        description: 'Private driver in Antananarivo: airport pick-up, Tana city tours, day trips and departures for RN7, South-East and Nosy Be tours with Tripack.',
-        h1: 'Private driver in Antananarivo',
+        title: 'Antananarivo car rental with driver: €50/day, 4x4 included',
+        description: '4x4 hire with an English-speaking driver in Antananarivo (Tana), €50/day excluding fuel: Ivato airport pick-up, city tours, day trips. Free quote.',
+        h1: 'Car rental with driver in Antananarivo',
         intro: [
           "Tana is Tripack's home base. Almost every tour starts here: the RN7 to the South, the South-East road to the Pangalanes, and the northern road to Nosy Be.",
           'Driving in the capital takes experience: traffic jams, hills, narrow lanes. Patrick knows the times to avoid and the shortcuts, so your trip starts stress-free.',
@@ -63,9 +63,9 @@ export const villes: Ville[] = [
       },
       de: {
         name: "Antananarivo",
-        title: "Privatfahrer in Antananarivo (Tana) – Auto und 4x4 mit Fahrer",
+        title: "Mietwagen mit Fahrer in Antananarivo: 4x4 für 50 € pro Tag",
         description: "Englischsprachiger Privatfahrer in Antananarivo: Flughafentransfer, Stadtrundfahrt in Tana, Ausflüge und Start der Rundreisen RN7, Südosten und Nosy Be.",
-        h1: "Privatfahrer in Antananarivo",
+        h1: "Mietwagen mit Fahrer in Antananarivo",
         intro: [
           "Tana ist die Basis von Tripack. Fast alle Rundreisen beginnen hier: die RN7 nach Süden, die Straße in den Südosten zu den Pangalanes und die Nordroute nach Nosy Be.",
           "In der Hauptstadt zu fahren erfordert Erfahrung: Staus, Hügel, enge Gassen. Patrick kennt die Zeiten, die man meiden sollte, und die Abkürzungen, damit Ihre Reise ohne Stress beginnt.",
@@ -79,9 +79,9 @@ export const villes: Ville[] = [
       },
       it: {
         name: 'Antananarivo',
-        title: 'Autista ad Antananarivo (Tana) – auto e 4x4 con autista',
+        title: 'Noleggio auto con autista ad Antananarivo: 4x4 a 50 €/giorno',
         description: "Autista privato ad Antananarivo: accoglienza in aeroporto, visite di Tana, escursioni e partenza dei circuiti RN7, Sud-Est e Nosy Be con Tripack.",
-        h1: 'Autista privato ad Antananarivo',
+        h1: 'Noleggio auto con autista ad Antananarivo',
         intro: [
           'Tana è la base di Tripack. Da qui partono quasi tutti i circuiti: la RN7 verso il Sud, la strada del Sud-Est verso le Pangalanes e la strada del Nord verso Nosy Be.',
           'Guidare nella capitale richiede esperienza: ingorghi, colline, vicoli. Patrick conosce gli orari da evitare e le scorciatoie, perché il vostro viaggio cominci senza stress.',
@@ -95,9 +95,9 @@ export const villes: Ville[] = [
       },
       es: {
         name: 'Antananarivo',
-        title: 'Chófer en Antananarivo (Tana) – coche y 4x4 con chófer',
+        title: 'Alquiler de coche con chófer en Antananarivo: 4x4, 50 €/día',
         description: 'Chófer privado en Antananarivo: recogida en el aeropuerto, visitas de Tana, excursiones y salida de los circuitos RN7, Sudeste y Nosy Be con Tripack.',
-        h1: 'Chófer privado en Antananarivo',
+        h1: 'Alquiler de coche con chófer en Antananarivo',
         intro: [
           'Tana es la base de Tripack. Desde aquí salen casi todos los circuitos: la RN7 hacia el Sur, la ruta del Sudeste hacia las Pangalanes y la ruta del Norte hacia Nosy Be.',
           'Circular por la capital exige experiencia: atascos, colinas, callejuelas. Patrick conoce las horas a evitar y los atajos, para que su viaje empiece sin estrés.',
@@ -209,7 +209,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Nosy Be',
-        title: 'Aller à Nosy Be avec chauffeur : la route depuis Tana',
+        title: 'Nosy Be : location de voiture avec chauffeur depuis Tana',
         description: "Rejoindre Nosy Be par la route avec un chauffeur privé : Tana, Ankarafantsika, Mahajanga, Ambanja et le bateau d'Ankify. Un vrai voyage avant la plage.",
         h1: 'Aller à Nosy Be avec chauffeur',
         intro: [
@@ -225,7 +225,7 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Nosy Be',
-        title: 'Getting to Nosy Be with a private driver: the road from Tana',
+        title: 'Nosy Be by car with a driver: the road trip from Tana',
         description: 'Reach Nosy Be by road with a private driver: Tana, Ankarafantsika, Mahajanga, Ambanja and the boat from Ankify. A real journey before the beach.',
         h1: 'Getting to Nosy Be with a driver',
         intro: [
@@ -298,7 +298,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Morondava',
-        title: 'Chauffeur à Morondava : Allée des Baobabs, Kirindy, Tsingy',
+        title: 'Location 4x4 Morondava avec chauffeur : Baobabs et Tsingy',
         description: "Chauffeur et 4x4 pour Morondava : Allée des Baobabs, forêt de Kirindy, Belo-sur-Mer et Tsingy de Bemaraha. Circuits de 2 à 6 jours ou grande boucle côte Ouest.",
         h1: 'Chauffeur et 4x4 à Morondava',
         intro: [
@@ -314,7 +314,7 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Morondava',
-        title: 'Driver in Morondava: Avenue of the Baobabs, Kirindy, Tsingy',
+        title: 'Morondava 4x4 hire with driver: Baobabs, Kirindy, Tsingy',
         description: 'Driver and 4x4 in Morondava: Avenue of the Baobabs, Kirindy forest, Belo-sur-Mer and the Tsingy de Bemaraha. Tours of 2 to 6 days or the great West coast loop.',
         h1: 'Driver and 4x4 in Morondava',
         intro: [
@@ -387,7 +387,7 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Tuléar',
-        title: 'Chauffeur à Tuléar (Toliara) : Ifaty, Anakao, côte Ouest',
+        title: 'Location 4x4 Tuléar (Toliara) avec chauffeur : Ifaty, Anakao',
         description: "Chauffeur et 4x4 à Tuléar : fin de la RN7, plages d'Ifaty et d'Anakao, et départ de la grande piste côtière vers Belo-sur-Mer, Morondava et les Tsingy.",
         h1: 'Chauffeur et 4x4 à Tuléar',
         intro: [
@@ -403,7 +403,7 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Tulear',
-        title: 'Driver in Tulear (Toliara): Ifaty, Anakao, West coast',
+        title: 'Tulear (Toliara) 4x4 hire with driver: Ifaty, Anakao, coast',
         description: 'Driver and 4x4 in Tulear: end of the RN7, the beaches of Ifaty and Anakao, and the start of the great coastal track to Belo-sur-Mer, Morondava and the Tsingy.',
         h1: 'Driver and 4x4 in Tulear',
         intro: [
