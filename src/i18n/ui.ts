@@ -41,7 +41,7 @@ const fr = {
   // Itinéraires
   il_title: 'Circuit Madagascar avec chauffeur : RN7, Ouest, Nosy Be',
   il_desc: "Circuits avec chauffeur à Madagascar : la RN7 de Tana à Tuléar, la côte Ouest jusqu'aux Tsingy, le Sud-Est et les Pangalanes, et la route de Nosy Be.",
-  il_h1: 'Les itinéraires', il_lead: 'Quatre grandes routes au départ de Tana, à faire séparément ou à combiner. Tout est adaptable à votre rythme.',
+  il_h1: 'Circuits à Madagascar avec chauffeur', il_lead: 'Quatre grandes routes au départ de Tana, à faire séparément ou à combiner. Tout est adaptable à votre rythme.',
   il_all: 'Toutes les routes de Tripack', filter_all: 'Tout voir', filter_aria: 'Filtrer par envie', ideal_for: 'Idéal pour',
   il_combine_h2: 'Combiner les routes',
   il_combos: [
@@ -145,7 +145,7 @@ const en: Dict = {
   tp_h_lang: 'Languages', tp_lang_p: 'I speak', tp_langs: 'English, French and Malagasy', tp_write: 'Message Tripack', tp_see_itins: 'See my itineraries', tp_fb: 'Follow on Facebook',
   il_title: 'Madagascar tours with a driver: RN7, West coast, Nosy Be',
   il_desc: "Tripack's tours in Madagascar: the RN7 from Tana to Tulear, the West coast to the Tsingy, the South-East and the Pangalanes canal, and the northern road to Nosy Be.",
-  il_h1: 'Itineraries', il_lead: 'Four great routes from Tana, to do separately or combine. Everything can be adapted to your pace.',
+  il_h1: 'Madagascar tours with a private driver', il_lead: 'Four great routes from Tana, to do separately or combine. Everything can be adapted to your pace.',
   il_all: "All of Tripack's routes", filter_all: 'Show all', filter_aria: 'Filter by interest', ideal_for: 'Ideal for',
   il_combine_h2: 'Combining routes',
   il_combos: [
@@ -242,7 +242,7 @@ const de: Dict = {
   tp_h_lang: 'Sprachen', tp_lang_p: 'Ich spreche', tp_langs: 'Englisch, Französisch und Madagassisch (kein Deutsch)', tp_write: 'Tripack schreiben', tp_see_itins: 'Meine Routen ansehen', tp_fb: 'Auf Facebook folgen',
   il_title: 'Madagaskar Rundreise mit Fahrer: RN7, Westküste, Nosy Be',
   il_desc: 'Rundreisen mit Fahrer in Madagaskar: die RN7 von Tana nach Tulear, die Westküste bis zu den Tsingy, der Südosten und die Nordroute nach Nosy Be.',
-  il_h1: 'Routen', il_lead: 'Vier große Routen ab Tana, einzeln oder kombiniert. Alles lässt sich an Ihr Tempo anpassen.',
+  il_h1: 'Madagaskar-Rundreisen mit Fahrer', il_lead: 'Vier große Routen ab Tana, einzeln oder kombiniert. Alles lässt sich an Ihr Tempo anpassen.',
   il_all: 'Alle Routen von Tripack', filter_all: 'Alle anzeigen', filter_aria: 'Nach Interesse filtern', ideal_for: 'Ideal für',
   il_combine_h2: 'Routen kombinieren',
   il_combos: [
@@ -339,7 +339,7 @@ const it: Dict = {
   tp_h_lang: 'Le lingue', tp_lang_p: 'Parlo', tp_langs: 'malgascio, francese e inglese', tp_write: 'Scrivi a Tripack', tp_see_itins: 'Vedi i miei itinerari', tp_fb: 'Seguilo su Facebook',
   il_title: 'Tour Madagascar con autista: RN7, costa Ovest, Nosy Be',
   il_desc: "Circuiti con autista in Madagascar: la RN7 da Tana a Tulear, la costa Ovest fino agli Tsingy, il Sud-Est e le Pangalanes, e la strada per Nosy Be.",
-  il_h1: 'Gli itinerari', il_lead: 'Quattro grandi strade in partenza da Tana, da fare separatamente o da combinare. Tutto è adattabile al vostro ritmo.',
+  il_h1: 'Tour del Madagascar con autista', il_lead: 'Quattro grandi strade in partenza da Tana, da fare separatamente o da combinare. Tutto è adattabile al vostro ritmo.',
   il_all: 'Tutte le strade di Tripack', filter_all: 'Vedi tutto', filter_aria: 'Filtra per interesse', ideal_for: 'Ideale per',
   il_combine_h2: 'Combinare le strade',
   il_combos: [
@@ -436,7 +436,7 @@ const es: Dict = {
   tp_h_lang: 'Idiomas', tp_lang_p: 'Hablo', tp_langs: 'malgache, francés e inglés', tp_write: 'Escribir a Tripack', tp_see_itins: 'Ver mis itinerarios', tp_fb: 'Seguir en Facebook',
   il_title: 'Circuitos por Madagascar con chófer: RN7, Oeste, Nosy Be',
   il_desc: 'Circuitos con chófer en Madagascar: la RN7 de Tana a Tulear, la costa Oeste hasta los Tsingy, el Sudeste y las Pangalanes, y la ruta a Nosy Be.',
-  il_h1: 'Los itinerarios', il_lead: 'Cuatro grandes rutas con salida desde Tana, para hacer por separado o combinar. Todo se adapta a su ritmo.',
+  il_h1: 'Circuitos por Madagascar con chófer', il_lead: 'Cuatro grandes rutas con salida desde Tana, para hacer por separado o combinar. Todo se adapta a su ritmo.',
   il_all: 'Todas las rutas de Tripack', filter_all: 'Ver todo', filter_aria: 'Filtrar por interés', ideal_for: 'Ideal para',
   il_combine_h2: 'Combinar las rutas',
   il_combos: [

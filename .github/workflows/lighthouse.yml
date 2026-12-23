@@ -13,6 +13,7 @@ jobs:
               const r=JSON.parse(require("fs").readFileSync("r.json"));const c=r.categories,a=r.audits;
               console.log("LH",process.argv[1],Object.entries(c).map(([k,v])=>k+"="+Math.round(v.score*100)).join(" "),"LCP",a["largest-contentful-paint"].displayValue,"TBT",a["total-blocking-time"].displayValue,"CLS",a["cumulative-layout-shift"].displayValue,"poids",a["total-byte-weight"].displayValue);
               for(const v of Object.values(c))for(const x of v.auditRefs){const z=a[x.id];if(z.score!==null&&z.score<0.9&&(x.weight>0||z.details?.overallSavingsMs>100))console.log("   LH-",x.id,z.score,z.displayValue||"")}
+              for(const i of (a["color-contrast"]?.details?.items||[]).slice(0,4))console.log("   LH-contraste",i.node?.snippet?.slice(0,140),"|",(i.node?.explanation||"").slice(0,220).replace(/\n/g," "));
               const el=a["largest-contentful-paint-element"]?.details?.items?.[0]?.items?.[0]?.node?.snippet;if(el)console.log("   LH-LCP",el.slice(0,200));
             ' "$u"
           done
