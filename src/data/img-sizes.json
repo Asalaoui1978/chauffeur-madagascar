@@ -43,7 +43,7 @@
     960,
     1280
   ],
-  "/images/threepac/interieur-vehicule.jpg": [
+  "/images/threepac/interieur-4x4-propre.jpg": [
     1280,
     720
   ],
@@ -282,5 +282,101 @@
   "/images/wm/boutre-belo-sur-mer-madagascar-800.jpg": [
     800,
     536
+  ],
+  "/images/wm/peche-aux-pieds-des-geants-1600.jpg": [
+    1600,
+    1067
+  ],
+  "/images/wm/three-brothers-baobab-andombiry-morombe-madagascar-panoramio-800.jpg": [
+    800,
+    500
+  ],
+  "/images/wm/ambanja-800.jpg": [
+    800,
+    600
+  ],
+  "/images/wm/ambanja-1600.jpg": [
+    1600,
+    1200
+  ],
+  "/images/wm/horombe-plateau-4990810710-1600.jpg": [
+    1024,
+    768
+  ],
+  "/images/wm/ambatolampy-madagascar-800.jpg": [
+    800,
+    600
+  ],
+  "/images/wm/hubbards-sportive-lemur-2-1600.jpg": [
+    1600,
+    999
+  ],
+  "/images/wm/rova-manjakamiadana-antananarivo-madagascar-1600.jpg": [
+    1600,
+    720
+  ],
+  "/images/wm/tsiribihina-near-belo-sur-tsirihibina-17-800.jpg": [
+    800,
+    533
+  ],
+  "/images/wm/hubbards-sportive-lemur-2-800.jpg": [
+    800,
+    500
+  ],
+  "/images/wm/madagascar-nationale-7-548576565-800.jpg": [
+    800,
+    536
+  ],
+  "/images/wm/the-port-of-wrecks-01-tolagnaro-800.jpg": [
+    800,
+    538
+  ],
+  "/images/wm/the-port-of-wrecks-01-tolagnaro-1600.jpg": [
+    1600,
+    1075
+  ],
+  "/images/wm/three-brothers-baobab-andombiry-morombe-madagascar-panoramio-1600.jpg": [
+    1600,
+    1000
+  ],
+  "/images/wm/ambatolampy-madagascar-1600.jpg": [
+    1600,
+    1200
+  ],
+  "/images/wm/peche-aux-pieds-des-geants-800.jpg": [
+    800,
+    533
+  ],
+  "/images/wm/ifaty-beach-madagascar-800.jpg": [
+    800,
+    600
+  ],
+  "/images/wm/rova-manjakamiadana-antananarivo-madagascar-800.jpg": [
+    800,
+    360
+  ],
+  "/images/wm/horombe-plateau-4990810710-800.jpg": [
+    800,
+    600
+  ],
+  "/images/wm/madagascar-nationale-7-548576565-1600.jpg": [
+    1600,
+    1071
+  ],
+  "/images/wm/fisherman-in-antsohihy-madagascar-800.jpg": [
+    800,
+    800
+  ],
+  "/images/wm/fisherman-in-antsohihy-madagascar-1600.jpg": [
+    1600,
+    1600
+  ],
+  "/images/wm/tsiribihina-near-belo-sur-tsirihibina-17-1600.jpg": [
+    1600,
+    1067
+  ],
+  "/images/wm/ifaty-beach-madagascar-1600.jpg": [
+    1600,
+    1200
   ]
 }

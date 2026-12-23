@@ -33,7 +33,7 @@ jobs:
               await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
               await p.click('#copier'); await p.waitForTimeout(500);
               console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
-              for (const [w, path] of [[1120, '/de/chauffeur/'], [1280, '/'], [390, '/'], [390, '/chauffeur/'], [390, '/carte/'], [1280, '/de/carte/'], [390, '/que-voir/'], [1280, '/it/que-voir/'], [390, '/blog/lemuriens-madagascar/'], [1280, '/de/blog/lemuriens-madagascar/']]) {
+              for (const [w, path] of [[390, '/guide/morombe/'], [1280, '/guide/morombe/'], [390, '/guide/antananarivo/'], [1280, '/guide/'], [390, '/guide/'], [1280, '/de/guide/ambanja/'], [1280, '/tripack/'], [390, '/tripack/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight));
