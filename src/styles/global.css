@@ -268,3 +268,6 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .prose figure { margin: 1.6rem auto; max-width: 420px; }
 .prose figure img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
 .prose figure figcaption { font-size: .9rem; margin-top: .5rem; color: #5d5148; }
+
+/* Photo verticale : cadrer sur le bas (la piste) plutôt que sur le ciel */
+.card-media.cadre-bas img { object-position: 50% 82%; }
