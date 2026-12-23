@@ -33,10 +33,10 @@ jobs:
               await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
               await p.click('#copier'); await p.waitForTimeout(500);
               console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
-              for (const [w, path] of [[390, '/guide/morombe/'], [1280, '/guide/morombe/'], [390, '/guide/antananarivo/'], [1280, '/guide/'], [390, '/guide/'], [1280, '/de/guide/ambanja/'], [1280, '/tripack/'], [390, '/tripack/']]) {
+              for (const [w, path] of [[1190, '/tripack/'], [1190, '/de/tripack/'], [1190, '/it/tripack/'], [1190, '/es/tripack/'], [1190, '/en/tripack/'], [1440, '/de/tripack/'], [1000, '/tripack/'], [390, '/tripack/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
-                console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight));
+                console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight), 'écart logo-menu', await p.evaluate(() => { const c = document.querySelector('.site-header .container'); return Math.round(document.querySelector('.nav').getBoundingClientRect().left - c.children[0].getBoundingClientRect().right); }));
                 if (w === 390) { await p.click('#menu-toggle'); await p.screenshot({ path: `shots/menu${path.replace(/\//g, '_')}.png` }); await p.click('#menu-toggle'); }
                 await p.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 120)); } scrollTo(0, 0); });
                 await p.waitForTimeout(1500);
