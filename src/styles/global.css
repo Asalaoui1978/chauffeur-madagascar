@@ -290,3 +290,4 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .prose table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; }
 .prose th, .prose td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid rgb(31 26 23 / .12); vertical-align: top; }
 @media (max-width: 600px) { .prose table { font-size: .88rem; } .prose th, .prose td { padding: .55rem .3rem; } }
+button.btn { font: inherit; font-weight: 600; justify-content: center; cursor: pointer; }

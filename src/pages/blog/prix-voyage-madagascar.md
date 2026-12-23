@@ -16,55 +16,55 @@ faq:
     a: "Dans certains hôtels et commerces des grandes villes, oui. En brousse, presque jamais : retirez des ariary en ville avant chaque grande étape."
 ---
 
-« Combien faut-il prévoir ? » On me le demande presque aussi souvent que le prix du chauffeur. Voici le budget poste par poste, avec les prix relevés fin 2026 et un exemple complet pour deux personnes. J'ai converti au taux rond de **5 000 ariary pour 1 euro** (le cours tournait autour de 4 900 à 5 000 en décembre 2026).
+« Combien faut-il prévoir ? » On me le demande presque aussi souvent que le prix du chauffeur. Voici le budget poste par poste, avec les prix relevés fin 2026 et un exemple complet pour deux personnes. J'ai converti au taux rond de **5 000 ariary pour 1 euro** (le cours tournait autour de 4 900 à 5 000 en décembre 2026).
 
 ## L'exemple : 10 jours sur la RN7 pour deux
 
 | Poste | Calcul | Pour deux |
 | --- | --- | --- |
-| Voiture et chauffeur | 10 jours × 50 € | 500 € |
-| Carburant | 1 000 km, hypothèse de 10 L aux 100 km, à 5 300 Ar le litre | environ 106 € |
-| Hôtels | 9 nuits en chambre double, de 50 000 à 200 000 Ar | 90 à 360 € |
-| Repas | 2 repas par jour et par personne, de 20 000 à 30 000 Ar | 160 à 240 € |
-| Parcs | Ranomafana et l'Isalo, une journée chacun | 48 € |
-| Guides des parcs | 2 visites, de 20 000 à 150 000 Ar | 8 à 60 € |
-| E-visa | jusqu'à 15 jours, 30 € par personne | 60 € |
-| **Total** | | **environ 970 à 1 370 €** |
+| Voiture et chauffeur | 10 jours × 50 € | 500 € |
+| Carburant | 1 000 km, hypothèse de 10 L aux 100 km, à 5 300 Ar le litre | environ 106 € |
+| Hôtels | 9 nuits en chambre double, de 50 000 à 200 000 Ar | 90 à 360 € |
+| Repas | 2 repas par jour et par personne, de 20 000 à 30 000 Ar | 160 à 240 € |
+| Parcs | Ranomafana et l'Isalo, une journée chacun | 48 € |
+| Guides des parcs | 2 visites, de 20 000 à 150 000 Ar | 8 à 60 € |
+| E-visa | jusqu'à 15 jours, 30 € par personne | 60 € |
+| **Total** | | **environ 970 à 1 370 €** |
 
-Cela fait **490 à 690 € par personne**. Il faut ajouter le vol international, les boissons, les pourboires et les souvenirs. À quatre dans la voiture, la part du transport est divisée par deux.
+Cela fait **490 à 690 € par personne**. Il faut ajouter le vol international, les boissons, les pourboires et les souvenirs. À quatre dans la voiture, la part du transport est divisée par deux.
 
 C'est un ordre de grandeur, pas un devis : le kilométrage et la consommation dépendent de la route. Si vous terminez à Tuléar, demandez aussi comment est compté le retour du véhicule.
 
 ## Le transport : le poste à regarder en premier
 
-Mon tarif est de **50 € par jour pour la voiture et le chauffeur ensemble**, jusqu'à 4 passagers, hors carburant et péages. Mes repas et mon hébergement sont à ma charge. Comparez bien : certaines offres affichent un prix pour le chauffeur seul, et la voiture s'ajoute ensuite.
+Mon tarif est de **50 € par jour pour la voiture et le chauffeur ensemble**, jusqu'à 4 passagers, hors carburant et péages. Mes repas et mon hébergement sont à ma charge. Comparez bien : certaines offres affichent un prix pour le chauffeur seul, et la voiture s'ajoute ensuite.
 
 - [Le prix de chaque circuit, calculé](/chauffeur/)
 - [Ce que comprend le prix d'un chauffeur](/blog/prix-chauffeur-madagascar/)
 
-Le carburant est fixé par l'État : depuis le 5 octobre 2026, 5 300 Ar le litre de super et 4 860 Ar le litre de gasoil. Si vous manquez de temps, un vol intérieur coûte environ 500 000 à 800 000 Ar par personne, soit 100 à 160 €.
+Le carburant est fixé par l'État : depuis le 5 octobre 2026, 5 300 Ar le litre de super et 4 860 Ar le litre de gasoil. Si vous manquez de temps, un vol intérieur coûte environ 500 000 à 800 000 Ar par personne, soit 100 à 160 €.
 
 ## Dormir et manger
 
-Le Guide du Routard donne ces repères pour une chambre double : 50 000 à 100 000 Ar en catégorie bon marché, 100 000 à 200 000 Ar en prix moyens, 400 000 à 600 000 Ar pour du chic. Un repas bon marché au restaurant coûte 20 000 à 30 000 Ar, un repas de prix moyen 30 000 à 60 000 Ar.
+Le Guide du Routard donne ces repères pour une chambre double : 50 000 à 100 000 Ar en catégorie bon marché, 100 000 à 200 000 Ar en prix moyens, 400 000 à 600 000 Ar pour du chic. Un repas bon marché au restaurant coûte 20 000 à 30 000 Ar, un repas de prix moyen 30 000 à 60 000 Ar.
 
 Dans une gargote (un *hotely*), on mange malgache pour bien moins cher. Les hôtels sont plus chers à Tana, à Nosy Be et à Sainte-Marie.
 
 ## Les parcs nationaux
 
-L'entrée coûte **45 000, 55 000 ou 65 000 Ar par jour** pour un adulte étranger selon le parc, et 25 000 Ar pour un enfant. [Ranomafana](/guide/ranomafana/) est à 55 000 Ar, [l'Isalo](/guide/isalo/) à 65 000 Ar.
+L'entrée coûte **45 000, 55 000 ou 65 000 Ar par jour** pour un adulte étranger selon le parc, et 25 000 Ar pour un enfant. [Ranomafana](/guide/ranomafana/) est à 55 000 Ar, [l'Isalo](/guide/isalo/) à 65 000 Ar.
 
-Une forte hausse était annoncée pour le 1er novembre 2026. Elle a été **suspendue le 10 novembre**, mais elle peut revenir : vérifiez avant de partir. Le guide local est obligatoire et se paie en plus. Pour les [Tsingy de Bemaraha](/guide/tsingy-de-bemaraha/), les guides demandent 260 000 Ar pour un groupe de 1 à 4 personnes.
+Une forte hausse était annoncée pour le 1er novembre 2026. Elle a été **suspendue le 10 novembre**, mais elle peut revenir : vérifiez avant de partir. Le guide local est obligatoire et se paie en plus. Pour les [Tsingy de Bemaraha](/guide/tsingy-de-bemaraha/), les guides demandent 260 000 Ar pour un groupe de 1 à 4 personnes.
 
 ## Le visa : prenez l'e-visa
 
 | Durée | E-visa (portail officiel) |
 | --- | --- |
-| Jusqu'à 15 jours | 30 € |
-| 16 à 30 jours | 35 € |
-| 31 à 60 jours | 40 € |
+| Jusqu'à 15 jours | 30 € |
+| 16 à 30 jours | 35 € |
+| 31 à 60 jours | 40 € |
 
-Attention si vous passez par l'ambassade en France : à partir du **1er janvier 2027**, le visa y coûtera 58 € jusqu'à 15 jours et 66 € de 16 jours à un mois. Le portail officiel de l'e-visa est evisamada-mg.com. Fin décembre 2026, il n'annonçait pas de nouvelle hausse.
+Attention si vous passez par l'ambassade en France : à partir du **1er janvier 2027**, le visa y coûtera 58 € jusqu'à 15 jours et 66 € de 16 jours à un mois. Le portail officiel de l'e-visa est evisamada-mg.com. Fin décembre 2026, il n'annonçait pas de nouvelle hausse.
 
 ## Cinq façons de payer moins cher
 

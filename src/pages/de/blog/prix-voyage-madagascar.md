@@ -22,49 +22,49 @@ faq:
 
 | Posten | Rechnung | Für zwei |
 | --- | --- | --- |
-| Auto und Fahrer | 10 Tage × 50 € | 500 € |
-| Kraftstoff | 1.000 km, angenommen 10 L auf 100 km, 5.300 Ar pro Liter | etwa 106 € |
-| Hotels | 9 Nächte im Doppelzimmer, 50.000 bis 200.000 Ar | 90 bis 360 € |
-| Essen | 2 Mahlzeiten pro Tag und Person, 20.000 bis 30.000 Ar | 160 bis 240 € |
-| Parks | Ranomafana und Isalo, je ein Tag | 48 € |
-| Parkführer | 2 Besuche, 20.000 bis 150.000 Ar | 8 bis 60 € |
-| E-Visum | bis 15 Tage, 30 € pro Person | 60 € |
-| **Summe** | | **etwa 970 bis 1.370 €** |
+| Auto und Fahrer | 10 Tage × 50 € | 500 € |
+| Kraftstoff | 1.000 km, angenommen 10 L auf 100 km, 5.300 Ar pro Liter | etwa 106 € |
+| Hotels | 9 Nächte im Doppelzimmer, 50.000 bis 200.000 Ar | 90 bis 360 € |
+| Essen | 2 Mahlzeiten pro Tag und Person, 20.000 bis 30.000 Ar | 160 bis 240 € |
+| Parks | Ranomafana und Isalo, je ein Tag | 48 € |
+| Parkführer | 2 Besuche, 20.000 bis 150.000 Ar | 8 bis 60 € |
+| E-Visum | bis 15 Tage, 30 € pro Person | 60 € |
+| **Summe** | | **etwa 970 bis 1.370 €** |
 
-Das sind **490 bis 690 € pro Person**. Hinzu kommen der internationale Flug, Getränke, Trinkgelder und Souvenirs. Zu viert im Auto halbiert sich Ihr Anteil an den Transportkosten.
+Das sind **490 bis 690 € pro Person**. Hinzu kommen der internationale Flug, Getränke, Trinkgelder und Souvenirs. Zu viert im Auto halbiert sich Ihr Anteil an den Transportkosten.
 
 Das ist eine Größenordnung, kein Angebot: Strecke und Verbrauch hängen von der Route ab. Wenn Ihre Reise in Tulear endet, fragen Sie auch, wie die Rückfahrt des Autos berechnet wird.
 
 ## Transport: der wichtigste Posten
 
-Mein Preis beträgt **50 € pro Tag für Auto und Fahrer zusammen**, bis zu 4 Passagiere, ohne Kraftstoff und Maut. Meine Mahlzeiten und meine Unterkunft zahle ich selbst. Vergleichen Sie genau: Manche Angebote nennen nur den Preis für den Fahrer, das Auto kommt dann noch dazu.
+Mein Preis beträgt **50 € pro Tag für Auto und Fahrer zusammen**, bis zu 4 Passagiere, ohne Kraftstoff und Maut. Meine Mahlzeiten und meine Unterkunft zahle ich selbst. Vergleichen Sie genau: Manche Angebote nennen nur den Preis für den Fahrer, das Auto kommt dann noch dazu.
 
 - [Der Preis jeder Rundreise, ausgerechnet](/de/chauffeur/)
 - [Was der Preis für einen Fahrer enthält](/de/blog/prix-chauffeur-madagascar/)
 
-Die Kraftstoffpreise legt der Staat fest: seit dem 5. Oktober 2026 kosten Benzin 5.300 Ar und Diesel 4.860 Ar pro Liter. Wenn die Zeit knapp ist: Ein Inlandsflug kostet etwa 500.000 bis 800.000 Ar pro Person, also 100 bis 160 €.
+Die Kraftstoffpreise legt der Staat fest: seit dem 5. Oktober 2026 kosten Benzin 5.300 Ar und Diesel 4.860 Ar pro Liter. Wenn die Zeit knapp ist: Ein Inlandsflug kostet etwa 500.000 bis 800.000 Ar pro Person, also 100 bis 160 €.
 
 ## Schlafen und essen
 
-Der französische Reiseführer Routard nennt für ein Doppelzimmer 50.000 bis 100.000 Ar (günstig), 100.000 bis 200.000 Ar (mittel) und 400.000 bis 600.000 Ar (gehoben). Ein günstiges Essen im Restaurant kostet 20.000 bis 30.000 Ar, ein mittleres 30.000 bis 60.000 Ar.
+Der französische Reiseführer Routard nennt für ein Doppelzimmer 50.000 bis 100.000 Ar (günstig), 100.000 bis 200.000 Ar (mittel) und 400.000 bis 600.000 Ar (gehoben). Ein günstiges Essen im Restaurant kostet 20.000 bis 30.000 Ar, ein mittleres 30.000 bis 60.000 Ar.
 
 In einem kleinen Lokal (*hotely*) essen Sie madagassisch für deutlich weniger. In Tana, auf Nosy Be und Sainte-Marie sind Hotels teurer.
 
 ## Die Nationalparks
 
-Der Eintritt kostet für ausländische Erwachsene je nach Park **45.000, 55.000 oder 65.000 Ar pro Tag**, für Kinder 25.000 Ar. [Ranomafana](/de/guide/ranomafana/) kostet 55.000 Ar, [Isalo](/de/guide/isalo/) 65.000 Ar.
+Der Eintritt kostet für ausländische Erwachsene je nach Park **45.000, 55.000 oder 65.000 Ar pro Tag**, für Kinder 25.000 Ar. [Ranomafana](/de/guide/ranomafana/) kostet 55.000 Ar, [Isalo](/de/guide/isalo/) 65.000 Ar.
 
-Zum 1. November 2026 war eine starke Erhöhung angekündigt. Sie wurde **am 10. November ausgesetzt**, kann aber wiederkommen: Prüfen Sie die Preise vor der Abreise. Ein lokaler Führer ist Pflicht und wird extra bezahlt. In den [Tsingy de Bemaraha](/de/guide/tsingy-de-bemaraha/) verlangen die Führer 260.000 Ar für eine Gruppe von 1 bis 4 Personen.
+Zum 1. November 2026 war eine starke Erhöhung angekündigt. Sie wurde **am 10. November ausgesetzt**, kann aber wiederkommen: Prüfen Sie die Preise vor der Abreise. Ein lokaler Führer ist Pflicht und wird extra bezahlt. In den [Tsingy de Bemaraha](/de/guide/tsingy-de-bemaraha/) verlangen die Führer 260.000 Ar für eine Gruppe von 1 bis 4 Personen.
 
 ## Visum: nehmen Sie das E-Visum
 
 | Aufenthalt | E-Visum (offizielles Portal) |
 | --- | --- |
-| Bis 15 Tage | 30 € |
-| 16 bis 30 Tage | 35 € |
-| 31 bis 60 Tage | 40 € |
+| Bis 15 Tage | 30 € |
+| 16 bis 30 Tage | 35 € |
+| 31 bis 60 Tage | 40 € |
 
-Die Botschaft von Madagaskar in Frankreich erhöht ihre eigenen Visumpreise zum **1. Januar 2027**, auf 58 € für bis zu 15 Tage. Das offizielle Portal für das E-Visum ist evisamada-mg.com. Ende Dezember 2026 war dort keine weitere Erhöhung angekündigt.
+Die Botschaft von Madagaskar in Frankreich erhöht ihre eigenen Visumpreise zum **1. Januar 2027**, auf 58 € für bis zu 15 Tage. Das offizielle Portal für das E-Visum ist evisamada-mg.com. Ende Dezember 2026 war dort keine weitere Erhöhung angekündigt.
 
 ## Fünf Wege zu sparen
 

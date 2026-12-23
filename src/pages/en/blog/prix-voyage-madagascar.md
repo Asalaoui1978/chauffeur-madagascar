@@ -23,11 +23,11 @@ faq:
 | Item | How it is worked out | For two |
 | --- | --- | --- |
 | Car and driver | 10 days × €50 | €500 |
-| Fuel | 1,000 km, assuming 10 L per 100 km, at 5,300 Ar per litre | about €106 |
-| Hotels | 9 nights in a double room, 50,000 to 200,000 Ar | €90 to €360 |
-| Meals | 2 meals a day each, 20,000 to 30,000 Ar | €160 to €240 |
+| Fuel | 1,000 km, assuming 10 L per 100 km, at 5,300 Ar per litre | about €106 |
+| Hotels | 9 nights in a double room, 50,000 to 200,000 Ar | €90 to €360 |
+| Meals | 2 meals a day each, 20,000 to 30,000 Ar | €160 to €240 |
 | Parks | Ranomafana and Isalo, one day each | €48 |
-| Park guides | 2 visits, 20,000 to 150,000 Ar | €8 to €60 |
+| Park guides | 2 visits, 20,000 to 150,000 Ar | €8 to €60 |
 | E-visa | up to 15 days, €30 each | €60 |
 | **Total** | | **about €970 to €1,370** |
 
@@ -42,19 +42,19 @@ My rate is **€50 per day for the car and the driver together**, up to 4 passen
 - [The price of each tour, worked out](/en/chauffeur/)
 - [What a driver's price includes](/en/blog/prix-chauffeur-madagascar/)
 
-Fuel prices are set by the state: since 5 October 2026, 5,300 Ar per litre of petrol and 4,860 Ar per litre of diesel. If you are short of time, a domestic flight costs about 500,000 to 800,000 Ar per person, or €100 to €160.
+Fuel prices are set by the state: since 5 October 2026, 5,300 Ar per litre of petrol and 4,860 Ar per litre of diesel. If you are short of time, a domestic flight costs about 500,000 to 800,000 Ar per person, or €100 to €160.
 
 ## Sleeping and eating
 
-The French Routard guide gives these figures for a double room: 50,000 to 100,000 Ar for budget, 100,000 to 200,000 Ar for mid-range, 400,000 to 600,000 Ar for upmarket. A cheap restaurant meal costs 20,000 to 30,000 Ar, a mid-range one 30,000 to 60,000 Ar.
+The French Routard guide gives these figures for a double room: 50,000 to 100,000 Ar for budget, 100,000 to 200,000 Ar for mid-range, 400,000 to 600,000 Ar for upmarket. A cheap restaurant meal costs 20,000 to 30,000 Ar, a mid-range one 30,000 to 60,000 Ar.
 
 In a small local eatery (a *hotely*) you eat Malagasy food for much less. Hotels cost more in Tana, Nosy Be and Sainte-Marie.
 
 ## National parks
 
-Entry costs **45,000, 55,000 or 65,000 Ar per day** for a foreign adult depending on the park, and 25,000 Ar for a child. [Ranomafana](/en/guide/ranomafana/) is 55,000 Ar, [Isalo](/en/guide/isalo/) 65,000 Ar.
+Entry costs **45,000, 55,000 or 65,000 Ar per day** for a foreign adult depending on the park, and 25,000 Ar for a child. [Ranomafana](/en/guide/ranomafana/) is 55,000 Ar, [Isalo](/en/guide/isalo/) 65,000 Ar.
 
-A steep rise was announced for 1 November 2026. It was **suspended on 10 November**, but it could come back, so check before you go. A local guide is compulsory and paid separately. In the [Tsingy de Bemaraha](/en/guide/tsingy-de-bemaraha/), guides ask 260,000 Ar for a group of 1 to 4.
+A steep rise was announced for 1 November 2026. It was **suspended on 10 November**, but it could come back, so check before you go. A local guide is compulsory and paid separately. In the [Tsingy de Bemaraha](/en/guide/tsingy-de-bemaraha/), guides ask 260,000 Ar for a group of 1 to 4.
 
 ## Visa: choose the e-visa
 
