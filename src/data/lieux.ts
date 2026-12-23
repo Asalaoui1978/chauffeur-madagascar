@@ -135,7 +135,7 @@ export const lieux: Lieu[] = [
     slug: 'plateau-horombe',
     name: "Plateau de l'Horombe",
     region: 'Ihorombe',
-    lat: -22.6, lng: 45.95,
+    lat: -22.480, lng: 45.772,
     description: "Le plateau de l'Horombe (ou Ihorombe) : 90 km de savane sur la RN7, entre Ihosy et l'Isalo. Paysages, pays bara, temps de route et conseils de sécurité.",
     intro: "Après Ihosy, la route file tout droit à travers une savane infinie. Pas un village pendant des dizaines de kilomètres : c'est le grand vide, le ciel à perte de vue.",
     aVoir: [
