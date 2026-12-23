@@ -23,7 +23,7 @@ export const photos: Record<string, Photo> = {
   'baobabs-amoureux': { src: '/images/threepac/baobabs-amoureux.jpg', author: '', alt: 'Les Baobabs amoureux, deux troncs enlacés près de Morondava' },
   anakao: { src: '/images/threepac/anakao-pirogues.jpg', author: '', alt: 'Pirogues à balancier des pêcheurs vezo sur la plage d\'Anakao' },
   'anakao-vezo': { src: '/images/threepac/anakao-vezo.jpg', author: '', alt: '« Anakao Vezo » peint sur un bateau tiré sur le sable, pirogues à l\'arrière' },
-  'piste-sable-sud-ouest': { src: '/images/threepac/piste-sable-sud-ouest.jpg', author: '', alt: 'Piste de sable blanc dans le bush du Sud-Ouest, vue depuis le 4x4 de Tripack' },
+  'piste-sable-sud-ouest': { src: '/images/threepac/piste-sable-sud-ouest.jpg', author: '', alt: 'Piste de sable blanc dans le bush du Sud-Ouest, vue à travers le pare-brise' },
   'threepac-4x4': { src: '/images/threepac/threepac-4x4.jpg', author: '', alt: 'Le 4x4 de Tripack, prêt pour la route, au-dessus de Tana' },
   'interieur-vehicule': { src: '/images/threepac/interieur-4x4-propre.jpg', author: '', alt: "L'intérieur du véhicule de Tripack" },
   'tableau-de-bord': { src: '/images/threepac/tableau-de-bord.jpg', author: '', alt: 'Le poste de conduite de Tripack' },

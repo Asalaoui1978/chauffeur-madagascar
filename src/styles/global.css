@@ -251,6 +251,7 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .cta-box { margin: 2.5rem 0 1rem; padding: 1.6rem 1.7rem; border-radius: var(--radius); background: linear-gradient(135deg, var(--laterite), var(--ocre)); color: #fff; box-shadow: var(--shadow); }
 .cta-box h2 { color: #fff; margin: 0 0 .6rem; font-size: 1.45rem; }
 .cta-box p { margin: 0 0 1rem; color: rgb(255 255 255 / .92); }
+.cta-box p a { color: #fff; }
 .cta-box .btn-ghost { color: #fff; border-color: rgb(255 255 255 / .7); }
 
 .photo picture { display: contents; }
@@ -270,5 +271,6 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .prose figure img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
 .prose figure figcaption { font-size: .9rem; margin-top: .5rem; color: #5d5148; }
 
-/* Photo verticale : cadrer sur le bas (la piste) plutôt que sur le ciel */
-.card-media.cadre-bas img { object-position: 50% 82%; }
+.grid-vehicule { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.grid-vehicule .card-media { aspect-ratio: 4 / 3; }
+.grid-vehicule .card-media:nth-child(3) img { object-position: 50% 65%; }
