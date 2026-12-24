@@ -1,6 +1,6 @@
 import type { GuideLong } from './types';
 
-const fees = "Die Eintrittspreise der von Madagascar National Parks verwalteten Parks wurden am 1. November 2026 verdoppelt. Vor der Erhöhung zahlte ein ausländischer Besucher in den meisten Parks etwa 45.000 Ariary pro Tag: Den neuen Tarif erfahren Sie am Ticketschalter, wo bar in Ariary bezahlt wird.";
+const fees = "In den von Madagascar National Parks verwalteten Parks zahlen ausländische Erwachsene je nach Park 45.000, 55.000 oder 65.000 Ariary pro Tag (Dezember 2026). Die zum 1. November 2026 geplante starke Erhöhung wurde ausgesetzt: Prüfen Sie den Tarif am Ticketschalter, wo bar in Ariary bezahlt wird.";
 
 export const guideLong: Record<string, GuideLong> = {
   andasibe: {

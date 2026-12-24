@@ -1,6 +1,6 @@
 import type { GuideLong } from './types';
 
-const fees = "Entrance fees for parks run by Madagascar National Parks doubled on 1 November 2026. Before the increase, a foreign visitor paid about 45,000 ariary per day in most parks: check the new rate at the ticket office, where you pay in cash, in ariary.";
+const fees = "In parks run by Madagascar National Parks, a foreign adult pays 45,000, 55,000 or 65,000 ariary per day depending on the park (December 2026). The steep increase planned for 1 November 2026 was suspended: check the rate at the ticket office, where you pay in cash, in ariary.";
 
 export const guideLong: Record<string, GuideLong> = {
   andasibe: {

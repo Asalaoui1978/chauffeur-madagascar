@@ -2,7 +2,7 @@
 // Chiffres sensibles (tarifs, saisons) : toujours formulés comme indicatifs, à revérifier chaque année.
 import type { GuideLong } from './types';
 
-const frais = "Les droits d'entrée des parcs gérés par Madagascar National Parks ont doublé au 1er novembre 2026. Avant cette hausse, un visiteur étranger payait environ 45 000 ariary par jour dans la plupart des parcs : vérifiez le nouveau tarif au guichet, où l'on paie en espèces, en ariary.";
+const frais = "Dans les parcs gérés par Madagascar National Parks, un adulte étranger paie 45 000, 55 000 ou 65 000 ariary par jour selon le parc (décembre 2026). La forte hausse prévue au 1er novembre 2026 a été suspendue : vérifiez le tarif au guichet, où l'on paie en espèces, en ariary.";
 
 export const guideLong: Record<string, GuideLong> = {
   andasibe: {

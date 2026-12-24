@@ -1,6 +1,6 @@
 import type { GuideLong } from './types';
 
-const mnp = 'Guide compulsory; Madagascar National Parks fees doubled on 1 November 2026, check the rate at the ticket office';
+const mnp = 'Guide compulsory; entry 45,000 to 65,000 Ar per day for a foreign adult depending on the park (December 2026), check at the ticket office';
 
 export const guideLong2: Record<string, GuideLong> = {
   antananarivo: {

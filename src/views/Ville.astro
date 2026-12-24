@@ -6,6 +6,8 @@ import { getItineraires, getLieux } from '../data/localized';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
 import { prestaUi } from '../i18n/prestations';
+import { prixCircuits } from '../i18n/prix-circuits';
+import { aVoir, aVoirTitre, villeSections } from '../data/i18n/ville-sections';
 import { L, t, fill, parseUrl } from '../i18n';
 
 interface Props { slug: string }
@@ -19,6 +21,9 @@ const url = L(lang, `/chauffeur/${v.slug}/`);
 const photo = getPhoto(v.photo);
 const itins = getItineraires(lang).filter((it) => v.itineraires.includes(it.slug));
 const lieu = v.lieu ? getLieux(lang).find((l) => l.slug === v.lieu) : undefined;
+const sections = villeSections[v.slug]?.[lang] ?? [];
+const tousLieux = getLieux(lang);
+const voir = (aVoir[v.slug] ?? []).map((s) => tousLieux.find((l) => l.slug === s)).filter((l): l is NonNullable<typeof l> => Boolean(l));
 const autres = villes.filter((x) => x.slug !== v.slug);
 
 const ld = [
@@ -66,6 +71,21 @@ const ld = [
         <a class="btn btn-ghost" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
       </div>
 
+      {sections.map((s) => (
+        <>
+          <h2>{s.h}</h2>
+          {s.p.slice(0, s.ol ? 1 : undefined).map((p) => <p>{p}</p>)}
+          {s.ol && <ol>{s.ol.map((x) => <li>{x}</li>)}</ol>}
+        </>
+      ))}
+
+      {voir.length > 0 && (
+        <>
+          <h2>{aVoirTitre[lang]}</h2>
+          <ul>{voir.map((l) => <li><a href={L(lang, `/guide/${l.slug}/`)}>{l.name}</a></li>)}</ul>
+        </>
+      )}
+
       {itins.length > 0 && (
         <>
           <h2>{ui.tripsH2}</h2>
@@ -73,7 +93,8 @@ const ld = [
         </>
       )}
 
-      {lieu && <p><a href={L(lang, `/guide/${lieu.slug}/`)}>{fill(ui.guideLink, { x: lieu.name })}</a></p>}
+      {lieu && !voir.includes(lieu) && <p><a href={L(lang, `/guide/${lieu.slug}/`)}>{fill(ui.guideLink, { x: lieu.name })}</a></p>}
+      <p><a href={L(lang, '/blog/prix-voyage-madagascar/')}>{prixCircuits[lang].budget}</a></p>
 
       <Carte points={[{ slug: v.lieu ?? v.slug, name: vt.name, lat: v.lat, lng: v.lng } as any]} ligne={false} />
 

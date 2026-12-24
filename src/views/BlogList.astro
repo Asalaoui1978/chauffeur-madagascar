@@ -3,10 +3,12 @@ import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import { L, parseUrl } from '../i18n';
 import { blogUi } from '../i18n/blog';
+import { blogDebut } from '../i18n/blog-debut';
 
 type Post = { url: string; frontmatter: { title: string; description: string; date: string; photo?: string } };
 const { lang } = parseUrl(Astro.url);
 const b = blogUi[lang];
+const d = blogDebut[lang];
 const all = {
   fr: import.meta.glob<Post>('../pages/blog/*.md', { eager: true }),
   en: import.meta.glob<Post>('../pages/en/blog/*.md', { eager: true }),
@@ -39,6 +41,13 @@ const posts = Object.values(all[lang])
           </div>
         </a>
       ))}
+    </div>
+  </section>
+  <section class="section alt">
+    <div class="container narrow">
+      <h2>{d.h}</h2>
+      <p>{d.p}</p>
+      {d.items.map(([q, r, url, txt]) => (<><h3>{q}</h3><p>{r} <a href={L(lang, url)}>{txt}</a>.</p></>))}
     </div>
   </section>
 </Base>

@@ -1,6 +1,6 @@
 import type { GuideLong } from './types';
 
-const tariffe = "I biglietti d'ingresso dei parchi gestiti da Madagascar National Parks sono raddoppiati il 1° novembre 2026. Prima dell'aumento, un visitatore straniero pagava circa 45.000 ariary al giorno nella maggior parte dei parchi: verificate la nuova tariffa alla biglietteria, dove si paga in contanti, in ariary.";
+const tariffe = "Nei parchi gestiti da Madagascar National Parks un adulto straniero paga 45.000, 55.000 o 65.000 ariary al giorno secondo il parco (dicembre 2026). Il forte aumento previsto dal 1° novembre 2026 è stato sospeso: verificate la tariffa alla biglietteria, dove si paga in contanti, in ariary.";
 
 export const guideLong: Record<string, GuideLong> = {
   andasibe: {

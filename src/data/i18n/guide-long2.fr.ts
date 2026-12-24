@@ -148,7 +148,7 @@ export const guideLong2: Record<string, GuideLong> = {
       ['Situation', 'Au bord de la RN7, entre Ilakaka et Sakaraha'],
       ['Durée', '1 à 2 h'],
       ['Meilleur moment', 'Le matin, pour les oiseaux'],
-      ['Entrée et guide', "Guide obligatoire ; droits d'entrée MNP doublés au 1er novembre 2026, tarif à vérifier au guichet"],
+      ['Entrée et guide', "Guide obligatoire ; entrée de 45 000 à 65 000 Ar par jour pour un adulte étranger selon le parc (décembre 2026), à vérifier au guichet"],
     ],
   },
   tulear: {
@@ -311,7 +311,7 @@ export const guideLong2: Record<string, GuideLong> = {
       ['Accès', 'Sur la RN4, à environ 450 km de Tana'],
       ['Durée conseillée', '1 nuit'],
       ['Meilleure période', 'Avril à novembre'],
-      ['Entrée et guide', "Guide obligatoire ; droits d'entrée MNP doublés au 1er novembre 2026, tarif à vérifier au guichet"],
+      ['Entrée et guide', "Guide obligatoire ; entrée de 45 000 à 65 000 Ar par jour pour un adulte étranger selon le parc (décembre 2026), à vérifier au guichet"],
     ],
   },
   mahajanga: {

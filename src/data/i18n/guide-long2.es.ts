@@ -1,6 +1,6 @@
 import type { GuideLong } from './types';
 
-const mnp = 'Guía obligatorio; las tarifas de Madagascar National Parks se duplicaron el 1 de noviembre de 2026, compruebe el precio en la taquilla';
+const mnp = 'Guía obligatorio; entrada de 45.000 a 65.000 Ar al día para un adulto extranjero según el parque (diciembre de 2026), compruébelo en la taquilla';
 
 export const guideLong2: Record<string, GuideLong> = {
   antananarivo: {

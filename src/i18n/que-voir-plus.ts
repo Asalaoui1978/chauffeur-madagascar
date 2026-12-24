@@ -24,7 +24,7 @@ export const queVoirPlus: Record<Lang, Plus> = {
     hors: ["Île Sainte-Marie : les baleines à bosse, de juillet à septembre", "Diego-Suarez : une baie immense et des plages de sable blanc", "Montagne d'Ambre : forêt humide et cascades", "Ankarana : tsingy et grottes du Nord", "Masoala : la forêt qui descend jusqu'à la mer", "Andringitra : la grande randonnée de montagne, au sud de Fianarantsoa"],
     faq: [
       ['Quel est le plus bel endroit de Madagascar ?', "Les avis se partagent entre l'Allée des Baobabs et les Tsingy de Bemaraha, que l'on visite dans le même voyage au départ de Morondava. Pour la mer, Nosy Be et Anakao sont les plus demandés."],
-      ['Quel budget pour 14 jours avec chauffeur ?', "Comptez 700 € pour le chauffeur et le 4x4 pendant 14 jours (50 € par jour, pour 1 à 4 passagers), hors carburant et péages. Ajoutez vos hôtels, vos repas, le vol et les entrées des parcs, qui ont augmenté en novembre 2026."],
+      ['Quel budget pour 14 jours avec chauffeur ?', "Comptez 700 € pour le chauffeur et le 4x4 pendant 14 jours (50 € par jour, pour 1 à 4 passagers), hors carburant et péages. Ajoutez vos hôtels, vos repas, le vol et les entrées des parcs (45 000 à 65 000 Ar par jour)."],
       ['Est-il conseillé de voyager à Madagascar ?', "Le pays se visite, avec de la prudence : les vols sont fréquents dans les grandes villes, et il vaut mieux ne pas rouler de nuit. Lisez les conseils officiels juste avant votre départ, car la situation peut changer."]],
     officiel: 'Conseils aux voyageurs du ministère français des Affaires étrangères', officielUrl: 'https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/madagascar/',
   },
@@ -42,7 +42,7 @@ export const queVoirPlus: Record<Lang, Plus> = {
     hors: ['Sainte-Marie island: humpback whales, from July to September', 'Diego Suarez: a huge bay and white sand beaches', 'Amber Mountain: rainforest and waterfalls', 'Ankarana: tsingy and caves of the North', 'Masoala: rainforest running down to the sea', 'Andringitra: serious mountain hiking, south of Fianarantsoa'],
     faq: [
       ['What is the most beautiful place in Madagascar?', 'Opinions are split between the Avenue of the Baobabs and the Tsingy de Bemaraha, which you can visit on the same trip from Morondava. For the sea, Nosy Be and Anakao are the most popular.'],
-      ['How much does a 14-day trip with a driver cost?', 'Allow €700 for the driver and the 4x4 for 14 days (€50 per day, for 1 to 4 passengers), excluding fuel and tolls. Add your hotels, meals, flight and park fees, which went up in November 2026.'],
+      ['How much does a 14-day trip with a driver cost?', 'Allow €700 for the driver and the 4x4 for 14 days (€50 per day, for 1 to 4 passengers), excluding fuel and tolls. Add your hotels, meals, flight and park fees (45,000 to 65,000 Ar per day).'],
       ['Is it safe to visit Madagascar?', 'You can visit the country, with care: theft is common in the larger towns, and it is better not to drive at night. Read the official travel advice just before you leave, as the situation can change.']],
     officiel: 'UK government travel advice for Madagascar', officielUrl: 'https://www.gov.uk/foreign-travel-advice/madagascar',
   },
@@ -60,7 +60,7 @@ export const queVoirPlus: Record<Lang, Plus> = {
     hors: ['Insel Sainte-Marie: Buckelwale, von Juli bis September', 'Diego Suarez: eine riesige Bucht und weiße Sandstrände', "Montagne d'Ambre: Regenwald und Wasserfälle", 'Ankarana: Tsingy und Höhlen des Nordens', 'Masoala: Regenwald bis ans Meer', 'Andringitra: anspruchsvolle Bergwanderungen südlich von Fianarantsoa'],
     faq: [
       ['Was ist der schönste Ort auf Madagaskar?', 'Die Meinungen teilen sich zwischen der Baobab-Allee und den Tsingy de Bemaraha, die man auf derselben Reise ab Morondava besucht. Am Meer sind Nosy Be und Anakao am beliebtesten.'],
-      ['Ist Madagaskar ein teures Reiseland?', 'Rechnen Sie mit 700 € für Fahrer und 4x4 für 14 Tage (50 € pro Tag, für 1 bis 4 Fahrgäste), ohne Kraftstoff und Mautgebühren. Dazu kommen Hotels, Mahlzeiten, Flug und Parkeintritte, die im November 2026 gestiegen sind.'],
+      ['Ist Madagaskar ein teures Reiseland?', 'Rechnen Sie mit 700 € für Fahrer und 4x4 für 14 Tage (50 € pro Tag, für 1 bis 4 Fahrgäste), ohne Kraftstoff und Mautgebühren. Dazu kommen Hotels, Mahlzeiten, Flug und Parkeintritte (45.000 bis 65.000 Ar pro Tag).'],
       ['Kann man bedenkenlos nach Madagaskar reisen?', 'Man kann das Land bereisen, aber mit Vorsicht: In den größeren Städten kommt es häufig zu Diebstählen, und nachts sollte man nicht fahren. Lesen Sie kurz vor der Abreise die offiziellen Reisehinweise, denn die Lage kann sich ändern.']],
     officiel: 'Reisehinweise des Auswärtigen Amts', officielUrl: 'https://www.auswaertiges-amt.de',
   },
@@ -78,7 +78,7 @@ export const queVoirPlus: Record<Lang, Plus> = {
     hors: ['Isola di Sainte-Marie: le megattere, da luglio a settembre', 'Diego Suarez: una baia immensa e spiagge di sabbia bianca', "Montagne d'Ambre: foresta umida e cascate", 'Ankarana: tsingy e grotte del Nord', 'Masoala: la foresta che scende fino al mare', 'Andringitra: il grande trekking di montagna, a sud di Fianarantsoa'],
     faq: [
       ['Qual è il posto più bello del Madagascar?', 'I pareri si dividono tra il Viale dei Baobab e gli Tsingy di Bemaraha, che si visitano nello stesso viaggio partendo da Morondava. Per il mare, Nosy Be e Anakao sono i più richiesti.'],
-      ['Quanto costa un viaggio di 14 giorni con autista?', "Prevedete 700 € per l'autista e il 4x4 per 14 giorni (50 € al giorno, da 1 a 4 passeggeri), carburante e pedaggi esclusi. Aggiungete hotel, pasti, volo e ingressi ai parchi, aumentati a novembre 2026."],
+      ['Quanto costa un viaggio di 14 giorni con autista?', "Prevedete 700 € per l'autista e il 4x4 per 14 giorni (50 € al giorno, da 1 a 4 passeggeri), carburante e pedaggi esclusi. Aggiungete hotel, pasti, volo e ingressi ai parchi (da 45.000 a 65.000 Ar al giorno)."],
       ['A cosa bisogna stare attenti in Madagascar?', 'Il paese si visita, con prudenza: i furti sono frequenti nelle città più grandi ed è meglio non guidare di notte. Leggete i consigli ufficiali poco prima di partire, perché la situazione può cambiare.']],
     officiel: 'Viaggiare Sicuri, il sito della Farnesina', officielUrl: 'https://www.viaggiaresicuri.it',
   },
@@ -96,7 +96,7 @@ export const queVoirPlus: Record<Lang, Plus> = {
     hors: ['Isla Sainte-Marie: ballenas jorobadas, de julio a septiembre', 'Diego Suárez: una bahía inmensa y playas de arena blanca', 'Montaña de Ámbar: selva húmeda y cascadas', 'Ankarana: tsingy y cuevas del Norte', 'Masoala: la selva que baja hasta el mar', 'Andringitra: gran senderismo de montaña, al sur de Fianarantsoa'],
     faq: [
       ['¿Cuál es el lugar más bonito de Madagascar?', 'Las opiniones se dividen entre la Avenida de los Baobabs y los Tsingy de Bemaraha, que se visitan en el mismo viaje desde Morondava. Para el mar, Nosy Be y Anakao son los más solicitados.'],
-      ['¿Cuánto cuesta un viaje de 14 días con chófer?', 'Calcule 700 € por el chófer y el 4x4 durante 14 días (50 € al día, de 1 a 4 pasajeros), sin combustible ni peajes. Añada hoteles, comidas, vuelo y entradas a los parques, que subieron en noviembre de 2026.'],
+      ['¿Cuánto cuesta un viaje de 14 días con chófer?', 'Calcule 700 € por el chófer y el 4x4 durante 14 días (50 € al día, de 1 a 4 pasajeros), sin combustible ni peajes. Añada hoteles, comidas, vuelo y entradas a los parques (de 45.000 a 65.000 Ar al día).'],
       ['¿Es Madagascar un país seguro?', 'El país se puede visitar, con prudencia: los robos son frecuentes en las ciudades grandes y es mejor no conducir de noche. Lea las recomendaciones oficiales justo antes de salir, porque la situación puede cambiar.']],
     officiel: 'Recomendaciones de viaje del Ministerio de Asuntos Exteriores', officielUrl: 'https://www.exteriores.gob.es',
   },
