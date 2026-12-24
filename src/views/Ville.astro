@@ -67,8 +67,8 @@ const ld = [
       <ul>{vt.services.map((s) => <li>{s}</li>)}</ul>
 
       <div class="actions">
-        <a class="btn btn-whatsapp" href={whatsappLink(fill(ui.msg, { x: vt.name }))} target="_blank" rel="noopener">{ui.cta}</a>
-        <a class="btn btn-ghost" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
+        <a class="btn btn-primary" href={L(lang, '/contact/')}>{prestaUi[lang].devis}</a>
+        <a class="btn btn-whatsapp" href={whatsappLink(fill(ui.msg, { x: vt.name }))} target="_blank" rel="noopener">{tr.write_wa}</a>
       </div>
 
       {sections.map((s) => (
