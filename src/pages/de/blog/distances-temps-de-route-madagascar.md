@@ -22,34 +22,34 @@ Die Zeiten gelten für einen 4x4 mit Fahrer, bei Tag und in der Trockenzeit. Kur
 
 ## Ab Antananarivo (Tana)
 
-| Strecke | Entfernung | Echte Fahrzeit | Straße |
+| Strecke | km | Fahrzeit | Straße |
 | --- | --- | --- | --- |
-| Tana → Andasibe | 150 km | 3 bis 4 Std. | asphaltiert, Bauarbeiten |
-| Tana → Antsirabe | 170 km | 4 bis 5 Std. | asphaltiert, stellenweise beschädigt |
-| Tana → Fianarantsoa | 410 km | 9 bis 10 Std. | asphaltiert, stellenweise beschädigt |
-| Tana → Isalo | 700 km | 2 Tage | asphaltiert, stellenweise beschädigt |
-| Tana → Tulear | 930 km | 3 Tage | asphaltiert, stark beschädigt |
-| Tana → Morondava | 650 km | 12 bis 14 Std., in 2 Tagen | asphaltiert, Bauarbeiten |
-| Tana → Mahajanga | 570 km | 11 bis 12 Std. | asphaltiert, Bauarbeiten |
-| Tana → Tamatave | 350 km | 8 bis 10 Std. | asphaltiert, Bauarbeiten |
-| Tana → Ankify (Nosy Be) | 900 km | mindestens 3 Tage | asphaltiert, stark beschädigt |
+| Tana → Andasibe | 150 km | 3 bis 4 Std. | Asphalt, Baustellen |
+| Tana → Antsirabe | 170 km | 4 bis 5 Std. | Asphalt, teils kaputt |
+| Tana → Fianarantsoa | 410 km | 9 bis 10 Std. | Asphalt, teils kaputt |
+| Tana → Isalo | 700 km | 2 Tage | Asphalt, teils kaputt |
+| Tana → Tulear | 930 km | 3 Tage | Asphalt, sehr schlecht |
+| Tana → Morondava | 650 km | 12 bis 14 Std., in 2 Tagen | Asphalt, Baustellen |
+| Tana → Mahajanga | 570 km | 11 bis 12 Std. | Asphalt, Baustellen |
+| Tana → Tamatave | 350 km | 8 bis 10 Std. | Asphalt, Baustellen |
+| Tana → Ankify (Nosy Be) | 900 km | ab 3 Tage | Asphalt, sehr schlecht |
 
 ## Die RN7, Etappe für Etappe
 
-| Strecke | Entfernung | Echte Fahrzeit | Straße |
+| Strecke | km | Fahrzeit | Straße |
 | --- | --- | --- | --- |
-| Tana → Antsirabe | 170 km | 4 bis 5 Std. | asphaltiert, stellenweise beschädigt |
-| Antsirabe → Ambositra | 90 km | 2 Std. | asphaltiert, stellenweise beschädigt |
-| Ambositra → Ranomafana | 140 km | 4 Std. | asphaltiert, stark beschädigt |
-| Ranomafana → Ambalavao | 120 km | 3 Std. | asphaltiert, stellenweise beschädigt |
-| Ambalavao → Isalo | 240 km | 5 bis 6 Std. | asphaltiert, stellenweise beschädigt |
-| Isalo → Tulear | 240 km | etwa 7 Std. | asphaltiert, stark beschädigt |
+| Tana → Antsirabe | 170 km | 4 bis 5 Std. | Asphalt, teils kaputt |
+| Antsirabe → Ambositra | 90 km | 2 Std. | Asphalt, teils kaputt |
+| Ambositra → Ranomafana | 140 km | 4 Std. | Asphalt, sehr schlecht |
+| Ranomafana → Ambalavao | 120 km | 3 Std. | Asphalt, teils kaputt |
+| Ambalavao → Isalo | 240 km | 5 bis 6 Std. | Asphalt, teils kaputt |
+| Isalo → Tulear | 240 km | etwa 7 Std. | Asphalt, sehr schlecht |
 
 Das Ende ist am langsamsten. Zwischen Sakaraha und Tulear ist der Asphalt stellenweise verschwunden: Fahren Sie früh am Isalo los. Siehe [die ganze RN7-Rundreise](/de/itineraires/rn7-tana-tulear/).
 
 ## Die Westküste, die Tsingy und die Küstenpiste
 
-| Strecke | Entfernung | Echte Fahrzeit | Straße |
+| Strecke | km | Fahrzeit | Straße |
 | --- | --- | --- | --- |
 | Morondava → Baobab-Allee | 20 km | 30 bis 45 Min. | Piste, 4x4 |
 | Morondava → Kirindy | 60 km | 2 Std. | Piste, 4x4 |
@@ -63,15 +63,15 @@ Diese Pisten sind nur in der Trockenzeit befahrbar, zu den Tsingy meist von Mai 
 
 ## Der Norden und der Südosten
 
-| Strecke | Entfernung | Echte Fahrzeit | Straße |
+| Strecke | km | Fahrzeit | Straße |
 | --- | --- | --- | --- |
-| Tana → Ankarafantsika | 450 km | 9 bis 10 Std. | asphaltiert, Bauarbeiten |
-| Ankarafantsika → Mahajanga | 120 km | 2 bis 3 Std. | asphaltiert |
-| Ambondromamy → Antsohihy | 260 km | bis zu 9 Std. | asphaltiert, stark beschädigt |
-| Antsohihy → Ambanja | 220 km | 5 Std. | neu asphaltiert |
-| Ankify → Diego-Suarez | 240 km | unter 6 Std. | neu asphaltiert |
-| Ranomafana → Mananjary | 150 km | 4 Std. | asphaltiert, stellenweise beschädigt |
-| Mananjary → Manakara | 180 km | 4 Std. | asphaltiert, stellenweise beschädigt |
+| Tana → Ankarafantsika | 450 km | 9 bis 10 Std. | Asphalt, Baustellen |
+| Ankarafantsika → Mahajanga | 120 km | 2 bis 3 Std. | Asphalt |
+| Ambondromamy → Antsohihy | 260 km | bis zu 9 Std. | Asphalt, sehr schlecht |
+| Antsohihy → Ambanja | 220 km | 5 Std. | Asphalt, neu |
+| Ankify → Diego-Suarez | 240 km | unter 6 Std. | Asphalt, neu |
+| Ranomafana → Mananjary | 150 km | 4 Std. | Asphalt, teils kaputt |
+| Mananjary → Manakara | 180 km | 4 Std. | Asphalt, teils kaputt |
 
 Der schwierige Teil im Norden liegt zwischen Ambondromamy und Antsohihy: Für diese 260 km brauchte man früher 5 Stunden, im Oktober 2026 bis zu 9 Stunden. Siehe [die Straße von Tana nach Nosy Be](/de/itineraires/tana-nosy-be/).
 
