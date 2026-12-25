@@ -1,6 +1,7 @@
 ---
 // Mise en page des articles du blog : src/pages/blog/*.md (FR) et src/pages/{en,it,es}/blog/*.md.
 // Chaque article doit exister dans les 4 langues avec le même nom de fichier (hreflang).
+import HeroPhoto from '../components/HeroPhoto.astro';
 import Base from './Base.astro';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
@@ -41,7 +42,8 @@ const ld = {
   jsonLd={questions.length ? [ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : ld}
   breadcrumb={[{ name: b.home, url: L(lang, '/') }, { name: 'Blog', url: blog }, { name: title, url }]}
 >
-  <section class="hero small" style={img ? `--hero-img:url("${img}");padding:8rem 0 4rem` : undefined}>
+  <section class="hero small" style={img ? 'padding:8rem 0 4rem' : undefined}>
+    <HeroPhoto photoKey={photo} />
     <div class="container narrow">
       <nav class="breadcrumb" aria-label={b.crumb}><ol><li><a href={L(lang, '/')}>{b.home}</a></li><li><a href={blog}>Blog</a></li><li>{b.eyebrow}</li></ol></nav>
       <p class="eyebrow">{b.eyebrow} · {dateTxt}</p>

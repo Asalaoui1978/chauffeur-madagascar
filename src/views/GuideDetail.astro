@@ -1,4 +1,5 @@
 ---
+import HeroPhoto from '../components/HeroPhoto.astro';
 import { queVoirPlus } from '../i18n/que-voir-plus';
 import { ctaUi } from '../i18n/cta';
 import { ctaHorsRoutes } from '../i18n/cta-hors-routes';
@@ -8,7 +9,7 @@ import Carte from '../components/Carte.astro';
 import Photo from '../components/Photo.astro';
 import { getItineraires, getLieux } from '../data/localized';
 import { themesParLieu } from '../data/lieux';
-import { getPhoto, photoUrl, photoPage } from '../data/photos';
+import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
 import { L, t, fill, parseUrl } from '../i18n';
 import { getGuideLong, pratiqueH2, guideUi } from '../data/guide-long';
@@ -71,20 +72,19 @@ const attraction = {
 };
 ---
 <Base
-  preloadImage={heroPhoto ? photoUrl(heroPhoto, 1920) : undefined}
   title={seoTitles[lang]?.[l.slug] ?? [l.horsRoutes ? fill(tr.gd_title_s, { x: l.name }) : fill(tr.gd_title, { x: l.name }), fill(tr.gd_title_s, { x: l.name })].find((x) => x.length <= 65) ?? l.name}
   description={l.description}
   image={l.image ?? (heroPhoto ? photoUrl(heroPhoto, 1200) : undefined)}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.gl_h1, url: L(lang, '/guide/') }, { name: l.name, url }]}
   jsonLd={faq.length ? [attraction, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] : attraction}
 >
-  <section class="hero small" style={heroPhoto ? `--hero-img:url("${photoUrl(heroPhoto, 1920)}");padding:8rem 0 4rem` : undefined}>
+  <section class="hero small" style={heroPhoto ? 'padding:8rem 0 4rem' : undefined}>
+    <HeroPhoto photoKey={l.slug} />
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li><a href={L(lang, '/guide/')}>{tr.gl_h1}</a></li><li>{l.name}</li></ol></nav>
       <p class="eyebrow">{l.region}{lieuThemes.length > 0 && ` · ${lieuThemes.map((th) => tt(`th_${th}`)).join(' · ')}`}</p>
       <h1>{l.name}</h1>
     </div>
-    {heroPhoto && heroPhoto.author && <p class="hero-credit">Photo : <a href={photoPage(heroPhoto)} target="_blank" rel="noopener">{heroPhoto.author}</a>, Wikimedia Commons</p>}
   </section>
   <section class="section">
     <div class="container narrow">

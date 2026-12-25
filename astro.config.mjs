@@ -17,6 +17,15 @@ const maj = (chemin) => {
   return undefined;
 };
 
+// Photos affichées sur chaque page, lues dans le HTML généré : signalées à Google Images par le sitemap.
+const imagesDe = (chemin) => {
+  try {
+    const html = fs.readFileSync(new URL(`./dist${decodeURI(chemin)}index.html`, import.meta.url), 'utf8');
+    const vues = [...html.matchAll(/<img[^>]*?\ssrc="(\/images\/[^"]+\.jpg)"/g)].map((m) => m[1]).filter((u) => !u.includes('og-default'));
+    return [...new Set(vues)].map((u) => ({ url: `https://chauffeurmadagascar.com${u}` }));
+  } catch { return []; }
+};
+
 // ⚠️ Remplacer par le domaine définitif quand il sera choisi.
 export default defineConfig({
   site: 'https://chauffeurmadagascar.com',
@@ -24,7 +33,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       i18n: { defaultLocale: 'fr', locales: { fr: 'fr', en: 'en', de: 'de', it: 'it', es: 'es' } },
-      serialize: (item) => { const d = maj(new URL(item.url).pathname); if (d) item.lastmod = new Date(d).toISOString(); return item; },
+      serialize: (item) => { const d = maj(new URL(item.url).pathname); if (d) item.lastmod = new Date(d).toISOString(); const img = imagesDe(new URL(item.url).pathname); if (img.length) item.img = img; return item; },
       // Pages techniques sans intérêt pour Google
       filter: (page) => !/\/(credits-photos|404)\/?$/.test(page),
     }),

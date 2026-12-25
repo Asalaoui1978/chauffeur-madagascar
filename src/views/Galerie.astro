@@ -21,12 +21,22 @@ const videoLd = videos.map((v, i) => ({
   inLanguage: lang,
   publisher: { '@id': `${site.url}/#threepac` },
 }));
+const photosLd = items.map((p) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ImageObject',
+  contentUrl: new URL(photoUrl(p), site.url).href,
+  name: p.alt,
+  caption: p.alt,
+  creditText: site.name,
+  copyrightNotice: site.name,
+  creator: { '@id': `${site.url}/#threepac` },
+}));
 ---
 <Base
   title={tr.ga_title}
   description={tr.ga_desc}
   image="/images/threepac/sifaka-danseur-piste-rouge.jpg"
-  jsonLd={videoLd}
+  jsonLd={[...videoLd, ...photosLd]}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.nav_galerie, url: L(lang, '/galerie/') }]}
 >
   <section class="hero small">
@@ -52,12 +62,12 @@ const videoLd = videos.map((v, i) => ({
       <h2>{tr.ga_photos}</h2>
       <div class="mosaic" id="galerie">
         {items.map((p) => (
-          <a class="mosaic-item" href={photoUrl(p)} data-alt={p.alt}>
-            <figure class="photo"><picture>
+          <figure class="mosaic-fig"><a class="mosaic-item" href={photoUrl(p)} data-alt={p.alt}>
+            <span class="photo"><picture>
               {photoUrl(p, 800).endsWith('.jpg') && photoUrl(p, 800).startsWith('/') && <source srcset={photoUrl(p, 800).replace(/\.jpg$/, '.webp')} type="image/webp" />}
               <img src={photoUrl(p, 800)} alt={p.alt} width={dims[photoUrl(p, 800)]?.[0]} height={dims[photoUrl(p, 800)]?.[1]} loading="lazy" decoding="async" />
-            </picture></figure>
-          </a>
+            </picture></span>
+          </a><figcaption>{p.alt}</figcaption></figure>
         ))}
       </div>
 

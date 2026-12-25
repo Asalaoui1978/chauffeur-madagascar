@@ -1,4 +1,5 @@
 ---
+import HeroPhoto from '../components/HeroPhoto.astro';
 import Base from '../layouts/Base.astro';
 import { durees, dureesUi } from '../data/durees';
 import { getItineraires } from '../data/localized';
@@ -46,7 +47,8 @@ const ld = [
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: tr.nav_itin, url: L(lang, '/itineraires/') }, { name: dt.h1, url }]}
   jsonLd={ld}
 >
-  <section class="hero small" style={photo ? `--hero-img:url("${photoUrl(photo, 1920)}");padding:8rem 0 4rem` : undefined}>
+  <section class="hero small" style={photo ? 'padding:8rem 0 4rem' : undefined}>
+    <HeroPhoto photoKey={d.photo} />
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li><a href={L(lang, '/itineraires/')}>{tr.nav_itin}</a></li><li>{dt.h1}</li></ol></nav>
       <p class="eyebrow">{site.driver} · {dt.short}</p>

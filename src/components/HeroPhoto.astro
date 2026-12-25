@@ -1,0 +1,27 @@
+---
+// Photo en haut d'une page. Une vraie balise <img> (et non un fond CSS) : Google Images n'indexe pas les fonds CSS.
+// Affiche aussi la légende et le crédit de l'auteur (obligatoire pour les licences Creative Commons).
+import { getPhoto, photoUrl, photoPage, altFor } from '../data/photos';
+import { parseUrl } from '../i18n';
+import sizes from '../data/img-sizes.json';
+
+interface Props { photoKey?: string }
+const { photoKey } = Astro.props;
+const p = getPhoto(photoKey);
+const alt = altFor(photoKey, parseUrl(Astro.url).lang);
+const src = p ? photoUrl(p, 1600) : '';
+const petite = p ? photoUrl(p, 800) : '';
+const local = src.startsWith('/') && src.endsWith('.jpg');
+const set = (x: string) => petite !== src && local ? `${x === 'webp' ? petite.replace(/\.jpg$/, '.webp') : petite} 800w, ${x === 'webp' ? src.replace(/\.jpg$/, '.webp') : src} 1600w` : (x === 'webp' ? src.replace(/\.jpg$/, '.webp') : src);
+const dim = (sizes as Record<string, number[]>)[src];
+const page = p ? photoPage(p) : undefined;
+---
+{p && (
+  <>
+    <picture class="hero-bg">
+      {local && <source srcset={set('webp')} sizes="100vw" type="image/webp" />}
+      <img src={src} srcset={petite !== src && local ? set('jpg') : undefined} sizes={petite !== src && local ? '100vw' : undefined} alt={alt} width={dim?.[0]} height={dim?.[1]} loading="eager" fetchpriority="high" onerror="this.style.display='none'" />
+    </picture>
+    <p class="hero-credit">{alt}{p.author && <> · Photo : {page ? <a href={page} target="_blank" rel="noopener">{p.author}</a> : p.author}{page && ', Wikimedia Commons'}</>}</p>
+  </>
+)}

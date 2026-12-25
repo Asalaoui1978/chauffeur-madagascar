@@ -1,4 +1,5 @@
 ---
+import HeroPhoto from '../components/HeroPhoto.astro';
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
 import { villes, villesUi } from '../data/villes';
@@ -46,14 +47,14 @@ const ld = [
 ];
 ---
 <Base
-  preloadImage={photo ? photoUrl(photo, 1920) : undefined}
   title={vt.title}
   description={vt.description}
   image={photo ? photoUrl(photo, 1200) : undefined}
   breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: ui.listH1, url: L(lang, '/chauffeur/') }, { name: vt.name, url }]}
   jsonLd={ld}
 >
-  <section class="hero small" style={photo ? `--hero-img:url("${photoUrl(photo, 1920)}");padding:8rem 0 4rem` : undefined}>
+  <section class="hero small" style={photo ? 'padding:8rem 0 4rem' : undefined}>
+    <HeroPhoto photoKey={v.photo} />
     <div class="container">
       <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li><a href={L(lang, '/chauffeur/')}>{ui.listH1}</a></li><li>{vt.name}</li></ol></nav>
       <p class="eyebrow">{site.driver} · {site.phoneDisplay}</p>

@@ -147,7 +147,10 @@ a.card:hover .photo img { transform: scale(1.06); }
 .card-media { position: relative; overflow: hidden; padding: 0; grid-template-rows: minmax(0, 1fr); }
 .card-media .photo { min-height: 0; }
 .card-media > span { padding: 1rem; }
-.hero-credit { position: absolute; right: .8rem; bottom: .6rem; font-size: .72rem; color: rgb(255 255 255 / .8); }
+.hero-credit { position: absolute; right: .8rem; left: .8rem; bottom: .6rem; margin: 0; text-align: right; line-height: 1.35; font-size: .72rem; color: rgb(255 255 255 / .85); }
+.hero-bg, .hero-bg img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.hero-bg img { object-fit: cover; max-width: none; }
+.hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(20 14 10 / .25), rgb(20 14 10 / .65)); }
 .hero-credit a { color: inherit; }
 
 /* Diaporama d'accueil */
@@ -196,6 +199,8 @@ a.card:hover .photo img { transform: scale(1.06); }
 .mosaic { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
 .mosaic-item { aspect-ratio: 1; border-radius: 12px; overflow: hidden; display: block; background: #333; }
 .mosaic-item .photo img { transition: transform .5s ease; }
+.mosaic-fig { margin: 0; }
+.mosaic-fig figcaption { font-size: .85rem; line-height: 1.4; margin: .4rem 0 .6rem; color: #5d5148; }
 .mosaic-item:hover .photo img { transform: scale(1.08); }
 .lightbox { position: fixed; inset: 0; background: rgb(0 0 0 / .92); z-index: 200; display: none; place-items: center; padding: 1rem; }
 .lightbox.open { display: grid; }
