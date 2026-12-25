@@ -218,7 +218,7 @@ export const villes: Ville[] = [
         ],
         services: ['Route Tana → Ankify en 5 à 6 jours avec étapes', 'Dépose et reprise au port d\'Ankify', "Visite d'une plantation de cacao dans le Sambirano", "Possibilité de prolonger vers Diego-Suarez et la montagne d'Ambre", 'Retour vers Tana par la route ou dépose à l\'aéroport'],
         faq: [
-          ['Combien de jours faut-il pour aller de Tana à Nosy Be par la route ?', "Environ 1 100 km : comptez 5 à 6 jours avec les étapes, et plus si l'état de la RN6 l'impose."],
+          ['Combien de jours faut-il pour aller de Tana à Nosy Be par la route ?', "Environ 1 200 km : comptez 5 à 6 jours avec les étapes, et plus si l'état de la RN6 l'impose."],
           ['Quelle est la meilleure saison ?', "D'avril à décembre. De janvier à mars, la saison des pluies rend la RN6 difficile."],
           ['Le 4x4 va-t-il sur l\'île ?', "Non, il reste à Ankify. Sur Nosy Be, on se déplace en bateau, en taxi ou en scooter."],
         ],
@@ -234,7 +234,7 @@ export const villes: Ville[] = [
         ],
         services: ['Tana → Ankify road trip in 5 to 6 days with stops', 'Drop-off and pick-up at Ankify port', 'Visit to a cocoa plantation in the Sambirano', 'Possible extension to Diego-Suarez and Amber Mountain', 'Return to Tana by road or drop-off at the airport'],
         faq: [
-          ['How many days to drive from Tana to Nosy Be?', 'About 1,100 km: allow 5 to 6 days with stops, more if the RN6 conditions require it.'],
+          ['How many days to drive from Tana to Nosy Be?', 'About 1,200 km: allow 5 to 6 days with stops, more if the RN6 conditions require it.'],
           ['What is the best season?', 'April to December. From January to March the rainy season makes the RN6 difficult.'],
           ['Does the 4x4 go onto the island?', 'No, it stays in Ankify. On Nosy Be you get around by boat, taxi or scooter.'],
         ],
@@ -250,7 +250,7 @@ export const villes: Ville[] = [
         ],
         services: ["Fahrt Tana → Ankify in 5 bis 6 Tagen mit Etappen", "Absetzen und Abholen am Hafen von Ankify", "Besuch einer Kakaoplantage im Sambirano", "Mögliche Verlängerung bis Diego-Suarez und zum Bernsteingebirge", "Rückfahrt nach Tana auf der Straße oder Absetzen am Flughafen"],
         faq: [
-          ["Wie viele Tage fährt man von Tana nach Nosy Be?", "Etwa 1.100 km: Rechnen Sie mit 5 bis 6 Tagen mit Etappen, mehr, wenn der Zustand der RN6 es erfordert."],
+          ["Wie viele Tage fährt man von Tana nach Nosy Be?", "Etwa 1.200 km: Rechnen Sie mit 5 bis 6 Tagen mit Etappen, mehr, wenn der Zustand der RN6 es erfordert."],
           ["Wann ist die beste Reisezeit?", "April bis Dezember. Von Januar bis März macht die Regenzeit die RN6 schwierig."],
           ["Kommt der 4x4 mit auf die Insel?", "Nein, er bleibt in Ankify. Auf Nosy Be bewegt man sich per Boot, Taxi oder Roller."],
         ],
@@ -266,7 +266,7 @@ export const villes: Ville[] = [
         ],
         services: ['Strada Tana → Ankify in 5-6 giorni con tappe', 'Accompagnamento e ritiro al porto di Ankify', 'Visita di una piantagione di cacao nel Sambirano', "Possibile prolungamento verso Diego-Suarez e la Montagna d'Ambra", "Ritorno a Tana su strada o accompagnamento all'aeroporto"],
         faq: [
-          ['Quanti giorni servono da Tana a Nosy Be su strada?', 'Circa 1.100 km: contate 5-6 giorni con le tappe, di più se lo stato della RN6 lo impone.'],
+          ['Quanti giorni servono da Tana a Nosy Be su strada?', 'Circa 1.200 km: contate 5-6 giorni con le tappe, di più se lo stato della RN6 lo impone.'],
           ['Qual è la stagione migliore?', 'Da aprile a dicembre. Da gennaio a marzo la stagione delle piogge rende difficile la RN6.'],
           ["Il 4x4 va sull'isola?", "No, resta ad Ankify. A Nosy Be ci si sposta in barca, taxi o scooter."],
         ],
@@ -282,7 +282,7 @@ export const villes: Ville[] = [
         ],
         services: ['Ruta Tana → Ankify en 5 o 6 días con etapas', 'Traslado y recogida en el puerto de Ankify', 'Visita de una plantación de cacao en el Sambirano', 'Posible prolongación hacia Diego-Suarez y la Montaña de Ámbar', 'Regreso a Tana por carretera o traslado al aeropuerto'],
         faq: [
-          ['¿Cuántos días se tarda de Tana a Nosy Be por carretera?', 'Unos 1.100 km: cuente 5 o 6 días con etapas, más si el estado de la RN6 lo exige.'],
+          ['¿Cuántos días se tarda de Tana a Nosy Be por carretera?', 'Unos 1.200 km: cuente 5 o 6 días con etapas, más si el estado de la RN6 lo exige.'],
           ['¿Cuál es la mejor temporada?', 'De abril a diciembre. De enero a marzo, la temporada de lluvias complica la RN6.'],
           ['¿El 4x4 va a la isla?', 'No, se queda en Ankify. En Nosy Be se desplaza en barco, taxi o scooter.'],
         ],

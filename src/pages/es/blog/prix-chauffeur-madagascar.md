@@ -4,6 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "¿Cuánto cuesta un chófer en Madagascar? Precios y qué incluye"
 description: "Precio de un coche o un 4x4 con chófer en Madagascar, qué está incluido (y qué no), el combustible, las trampas que evitar y cómo conseguir un presupuesto claro."
 date: "2026-11-12"
+updated: "2026-12-23"
 photo: "threepac-4x4"
 keywords: ["precio chófer Madagascar", "alquiler coche con chófer Madagascar", "4x4 con chófer Madagascar tarifa"]
 ---

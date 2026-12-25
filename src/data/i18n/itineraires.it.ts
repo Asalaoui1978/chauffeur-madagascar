@@ -16,9 +16,9 @@ export const itin: Record<string, ItinText> = {
       { jour: 'Giorno 3', titre: 'Ambositra → Ranomafana', route: '≈ 140 km · 4 h', texte: 'La strada scende verso est e la vegetazione cambia di colpo: si entra nella foresta pluviale. Arrivo a Ranomafana, bagno alle sorgenti calde, escursione notturna.' },
       { jour: 'Giorno 4', titre: 'Parco nazionale di Ranomafana', texte: 'Giornata di trekking nel parco con una guida locale, alla ricerca del lemure dorato del bambù.' },
       { jour: 'Giorno 5', titre: 'Ranomafana → Fianarantsoa → Ambalavao', route: '≈ 120 km · 3 h', texte: 'Visita della città alta di Fianarantsoa, deviazione possibile alle piantagioni di tè di Sahambavy, poi Ambalavao e la sua carta Antemoro.' },
-      { jour: 'Giorno 6', titre: 'Ambalavao → Anja → Isalo', route: '≈ 280 km · 5-6 h', texte: "I lemuri catta di Anja al mattino, poi la grande traversata dell'altopiano dell'Horombe. Arrivo a Ranohira per il tramonto alla Finestra dell'Isalo." },
+      { jour: 'Giorno 6', titre: 'Ambalavao → Anja → Isalo', route: '≈ 240 km · 5-6 h', texte: "I lemuri catta di Anja al mattino, poi la grande traversata dell'altopiano dell'Horombe. Arrivo a Ranohira per il tramonto alla Finestra dell'Isalo." },
       { jour: 'Giorno 7', titre: "Parco nazionale dell'Isalo", texte: 'Trekking verso la Piscina naturale e il Canyon dei Maki. Bagno e picnic nei canyon.' },
-      { jour: 'Giorno 8', titre: 'Isalo → Tulear', route: '≈ 240 km · 4-5 h', texte: 'Attraversamento della città dello zaffiro, Ilakaka, poi sosta natura a Zombitse. Fa più caldo, compaiono i baobab: arrivo a Tulear, sul mare.' },
+      { jour: 'Giorno 8', titre: 'Isalo → Tulear', route: '≈ 240 km · circa 7 h', texte: 'Attraversamento della città dello zaffiro, Ilakaka, poi sosta natura a Zombitse. Fa più caldo, compaiono i baobab: arrivo a Tulear, sul mare.' },
       { jour: 'Giorni 9-10', titre: 'Spiagge: Ifaty o Anakao', texte: 'Riposo meritato a nord (Ifaty, Mangily) o a sud in barca (Anakao). Oppure si prosegue verso la costa Ovest e gli Tsingy!' },
     ],
     conseils: [
@@ -64,7 +64,7 @@ export const itin: Record<string, ItinText> = {
     title: 'Il Sud-Est: da Tana a Ranomafana, Mananjary e Manakara',
     short: 'Sud-Est: Tana → Manakara',
     description: 'Circuito con autista da Tana al Sud-Est del Madagascar: Antsirabe, Ranomafana, Mananjary, il canale delle Pangalanes e Manakara, capolinea del treno FCE.',
-    distance: 'circa 1.100 km (andata e ritorno)', duree: '9-11 giorni', saison: "Preferibilmente da aprile a dicembre (la costa Est è piovosa tutto l'anno, cicloni possibili da gennaio a marzo)", vehicule: 'Auto o 4x4',
+    distance: 'circa 1.200 km (andata e ritorno)', duree: '9-11 giorni', saison: "Preferibilmente da aprile a dicembre (la costa Est è piovosa tutto l'anno, cicloni possibili da gennaio a marzo)", vehicule: 'Auto o 4x4',
     intro: [
       "Il Sud-Est è il volto verde e umido del Madagascar. Si comincia con la RN7 e le sue risaie, poi a Ranomafana la strada scende verso est: foresta pluviale, cascate e all'improvviso l'oceano Indiano.",
       "Sulla costa la vita segue il canale delle Pangalanes, una lunga via d'acqua parallela al mare. Piroghe, villaggi di pescatori, piantagioni di spezie e a Manakara il capolinea del celebre treno Fianarantsoa-Costa Est. Un viaggio autentico, ancora poco frequentato.",
@@ -93,7 +93,7 @@ export const itin: Record<string, ItinText> = {
     title: 'La Strada del Nord: da Tana a Nosy Be',
     short: 'Nord: Tana → Nosy Be',
     description: "Circuito con autista da Tana a Nosy Be lungo la RN4 e la RN6: Ankarafantsika, Mahajanga, la valle del cacao ad Ambanja, poi l'isola dei profumi.",
-    distance: 'circa 1.100 km', duree: '8-10 giorni (di cui 3 a Nosy Be)', saison: 'Da aprile a dicembre (la stagione delle piogge, da gennaio a marzo, rende difficile la RN6)', vehicule: '4x4 consigliato',
+    distance: 'circa 1.200 km', duree: '8-10 giorni (di cui 3 a Nosy Be)', saison: 'Da aprile a dicembre (la stagione delle piogge, da gennaio a marzo, rende difficile la RN6)', vehicule: '4x4 consigliato',
     intro: [
       "Invece di prendere l'aereo per Nosy Be, perché non attraversare il Madagascar in auto? Da Tana la RN4 scende dagli Altopiani verso le foreste secche dell'Ovest, poi la RN6 risale verso nord tra savane, baobab e piantagioni.",
       "Lungo la strada: i lemuri di Ankarafantsika, la città portuale di Mahajanga, la valle del cacao ad Ambanja. E per finire, la barca per Nosy Be, l'isola dei profumi, con le sue spiagge e i suoi isolotti.",
@@ -102,7 +102,7 @@ export const itin: Record<string, ItinText> = {
       { jour: 'Giorno 1', titre: 'Tana → Ankarafantsika', route: '≈ 450 km · 9-10 h', texte: "Lunga giornata sulla RN4: si lasciano gli Altopiani per le pianure dell'Ovest. Arrivo al parco a fine giornata." },
       { jour: 'Giorno 2', titre: 'Parco di Ankarafantsika', texte: "Passeggiata mattutina con i sifaka di Coquerel, il lago Ravelobe, poi il canyon di Ankarokaroka. Escursione notturna." },
       { jour: 'Giorno 3', titre: 'Ankarafantsika → Mahajanga', route: '≈ 120 km · 2-3 h', texte: 'Arrivo a Mahajanga, visita del vecchio baobab e tramonto al Cirque Rouge.' },
-      { jour: 'Giorno 4', titre: 'Mahajanga → Antsohihy', route: '≈ 420 km · 8-9 h', texte: 'Si prende la RN6 verso nord: savane, baobab e piccoli villaggi. Notte ad Antsohihy.' },
+      { jour: 'Giorno 4', titre: 'Mahajanga → Antsohihy', route: '≈ 420 km · 10-12 h', texte: 'Si prende la RN6 verso nord: savane, baobab e piccoli villaggi. Notte ad Antsohihy.' },
       { jour: 'Giorno 5', titre: 'Antsohihy → Ambanja', route: '≈ 220 km · 5 h', texte: 'La strada entra nella verde valle del Sambirano. Visita di una piantagione di cacao.' },
       { jour: 'Giorno 6', titre: 'Ambanja → Ankify → Nosy Be', route: '≈ 20 km + 45 min di barca', texte: 'Breve tragitto fino al porto di Ankify, poi traversata in barca verso Nosy Be.' },
       { jour: 'Giorni 7-9', titre: 'Nosy Be e le sue isole', texte: 'Spiagge, riserva di Lokobe, tramonto dal Mont Passot, escursioni in barca a Nosy Komba, Nosy Tanikely o Nosy Iranja.' },

@@ -6,6 +6,7 @@ import { getItineraires, getLieux } from '../data/localized';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
 import { prestaUi } from '../i18n/prestations';
+import { distancesLien, reponses } from '../i18n/reponses';
 import { prixCircuits } from '../i18n/prix-circuits';
 import { aVoir, aVoirTitre, villeSections } from '../data/i18n/ville-sections';
 import { L, t, fill, parseUrl } from '../i18n';
@@ -61,6 +62,7 @@ const ld = [
   </section>
   <section class="section">
     <div class="container narrow">
+      {reponses[v.slug] && <p class="conseil"><strong>{reponses[v.slug][lang]}</strong></p>}
       {vt.intro.map((p, i) => <p class={i === 0 ? 'lead' : undefined}>{p}</p>)}
 
       <h2>{ui.servicesH2}</h2>
@@ -94,7 +96,7 @@ const ld = [
       )}
 
       {lieu && !voir.includes(lieu) && <p><a href={L(lang, `/guide/${lieu.slug}/`)}>{fill(ui.guideLink, { x: lieu.name })}</a></p>}
-      <p><a href={L(lang, '/blog/prix-voyage-madagascar/')}>{prixCircuits[lang].budget}</a></p>
+      <p><a href={L(lang, '/blog/prix-voyage-madagascar/')}>{prixCircuits[lang].budget}</a><br /><a href={L(lang, '/blog/distances-temps-de-route-madagascar/')}>{distancesLien[lang]}</a></p>
 
       <Carte points={[{ slug: v.lieu ?? v.slug, name: vt.name, lat: v.lat, lng: v.lng } as any]} ligne={false} />
 

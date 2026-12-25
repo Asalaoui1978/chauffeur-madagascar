@@ -16,9 +16,9 @@ export const itin: Record<string, ItinText> = {
       { jour: "Tag 3", titre: "Ambositra → Ranomafana", route: "≈ 140 km · 4 Std.", texte: "Die Straße führt nach Osten, und die Vegetation ändert sich schlagartig: Sie fahren in den Regenwald. Ankunft in Ranomafana, Bad in den heißen Quellen, Nachtwanderung." },
       { jour: "Tag 4", titre: "Nationalpark Ranomafana", texte: "Ein Wandertag im Park mit einem örtlichen Guide, auf der Suche nach dem Goldenen Bambuslemur." },
       { jour: "Tag 5", titre: "Ranomafana → Fianarantsoa → Ambalavao", route: "≈ 120 km · 3 Std.", texte: "Besuch der Altstadt von Fianarantsoa, auf Wunsch Abstecher zur Teeplantage von Sahambavy, dann Ambalavao und sein Antemoro-Papier." },
-      { jour: "Tag 6", titre: "Ambalavao → Anja → Isalo", route: "≈ 280 km · 5 bis 6 Std.", texte: "Morgens die Kattas von Anja, dann die große Durchquerung des Horombe-Plateaus. Ankunft in Ranohira zum Sonnenuntergang am Isalo-Fenster." },
+      { jour: "Tag 6", titre: "Ambalavao → Anja → Isalo", route: "≈ 240 km · 5 bis 6 Std.", texte: "Morgens die Kattas von Anja, dann die große Durchquerung des Horombe-Plateaus. Ankunft in Ranohira zum Sonnenuntergang am Isalo-Fenster." },
       { jour: "Tag 7", titre: "Nationalpark Isalo", texte: "Wanderung zum Naturpool und zum Canyon des Makis. Baden und Picknick in den Schluchten." },
-      { jour: "Tag 8", titre: "Isalo → Tulear", route: "≈ 240 km · 4 bis 5 Std.", texte: "Durch die Saphirstadt Ilakaka, dann ein Naturstopp in Zombitse. Es wird heißer, Baobabs tauchen auf: Ankunft in Tulear, am Meer." },
+      { jour: "Tag 8", titre: "Isalo → Tulear", route: "≈ 240 km · etwa 7 Std.", texte: "Durch die Saphirstadt Ilakaka, dann ein Naturstopp in Zombitse. Es wird heißer, Baobabs tauchen auf: Ankunft in Tulear, am Meer." },
       { jour: "Tag 9-10", titre: "Strände: Ifaty oder Anakao", texte: "Verdiente Erholung im Norden (Ifaty, Mangily) oder im Süden per Boot (Anakao). Oder weiter an die Westküste und zu den Tsingy!" },
     ],
     conseils: [
@@ -64,7 +64,7 @@ export const itin: Record<string, ItinText> = {
     title: "Der Südosten: von Tana über Ranomafana und Mananjary nach Manakara",
     short: "Südosten: Tana → Manakara",
     description: "Rundreise mit Privatfahrer von Tana in den Südosten Madagaskars: Antsirabe, Ranomafana, Mananjary, der Pangalanes-Kanal und Manakara, Endstation des FCE-Zuges.",
-    distance: "etwa 1.100 km (hin und zurück)", duree: "9 bis 11 Tage", saison: "Am besten April bis Dezember (an der Ostküste regnet es das ganze Jahr, Zyklone möglich von Januar bis März)", vehicule: "Auto oder 4x4",
+    distance: "etwa 1.200 km (hin und zurück)", duree: "9 bis 11 Tage", saison: "Am besten April bis Dezember (an der Ostküste regnet es das ganze Jahr, Zyklone möglich von Januar bis März)", vehicule: "Auto oder 4x4",
     intro: [
       "Der Südosten ist das grüne, feuchte Gesicht Madagaskars. Man startet auf der RN7 und ihren Reisfeldern, dann taucht die Straße bei Ranomafana nach Osten ab: Regenwald, Wasserfälle und plötzlich der Indische Ozean.",
       "An der Küste richtet sich das Leben nach dem Pangalanes-Kanal, einer langen Wasserstraße parallel zum Meer. Einbäume, Fischerdörfer, Gewürzplantagen und in Manakara die Endstation der berühmten Bahnstrecke Fianarantsoa–Ostküste. Eine ursprüngliche, noch wenig besuchte Reise.",
@@ -93,7 +93,7 @@ export const itin: Record<string, ItinText> = {
     title: "Die Nordroute: von Tana nach Nosy Be",
     short: "Norden: Tana → Nosy Be",
     description: "Rundreise mit Privatfahrer von Tana nach Nosy Be über die RN4 und RN6: Ankarafantsika, Mahajanga, das Kakaotal bei Ambanja und dann die Duftinsel.",
-    distance: "etwa 1.100 km", duree: "8 bis 10 Tage (davon 3 auf Nosy Be)", saison: "April bis Dezember (in der Regenzeit, Januar bis März, ist die RN6 schwierig)", vehicule: "4x4 empfohlen",
+    distance: "etwa 1.200 km", duree: "8 bis 10 Tage (davon 3 auf Nosy Be)", saison: "April bis Dezember (in der Regenzeit, Januar bis März, ist die RN6 schwierig)", vehicule: "4x4 empfohlen",
     intro: [
       "Statt nach Nosy Be zu fliegen, warum nicht Madagaskar auf der Straße durchqueren? Ab Tana führt die RN4 aus dem Hochland hinab zu den Trockenwäldern des Westens, dann geht es auf der RN6 nach Norden durch Savanne, Baobabs und Plantagen.",
       "Unterwegs: die Lemuren von Ankarafantsika, die Hafenstadt Mahajanga, das Kakaotal bei Ambanja. Und zum Schluss das Boot nach Nosy Be, der Duftinsel, mit ihren Stränden und kleinen Inseln.",
@@ -102,7 +102,7 @@ export const itin: Record<string, ItinText> = {
       { jour: "Tag 1", titre: "Tana → Ankarafantsika", route: "≈ 450 km · 9 bis 10 Std.", texte: "Ein langer Tag auf der RN4: vom Hochland hinab in die Ebenen des Westens. Ankunft im Park am späten Nachmittag." },
       { jour: "Tag 2", titre: "Park Ankarafantsika", texte: "Morgenspaziergang mit den Kronensifakas, Ravelobe-See, dann der Ankarokaroka-Canyon. Nachtwanderung." },
       { jour: "Tag 3", titre: "Ankarafantsika → Mahajanga", route: "≈ 120 km · 2 bis 3 Std.", texte: "Ankunft in Mahajanga, Besuch des alten Baobabs und Sonnenuntergang am Cirque Rouge." },
-      { jour: "Tag 4", titre: "Mahajanga → Antsohihy", route: "≈ 420 km · 8 bis 9 Std.", texte: "Auf die RN6 nach Norden: Savannen, Baobabs und kleine Dörfer. Übernachtung in Antsohihy." },
+      { jour: "Tag 4", titre: "Mahajanga → Antsohihy", route: "≈ 420 km · 10 bis 12 Std.", texte: "Auf die RN6 nach Norden: Savannen, Baobabs und kleine Dörfer. Übernachtung in Antsohihy." },
       { jour: "Tag 5", titre: "Antsohihy → Ambanja", route: "≈ 220 km · 5 Std.", texte: "Die Straße führt ins grüne Sambirano-Tal. Besuch einer Kakaoplantage." },
       { jour: "Tag 6", titre: "Ambanja → Ankify → Nosy Be", route: "≈ 20 km + 45 Min. Boot", texte: "Kurze Fahrt zum Hafen von Ankify, dann die Bootsüberfahrt nach Nosy Be." },
       { jour: "Tag 7-9", titre: "Nosy Be und seine Inseln", texte: "Strände, Lokobe-Reservat, Sonnenuntergang vom Mont Passot, Bootsausflüge nach Nosy Komba, Nosy Tanikely oder Nosy Iranja." },

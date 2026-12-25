@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Carte from '../components/Carte.astro';
+import { distancesLien } from '../i18n/reponses';
 import { cartePlus, carteItin } from '../i18n/carte-plus';
 import { carteUi } from '../i18n/carte';
 import { getItineraires, getLieux } from '../data/localized';
@@ -96,7 +97,7 @@ const trip = {
           </li>
         ))}
       </ol>
-      <p class="muted" style="font-size:.9rem">{tr.indicative}</p>
+      <p class="muted" style="font-size:.9rem">{tr.indicative} <a href={L(lang, '/blog/distances-temps-de-route-madagascar/')}>{distancesLien[lang]}</a></p>
 
       <div class="conseil">
         <strong>{tr.tips_title}</strong>

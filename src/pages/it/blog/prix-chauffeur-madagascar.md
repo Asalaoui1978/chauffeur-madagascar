@@ -4,6 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "Quanto costa un autista in Madagascar? Prezzi e cosa è incluso"
 description: "Prezzo di un'auto o di un 4x4 con autista in Madagascar, cosa è compreso (e cosa no), il carburante, le trappole da evitare e come ottenere un preventivo chiaro."
 date: "2026-11-12"
+updated: "2026-12-23"
 photo: "threepac-4x4"
 keywords: ["prezzo autista Madagascar", "noleggio auto con autista Madagascar", "4x4 con autista Madagascar costo"]
 ---

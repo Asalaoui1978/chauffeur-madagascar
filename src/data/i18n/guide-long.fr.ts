@@ -153,7 +153,7 @@ export const guideLong: Record<string, GuideLong> = {
         "Autour de l'île, les excursions en bateau mènent à Nosy Komba, l'île aux lémuriens, à Nosy Tanikely, une réserve marine idéale pour le snorkeling avec les tortues, et à Nosy Iranja et son banc de sable. En fin d'année, des requins-baleines sont souvent observés au large : renseignez-vous sur place pour la saison.",
       ]},
       { h: "La route depuis Tana", p: [
-        "Par la route, il faut compter environ 1 100 km. On passe par le parc d'Ankarafantsika et ses forêts sèches, la ville portuaire de Mahajanga et son cirque rouge, puis la RN6 jusqu'à Ambanja et la vallée du Sambirano, où pousse le meilleur cacao de l'île. La voiture s'arrête au port d'Ankify, d'où un bateau rapide rejoint Hell-Ville en 45 minutes environ.",
+        "Par la route, il faut compter environ 1 200 km. On passe par le parc d'Ankarafantsika et ses forêts sèches, la ville portuaire de Mahajanga et son cirque rouge, puis la RN6 jusqu'à Ambanja et la vallée du Sambirano, où pousse le meilleur cacao de l'île. La voiture s'arrête au port d'Ankify, d'où un bateau rapide rejoint Hell-Ville en 45 minutes environ.",
         "Une partie de la RN6 est très dégradée : un 4x4 est conseillé et la route se fait en saison sèche. Je vous dépose au bateau et je peux vous reprendre au retour pour continuer vers Diego-Suarez ou rentrer à Tana.",
       ]},
       { h: "Combien de jours ?", p: [
@@ -161,7 +161,7 @@ export const guideLong: Record<string, GuideLong> = {
       ]},
     ],
     pratique: [
-      ["Accès", "Avion depuis Tana, ou route jusqu'à Ankify (environ 1 100 km) puis bateau (≈ 45 min)"],
+      ["Accès", "Avion depuis Tana, ou route jusqu'à Ankify (environ 1 200 km) puis bateau (≈ 45 min)"],
       ["Durée conseillée", "4 à 5 jours sur l'île ; 5 à 6 jours de route depuis Tana"],
       ["Meilleure période", "Avril à décembre ; saison des pluies de janvier à mars"],
       ["Sur place", "Le 4x4 reste à Ankify ; sur l'île, taxis, scooters et bateaux"],

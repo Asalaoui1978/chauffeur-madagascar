@@ -151,7 +151,7 @@ export const guideLong: Record<string, GuideLong> = {
         "Intorno all'isola, le escursioni in barca portano a Nosy Komba, l'isola dei lemuri, a Nosy Tanikely, riserva marina ideale per lo snorkeling con le tartarughe, e a Nosy Iranja con il suo banco di sabbia. A fine anno si avvistano spesso squali balena al largo: informatevi sul posto sulla stagione.",
       ]},
       { h: 'La strada da Tana', p: [
-        "Su strada sono circa 1.100 km. Si passa dal parco di Ankarafantsika e dalle sue foreste secche, dalla città portuale di Mahajanga e dal suo circo rosso, poi la RN6 fino ad Ambanja e alla valle del Sambirano, dove cresce il miglior cacao dell'isola. L'auto si ferma al porto di Ankify, da dove una barca veloce raggiunge Hell-Ville in circa 45 minuti.",
+        "Su strada sono circa 1.200 km. Si passa dal parco di Ankarafantsika e dalle sue foreste secche, dalla città portuale di Mahajanga e dal suo circo rosso, poi la RN6 fino ad Ambanja e alla valle del Sambirano, dove cresce il miglior cacao dell'isola. L'auto si ferma al porto di Ankify, da dove una barca veloce raggiunge Hell-Ville in circa 45 minuti.",
         "Una parte della RN6 è molto dissestata: il 4x4 è consigliato e la strada si fa nella stagione secca. Vi lascio alla barca e posso riprendervi al ritorno per proseguire verso Diego-Suarez o rientrare a Tana.",
       ]},
       { h: 'Quanti giorni?', p: [
@@ -159,7 +159,7 @@ export const guideLong: Record<string, GuideLong> = {
       ]},
     ],
     pratique: [
-      ['Accesso', 'Aereo da Tana, oppure strada fino ad Ankify (circa 1.100 km) e poi barca (≈ 45 min)'],
+      ['Accesso', 'Aereo da Tana, oppure strada fino ad Ankify (circa 1.200 km) e poi barca (≈ 45 min)'],
       ['Durata consigliata', "4-5 giorni sull'isola; 5-6 giorni di strada da Tana"],
       ['Periodo migliore', 'Da aprile a dicembre; stagione delle piogge da gennaio a marzo'],
       ['Sul posto', "Il 4x4 resta ad Ankify; sull'isola taxi, scooter e barche"],

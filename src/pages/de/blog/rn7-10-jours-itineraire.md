@@ -4,6 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "Die RN7 in 10 Tagen: die ideale Route von Tana nach Tulear mit Fahrer"
 description: "Die RN7 in 10 Tagen: Etappen, Fahrzeiten, Nationalparks und Tipps eines Fahrers, der diese Straße seit 20 Jahren fährt."
 date: "2026-11-12"
+updated: "2026-12-25"
 photo: "isalo"
 keywords: ["RN7 Madagaskar Route", "RN7 10 Tage", "Tana Tulear mit dem Auto", "RN7 Rundreise mit Fahrer"]
 ---
@@ -26,7 +27,7 @@ Von Tana nach Tulear kommt man in zwei oder drei Fahrtagen. Aber dann sieht man 
 
 **Tag 5 – Ranomafana → Fianarantsoa → Ambalavao (≈ 120 km).** Die alte Oberstadt von Fianarantsoa, dann Ambalavao und sein Antemoro-Papier.
 
-**Tag 6 – Ambalavao → Anja → Isalo (≈ 280 km).** Morgens die Kattas im Anja-Reservat, dann die Durchquerung des weiten, leeren Horombe-Plateaus. Sonnenuntergang am Isalo-Fenster.
+**Tag 6 – Ambalavao → Anja → Isalo (≈ 240 km).** Morgens die Kattas im Anja-Reservat, dann die Durchquerung des weiten, leeren Horombe-Plateaus. Sonnenuntergang am Isalo-Fenster.
 
 **Tag 7 – Nationalpark Isalo.** Der Naturpool, der Canyon des Makis, ein Picknick in den Schluchten.
 

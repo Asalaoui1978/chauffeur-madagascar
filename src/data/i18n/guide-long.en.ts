@@ -151,7 +151,7 @@ export const guideLong: Record<string, GuideLong> = {
         "Around the island, boat trips go to Nosy Komba, the lemur island, to Nosy Tanikely, a marine reserve perfect for snorkelling with turtles, and to Nosy Iranja and its sandbank. At the end of the year whale sharks are often seen offshore: ask locally about the season.",
       ]},
       { h: 'The road from Tana', p: [
-        "By road it's about 1,100 km. We go through Ankarafantsika park and its dry forests, the port town of Mahajanga and its red circus, then the RN6 to Ambanja and the Sambirano valley, where the island's best cocoa grows. The car stops at the port of Ankify, from where a speedboat reaches Hell-Ville in about 45 minutes.",
+        "By road it's about 1,200 km. We go through Ankarafantsika park and its dry forests, the port town of Mahajanga and its red circus, then the RN6 to Ambanja and the Sambirano valley, where the island's best cocoa grows. The car stops at the port of Ankify, from where a speedboat reaches Hell-Ville in about 45 minutes.",
         "Part of the RN6 is very rough: a 4x4 is recommended and the road is done in the dry season. I drop you at the boat and can pick you up on your return to continue to Diego-Suarez or go back to Tana.",
       ]},
       { h: 'How many days?', p: [
@@ -159,7 +159,7 @@ export const guideLong: Record<string, GuideLong> = {
       ]},
     ],
     pratique: [
-      ['Access', 'Flight from Tana, or road to Ankify (about 1,100 km) then boat (≈ 45 min)'],
+      ['Access', 'Flight from Tana, or road to Ankify (about 1,200 km) then boat (≈ 45 min)'],
       ['Recommended stay', '4 to 5 days on the island; 5 to 6 days on the road from Tana'],
       ['Best time', 'April to December; rainy season from January to March'],
       ['On the island', 'The 4x4 stays in Ankify; on the island, taxis, scooters and boats'],

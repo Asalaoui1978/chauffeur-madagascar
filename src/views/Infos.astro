@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { distancesLien } from '../i18n/reponses';
 import { L, t, parseUrl } from '../i18n';
 
 const { lang } = parseUrl(Astro.url);
@@ -28,6 +29,7 @@ const faqLd = {
     <div class="container narrow">
       <h2>{tr.roads_h2}</h2>
       <p>{tr.roads_p}</p>
+      <p><a href={L(lang, '/blog/distances-temps-de-route-madagascar/')}>{distancesLien[lang]}</a></p>
 
       <h2>{tr.pack_h2}</h2>
       <ul>{tr.pack_list.map((x) => <li>{x}</li>)}</ul>

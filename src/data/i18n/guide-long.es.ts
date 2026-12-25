@@ -151,7 +151,7 @@ export const guideLong: Record<string, GuideLong> = {
         'Alrededor de la isla, las excursiones en barco llevan a Nosy Komba, la isla de los lémures, a Nosy Tanikely, reserva marina ideal para hacer snorkel con tortugas, y a Nosy Iranja y su banco de arena. A final de año suelen verse tiburones ballena mar adentro: infórmese allí sobre la temporada.',
       ]},
       { h: 'La ruta desde Tana', p: [
-        'Por carretera son unos 1.100 km. Se pasa por el parque de Ankarafantsika y sus bosques secos, la ciudad portuaria de Mahajanga y su circo rojo, y luego la RN6 hasta Ambanja y el valle del Sambirano, donde crece el mejor cacao de la isla. El coche se queda en el puerto de Ankify, desde donde una lancha rápida llega a Hell-Ville en unos 45 minutos.',
+        'Por carretera son unos 1.200 km. Se pasa por el parque de Ankarafantsika y sus bosques secos, la ciudad portuaria de Mahajanga y su circo rojo, y luego la RN6 hasta Ambanja y el valle del Sambirano, donde crece el mejor cacao de la isla. El coche se queda en el puerto de Ankify, desde donde una lancha rápida llega a Hell-Ville en unos 45 minutos.',
         'Parte de la RN6 está muy deteriorada: se recomienda un 4x4 y la ruta se hace en la estación seca. Le dejo en el barco y puedo recogerle a la vuelta para seguir hacia Diego-Suarez o volver a Tana.',
       ]},
       { h: '¿Cuántos días?', p: [
@@ -159,7 +159,7 @@ export const guideLong: Record<string, GuideLong> = {
       ]},
     ],
     pratique: [
-      ['Acceso', 'Avión desde Tana, o carretera hasta Ankify (unos 1.100 km) y luego barco (≈ 45 min)'],
+      ['Acceso', 'Avión desde Tana, o carretera hasta Ankify (unos 1.200 km) y luego barco (≈ 45 min)'],
       ['Estancia recomendada', '4 a 5 días en la isla; 5 a 6 días de carretera desde Tana'],
       ['Mejor época', 'De abril a diciembre; temporada de lluvias de enero a marzo'],
       ['En la isla', 'El 4x4 se queda en Ankify; en la isla, taxis, scooters y barcos'],

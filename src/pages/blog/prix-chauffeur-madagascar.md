@@ -4,6 +4,7 @@ layout: ../../layouts/Article.astro
 title: "Combien coûte un chauffeur à Madagascar ? Prix et ce qui est inclus"
 description: "Prix d'une voiture ou d'un 4x4 avec chauffeur à Madagascar, ce qui est compris (ou pas), le carburant, les pièges à éviter et comment obtenir un devis clair."
 date: "2026-11-12"
+updated: "2026-12-23"
 photo: "threepac-4x4"
 keywords: ["prix chauffeur Madagascar", "location voiture avec chauffeur Madagascar", "4x4 avec chauffeur Madagascar tarif"]
 ---

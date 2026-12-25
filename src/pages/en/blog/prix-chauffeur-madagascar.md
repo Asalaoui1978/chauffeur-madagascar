@@ -4,6 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "How much does a driver cost in Madagascar? Prices and what's included"
 description: "Price of a car or 4x4 with driver in Madagascar, what is (and isn't) included, fuel, pitfalls to avoid and how to get a clear quote."
 date: "2026-11-12"
+updated: "2026-12-23"
 photo: "threepac-4x4"
 keywords: ["driver Madagascar price", "car hire with driver Madagascar", "4x4 with driver Madagascar cost"]
 ---

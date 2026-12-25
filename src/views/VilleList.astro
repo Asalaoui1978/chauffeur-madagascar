@@ -8,6 +8,7 @@ import { dayOffer, site, whatsappLink } from '../data/site';
 import { L, t, parseUrl } from '../i18n';
 import { tarifUi } from '../i18n/tarif';
 import { prestaUi } from '../i18n/prestations';
+import { distancesLien, reponses } from '../i18n/reponses';
 import { prixCircuits, eur4 } from '../i18n/prix-circuits';
 import AvisLive from '../components/AvisLive.astro';
 const { lang } = parseUrl(Astro.url);
@@ -38,6 +39,7 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
   <section class="section">
     <div class="container narrow">
       <h2>{pc.h}</h2>
+      <p class="conseil"><strong>{reponses.chauffeur[lang]}</strong></p>
       <p>{pc.p}</p>
       <div class="tableau">
         <table>
@@ -48,7 +50,7 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
         </table>
       </div>
       <p class="muted">{pc.note}</p>
-      <p><a href={L(lang, '/blog/prix-voyage-madagascar/')}>{pc.budget}</a></p>
+      <p><a href={L(lang, '/blog/prix-voyage-madagascar/')}>{pc.budget}</a><br /><a href={L(lang, '/blog/distances-temps-de-route-madagascar/')}>{distancesLien[lang]}</a></p>
       <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a></div>
     </div>
   </section>

@@ -151,7 +151,7 @@ export const guideLong: Record<string, GuideLong> = {
         "Rund um die Insel führen Bootsausflüge nach Nosy Komba, der Lemureninsel, nach Nosy Tanikely, einem Meeresschutzgebiet, ideal zum Schnorcheln mit Schildkröten, und nach Nosy Iranja mit seiner Sandbank. Zum Jahresende sieht man vor der Küste oft Walhaie: Fragen Sie vor Ort nach der Saison.",
       ]},
       { h: "Die Straße ab Tana", p: [
-        "Auf der Straße sind es etwa 1.100 km. Es geht durch den Park Ankarafantsika und seine Trockenwälder, die Hafenstadt Mahajanga mit ihrem roten Talkessel, dann über die RN6 nach Ambanja und ins Sambirano-Tal, wo der beste Kakao der Insel wächst. Das Auto bleibt im Hafen von Ankify, von dort erreicht ein Schnellboot Hell-Ville in etwa 45 Minuten.",
+        "Auf der Straße sind es etwa 1.200 km. Es geht durch den Park Ankarafantsika und seine Trockenwälder, die Hafenstadt Mahajanga mit ihrem roten Talkessel, dann über die RN6 nach Ambanja und ins Sambirano-Tal, wo der beste Kakao der Insel wächst. Das Auto bleibt im Hafen von Ankify, von dort erreicht ein Schnellboot Hell-Ville in etwa 45 Minuten.",
         "Ein Teil der RN6 ist sehr schlecht: Ein 4x4 ist empfehlenswert, und man fährt die Strecke in der Trockenzeit. Ich setze Sie am Boot ab und kann Sie bei Ihrer Rückkehr abholen, um nach Diego-Suarez weiterzufahren oder nach Tana zurückzukehren.",
       ]},
       { h: "Wie viele Tage?", p: [
@@ -159,7 +159,7 @@ export const guideLong: Record<string, GuideLong> = {
       ]},
     ],
     pratique: [
-      ["Anreise", "Flug ab Tana oder Straße bis Ankify (etwa 1.100 km), dann Boot (≈ 45 Min.)"],
+      ["Anreise", "Flug ab Tana oder Straße bis Ankify (etwa 1.200 km), dann Boot (≈ 45 Min.)"],
       ["Empfohlener Aufenthalt", "4 bis 5 Tage auf der Insel; 5 bis 6 Tage Straße ab Tana"],
       ["Beste Reisezeit", "April bis Dezember; Regenzeit von Januar bis März"],
       ["Auf der Insel", "Der 4x4 bleibt in Ankify; auf der Insel Taxis, Roller und Boote"],

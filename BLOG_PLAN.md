@@ -34,5 +34,6 @@ Règles d'écriture (pour chaque article) :
 | 13 | août 2027 | à publier | Canal des Pangalanes et train FCE : le Sud-Est authentique de Madagascar | canal des Pangalanes | canal-des-pangalanes | /itineraires/sud-est-manakara-pangalanes/, /guide/manakara/ |
 | 14 | sept. 2027 | à publier | Belo-sur-Mer, le village des goélettes : pourquoi s'y arrêter sur la côte Ouest | Belo-sur-Mer | jardin-bord-de-mer | /guide/belo-sur-mer/, visitbelosurmer.com |
 | 15 | oct. 2027 | à publier | Visa pour Madagascar : prix, durée et démarches | visa Madagascar (880 rech./mois FR). Site officiel obligatoire | baie-pirogues | /infos-pratiques/, /chauffeur/aeroport-ivato/ |
+| 16 | déc. 2026 | publié | Distances et temps de route à Madagascar (slug distances-temps-de-route-madagascar), à mettre à jour avec Patrick tous les 1 à 2 mois (champ updated) | distance Madagascar | piste-rouge | /chauffeur/, /itineraires/, /contact/ |
 
 (Ordre revu le 22/12/2026 d'après les volumes de recherche OpenSEO : les sujets les plus cherchés passent en premier.)

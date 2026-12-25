@@ -4,6 +4,7 @@ layout: ../../layouts/Article.astro
 title: "La RN7 en 10 jours : l'itinéraire idéal de Tana à Tuléar avec chauffeur"
 description: "La RN7 en 10 jours : étapes, temps de route, parcs nationaux à ne pas manquer et conseils d'un chauffeur qui fait la route depuis 20 ans."
 date: "2026-11-12"
+updated: "2026-12-25"
 photo: "isalo"
 keywords: ["RN7 Madagascar itinéraire", "RN7 10 jours", "Tana Tuléar en voiture", "circuit RN7 chauffeur"]
 ---
@@ -26,7 +27,7 @@ On peut relier Tana à Tuléar en deux ou trois jours de route. Mais on ne verra
 
 **Jour 5 – Ranomafana → Fianarantsoa → Ambalavao (≈ 120 km).** La haute ville de Fianarantsoa, puis Ambalavao et son papier Antemoro.
 
-**Jour 6 – Ambalavao → Anja → Isalo (≈ 280 km).** Les makis catta de la réserve d'Anja le matin, puis la traversée du plateau de l'Horombe, immense et vide. Coucher de soleil à la Fenêtre de l'Isalo.
+**Jour 6 – Ambalavao → Anja → Isalo (≈ 240 km).** Les makis catta de la réserve d'Anja le matin, puis la traversée du plateau de l'Horombe, immense et vide. Coucher de soleil à la Fenêtre de l'Isalo.
 
 **Jour 7 – Parc de l'Isalo.** La Piscine naturelle, le Canyon des Makis, pique-nique dans les canyons.
 

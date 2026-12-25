@@ -9,7 +9,7 @@ import { L, t, parseUrl } from '../i18n';
 import { blogUi } from '../i18n/blog';
 
 const { frontmatter } = Astro.props;
-const { title, seoTitle, description, date, photo, keywords = [], faq = [], faqTitle } = frontmatter;
+const { title, seoTitle, description, date, updated, photo, keywords = [], faq = [], faqTitle } = frontmatter;
 const questions = faq as { q: string; a: string }[]; // FAQ facultative, dans le frontmatter : faqTitle + faq [{ q, a }]
 const { lang } = parseUrl(Astro.url);
 const b = blogUi[lang];
@@ -25,6 +25,7 @@ const ld = {
   headline: title,
   description,
   datePublished: date,
+  dateModified: updated ?? date,
   inLanguage: lang,
   image: img ? new URL(img, site.url).href : undefined,
   keywords: keywords.join(', '),

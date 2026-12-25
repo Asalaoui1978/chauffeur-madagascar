@@ -4,6 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "La RN7 in 10 giorni: l'itinerario ideale da Tana a Tulear con autista"
 description: "La RN7 in 10 giorni: tappe, tempi di guida, parchi nazionali da non perdere e consigli di un autista che fa questa strada da 20 anni."
 date: "2026-11-12"
+updated: "2026-12-25"
 photo: "isalo"
 keywords: ["RN7 Madagascar itinerario", "RN7 10 giorni", "Tana Tulear in auto", "circuito RN7 con autista"]
 ---
@@ -26,7 +27,7 @@ Si può andare da Tana a Tulear in due o tre giorni di guida. Ma si vedrebbero s
 
 **Giorno 5 – Ranomafana → Fianarantsoa → Ambalavao (≈ 120 km).** La città alta di Fianarantsoa, poi Ambalavao e la sua carta Antemoro.
 
-**Giorno 6 – Ambalavao → Anja → Isalo (≈ 280 km).** I lemuri catta della riserva di Anja la mattina, poi la traversata dell'altopiano dell'Horombe, immenso e vuoto. Tramonto alla Finestra dell'Isalo.
+**Giorno 6 – Ambalavao → Anja → Isalo (≈ 240 km).** I lemuri catta della riserva di Anja la mattina, poi la traversata dell'altopiano dell'Horombe, immenso e vuoto. Tramonto alla Finestra dell'Isalo.
 
 **Giorno 7 – Parco dell'Isalo.** La Piscina naturale, il Canyon dei Lemuri, picnic nei canyon.
 
