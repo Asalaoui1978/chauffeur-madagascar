@@ -73,6 +73,8 @@ async function devis(request, env) {
 // Compteur anonyme : un total par jour, par page et par origine. Ni cookie, ni adresse IP, ni identifiant.
 async function compter(request, env) {
   if (!['same-origin', null].includes(request.headers.get('sec-fetch-site'))) return new Response(null, { status: 204 });
+  // Les robots ne comptent pas comme des visites
+  if (/bot|crawl|spider|headless|lighthouse|preview|scan|python|curl|axios|google-inspection/i.test(request.headers.get('user-agent') || 'bot')) return new Response(null, { status: 204 });
   let d;
   try { d = await request.json(); } catch { return new Response(null, { status: 204 }); }
   const type = ['vue', 'whatsapp', 'devis'].includes(d.type) ? d.type : null;

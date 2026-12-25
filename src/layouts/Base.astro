@@ -174,7 +174,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
       };
       const src = origine();
       let interne = false; try { interne = localStorage.getItem('interne') === '1'; if (src !== 'interne') sessionStorage.setItem('arrivee', location.pathname); } catch { /* stockage indisponible */ }
-      const compter = (type: string) => { if (!interne && location.hostname === 'chauffeurmadagascar.com') navigator.sendBeacon?.('/api/compteur', JSON.stringify({ type, page: location.pathname, source: src })); };
+      const compter = (type: string) => { if (!interne && !navigator.webdriver && location.hostname === 'chauffeurmadagascar.com') navigator.sendBeacon?.('/api/compteur', JSON.stringify({ type, page: location.pathname, source: src })); };
       (window as unknown as { compter: typeof compter }).compter = compter;
       compter('vue');
       document.addEventListener('click', (e) => { if ((e.target as Element | null)?.closest?.('a[href*="wa.me/"]')) compter('whatsapp'); });
