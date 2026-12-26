@@ -2,6 +2,7 @@
 // Mise en page des articles du blog : src/pages/blog/*.md (FR) et src/pages/{en,it,es}/blog/*.md.
 // Chaque article doit exister dans les 4 langues avec le même nom de fichier (hreflang).
 import HeroPhoto from '../components/HeroPhoto.astro';
+import OffreBar from '../components/OffreBar.astro';
 import Base from './Base.astro';
 import { getPhoto, photoUrl } from '../data/photos';
 import { site, whatsappLink } from '../data/site';
@@ -53,6 +54,7 @@ const ld = {
   <section class="section">
     <article class="container narrow prose">
       <p class="lead">{description}</p>
+      <OffreBar />
       <slot />
       {questions.length > 0 && <><h2>{faqTitle}</h2>{questions.map((x) => (<details><summary>{x.q}</summary><p>{x.a}</p></details>))}</>}
       <div class="conseil">

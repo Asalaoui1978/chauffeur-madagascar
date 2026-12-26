@@ -297,3 +297,10 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 @media (max-width: 600px) { .prose table { font-size: .88rem; } .prose th, .prose td { padding: .55rem .3rem; } }
 button.btn { font: inherit; font-weight: 600; justify-content: center; cursor: pointer; }
 @media (max-width: 600px) { .prose td, .prose th { hyphens: auto; } }
+
+/* Offre de Patrick en haut des fiches et des articles (OffreBar.astro) */
+.offre { display: grid; grid-template-columns: 72px 1fr auto; align-items: center; gap: .9rem 1.1rem; margin: 1.6rem 0 2rem; padding: 1rem 1.1rem; background: #fff; border: 1px solid rgb(31 26 23 / .1); border-radius: var(--radius); box-shadow: var(--shadow); }
+.offre p { margin: 0; font-size: 1rem; line-height: 1.45; }
+.offre-photo img { width: 72px; height: 72px; border-radius: 50%; }
+.offre .btn { white-space: nowrap; }
+@media (max-width: 640px) { .offre { grid-template-columns: 60px 1fr; align-items: start; } .offre-photo img { width: 60px; height: 60px; } .offre .btn { grid-column: 1 / -1; justify-content: center; } }

@@ -1,5 +1,6 @@
 ---
 import HeroPhoto from '../components/HeroPhoto.astro';
+import OffreBar from '../components/OffreBar.astro';
 import { queVoirPlus } from '../i18n/que-voir-plus';
 import { ctaUi } from '../i18n/cta';
 import { ctaHorsRoutes } from '../i18n/cta-hors-routes';
@@ -89,6 +90,7 @@ const attraction = {
   <section class="section">
     <div class="container narrow">
       <p class="lead">{l.intro}</p>
+      {!l.horsRoutes && <OffreBar lieu={l.name} />}
       <h2>{tr.to_see_h2}</h2>
       <ul>{l.aVoir.map((a) => <li>{a}</li>)}</ul>
 

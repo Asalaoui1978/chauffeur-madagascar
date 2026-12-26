@@ -1,0 +1,18 @@
+---
+// Offre de Patrick en haut des fiches du guide et des articles : c'est là qu'arrivent les visiteurs de Google.
+// `lieu` : nom du lieu, repris dans le message WhatsApp. Sans `lieu` : message général.
+import { offreUi } from '../i18n/offre';
+import { whatsappLink } from '../data/site';
+import { L, t, fill, parseUrl } from '../i18n';
+
+interface Props { lieu?: string }
+const { lieu } = Astro.props;
+const { lang } = parseUrl(Astro.url);
+const o = offreUi[lang];
+const message = lieu ? fill(t(lang).go_msg, { x: lieu }) : t(lang).wa_default;
+---
+<aside class="offre" aria-label={o.titre}>
+  <a class="offre-photo" href={L(lang, '/tripack/')}><img src="/images/threepac/patrick-vignette.webp" alt={o.alt} width="72" height="72" loading="lazy" decoding="async" /></a>
+  <p><strong>{o.titre}</strong><br />{o.detail}</p>
+  <a class="btn btn-whatsapp" href={whatsappLink(message)} target="_blank" rel="noopener">{o.btn}</a>
+</aside>
