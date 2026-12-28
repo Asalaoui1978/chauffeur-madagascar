@@ -40,6 +40,7 @@ This is an estimate, not a quote: distance and fuel use depend on the route. If 
 My rate is **€50 per day for the car and the driver together**, up to 4 passengers, excluding fuel and tolls. I pay for my own meals and accommodation. Compare carefully: some offers show a price for the driver alone, and the car is then added on top.
 
 - [The price of each tour, worked out](/en/chauffeur/)
+- [Sharing the car with other travellers](/en/partager-chauffeur/)
 - [What a driver's price includes](/en/blog/prix-chauffeur-madagascar/)
 
 Fuel prices are set by the state: since 5 October 2026, 5,300 Ar per litre of petrol and 4,860 Ar per litre of diesel. If you are short of time, a domestic flight costs about 500,000 to 800,000 Ar per person, or €100 to €160.

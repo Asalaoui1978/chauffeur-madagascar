@@ -40,6 +40,7 @@ Sono **490-690 € a persona**. Vanno aggiunti il volo internazionale, le bevan
 La mia tariffa è di **50 € al giorno per auto e autista insieme**, fino a 4 passeggeri, carburante e pedaggi esclusi. Pasti e alloggio miei sono a mio carico. Confrontate bene: alcune offerte indicano il prezzo del solo autista, e l'auto si aggiunge dopo.
 
 - [Il prezzo di ogni tour, già calcolato](/it/chauffeur/)
+- [Dividere l’auto con altri viaggiatori](/it/partager-chauffeur/)
 - [Che cosa comprende il prezzo di un autista](/it/blog/prix-chauffeur-madagascar/)
 
 Il prezzo del carburante è fissato dallo Stato: dal 5 ottobre 2026, 5.300 Ar al litro per la benzina e 4.860 Ar per il gasolio. Se avete poco tempo, un volo interno costa circa 500.000-800.000 Ar a persona, cioè 100-160 €.

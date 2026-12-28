@@ -40,6 +40,7 @@ Es un orden de magnitud, no un presupuesto en firme: los kilómetros y el consum
 Mi tarifa es de **50 € al día por el coche y el chófer juntos**, hasta 4 pasajeros, sin combustible ni peajes. Mis comidas y mi alojamiento corren de mi cuenta. Compare bien: algunas ofertas indican solo el precio del chófer, y el coche se suma después.
 
 - [El precio de cada circuito, ya calculado](/es/chauffeur/)
+- [Compartir el coche con otros viajeros](/es/partager-chauffeur/)
 - [Qué incluye el precio de un chófer](/es/blog/prix-chauffeur-madagascar/)
 
 El Estado fija el precio del combustible: desde el 5 de octubre de 2026, 5.300 Ar el litro de gasolina y 4.860 Ar el de gasóleo. Si tiene poco tiempo, un vuelo interno cuesta unos 500.000 a 800.000 Ar por persona, de 100 a 160 €.

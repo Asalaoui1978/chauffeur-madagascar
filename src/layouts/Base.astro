@@ -3,6 +3,7 @@ import { queVoirUi } from '../i18n/que-voir';
 import { carteUi } from '../i18n/carte';
 import { prestaUi } from '../i18n/prestations';
 import { avisUi } from '../i18n/avis';
+import { partageUi } from '../i18n/partage';
 import { hotelsUi } from '../data/hotels';
 import '../styles/global.css';
 import { site, whatsappLink, dayOffer } from '../data/site';
@@ -149,6 +150,7 @@ const flags: Record<string, string> = { fr: 'FR', en: 'EN', de: 'DE', it: 'IT', 
             <li><a href={L(lang, '/contact/')}>{tr.footer_quote}</a></li>
             <li><a href={L(lang, '/avis/')}>{avisUi[lang].nav}</a></li>
             <li><a href={L(lang, '/hotels/')}>{hotelsUi[lang].nav}</a></li>
+            <li><a href={L(lang, '/partager-chauffeur/')}>{partageUi[lang].lien}</a></li>
           </ul>
         </div>
       </div>

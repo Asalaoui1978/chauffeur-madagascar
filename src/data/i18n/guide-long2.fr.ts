@@ -196,10 +196,21 @@ export const guideLong2: Record<string, GuideLong> = {
       { h: "Comment aller à Andavadoaka ?", p: [
         "Depuis Tuléar, comptez environ 200 km de piste de sable par Ifaty, soit 7 à 9 heures. On part à l'aube, en 4x4 uniquement, et en saison sèche.",
         "Depuis Morombe, au nord, c'est une cinquantaine de kilomètres et environ deux heures. Andavadoaka est donc une étape naturelle entre Tuléar, Belo-sur-Mer et Morondava.",
+        "Si 7 à 9 heures de piste vous paraissent longues, on peut couper le trajet par une nuit à Ankasy, sur la côte.",
+      ]},
+      { h: "Où dormir à Andavadoaka ?", p: [
+        "Les adresses sont rares et l'endroit est isolé : réservez avant de prendre la piste, et vérifiez que l'hôtel est ouvert à vos dates.",
+        "Laguna Blu, sur la plage d'Ampasilava juste à côté du village : des bungalows face à la mer et un restaurant. La forêt de baobabs est à cinq minutes.",
+        "Olo Be Lodge, au bord du lagon : quelques bungalows et suites, un restaurant et des sorties en bateau.",
+        "Les deux proposent des sorties pour voir les baleines à bosse, qui passent au large de Madagascar surtout de juillet à septembre.",
       ]},
       { h: "Le village des réserves de poulpes", p: [
         "En novembre 2004, avec l'ONG Blue Ventures, les pêcheurs d'Andavadoaka ont fermé une zone de pêche au poulpe pendant sept mois. À la réouverture, les poulpes étaient nettement plus gros. Ce modèle a depuis été reproduit plus de 300 fois à Madagascar et ailleurs.",
         "En 2006, les villages voisins se sont réunis pour créer Velondriake, une aire marine gérée par les habitants, où vivent plus de 7 000 personnes. Velondriake veut dire « vivre avec la mer » en langue vezo.",
+      ]},
+      { h: "Le nom du village et l'hôpital Vezo", p: [
+        "Andavadoaka veut dire à peu près « le pays des trous ». Le nom vient d'un rocher percé, devenu le symbole du village.",
+        "Depuis le 15 octobre 2008, le village a aussi son hôpital, l'Hopitaly Vezo, construit et géré par l'association italienne Amici di Ampasilava avec des volontaires.",
       ]},
     ],
     pratique: [

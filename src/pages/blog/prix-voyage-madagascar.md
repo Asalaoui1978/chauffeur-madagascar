@@ -40,6 +40,7 @@ C'est un ordre de grandeur, pas un devis : le kilométrage et la consommation d�
 Mon tarif est de **50 € par jour pour la voiture et le chauffeur ensemble**, jusqu'à 4 passagers, hors carburant et péages. Mes repas et mon hébergement sont à ma charge. Comparez bien : certaines offres affichent un prix pour le chauffeur seul, et la voiture s'ajoute ensuite.
 
 - [Le prix de chaque circuit, calculé](/chauffeur/)
+- [Partager la voiture avec d'autres voyageurs](/partager-chauffeur/)
 - [Ce que comprend le prix d'un chauffeur](/blog/prix-chauffeur-madagascar/)
 
 Le carburant est fixé par l'État : depuis le 5 octobre 2026, 5 300 Ar le litre de super et 4 860 Ar le litre de gasoil. Si vous manquez de temps, un vol intérieur coûte environ 500 000 à 800 000 Ar par personne, soit 100 à 160 €.

@@ -197,10 +197,21 @@ export const guideLong2: Record<string, GuideLong> = {
       { h: "Cómo llegar a Andavadoaka", p: [
         "Desde Tulear, calcule unos 200 km de pista de arena por Ifaty, es decir, de 7 a 9 horas. Salimos al amanecer, solo en 4x4 y en la estación seca.",
         "Desde Morombe, al norte, son unos cincuenta kilómetros y unas dos horas. Andavadoaka es, por tanto, una etapa natural entre Tulear, Belo-sur-Mer y Morondava.",
+        "Si de 7 a 9 horas de pista le parecen muchas, se puede partir el trayecto con una noche en Ankasy, en la costa.",
+      ]},
+      { h: "Dónde dormir en Andavadoaka", p: [
+        "Hay pocos alojamientos y el lugar está aislado: reserve antes de tomar la pista y compruebe que el hotel esté abierto en sus fechas.",
+        "Laguna Blu, en la playa de Ampasilava, junto al pueblo: bungalós frente al mar y un restaurante. El bosque de baobabs está a cinco minutos.",
+        "Olo Be Lodge, al borde de la laguna: unos pocos bungalós y suites, un restaurante y salidas en barco.",
+        "Ambos ofrecen salidas para ver ballenas jorobadas, que pasan frente a Madagascar sobre todo de julio a septiembre.",
       ]},
       { h: "El pueblo de las reservas de pulpo", p: [
         "En noviembre de 2004, con la ONG Blue Ventures, los pescadores de Andavadoaka cerraron una zona de pesca de pulpo durante siete meses. Al reabrirla, los pulpos eran claramente más grandes. Desde entonces, el modelo se ha repetido más de 300 veces en Madagascar y en otros lugares.",
         "En 2006, los pueblos vecinos se unieron para crear Velondriake, un área marina gestionada por sus habitantes, donde viven más de 7.000 personas. Velondriake significa «vivir con el mar» en lengua vezo.",
+      ]},
+      { h: "El nombre del pueblo y el hospital Vezo", p: [
+        "Andavadoaka significa más o menos «el país de los agujeros». El nombre viene de una roca agujereada, hoy símbolo del pueblo.",
+        "Desde el 15 de octubre de 2008, el pueblo tiene también su hospital, el Hopitaly Vezo, construido y gestionado por la asociación italiana Amici di Ampasilava con voluntarios.",
       ]},
     ],
     pratique: [

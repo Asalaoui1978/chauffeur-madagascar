@@ -40,6 +40,7 @@ Das ist eine Größenordnung, kein Angebot: Strecke und Verbrauch hängen von de
 Mein Preis beträgt **50 € pro Tag für Auto und Fahrer zusammen**, bis zu 4 Passagiere, ohne Kraftstoff und Maut. Meine Mahlzeiten und meine Unterkunft zahle ich selbst. Vergleichen Sie genau: Manche Angebote nennen nur den Preis für den Fahrer, das Auto kommt dann noch dazu.
 
 - [Der Preis jeder Rundreise, ausgerechnet](/de/chauffeur/)
+- [Das Auto mit anderen Reisenden teilen](/de/partager-chauffeur/)
 - [Was der Preis für einen Fahrer enthält](/de/blog/prix-chauffeur-madagascar/)
 
 Die Kraftstoffpreise legt der Staat fest: seit dem 5. Oktober 2026 kosten Benzin 5.300 Ar und Diesel 4.860 Ar pro Liter. Wenn die Zeit knapp ist: Ein Inlandsflug kostet etwa 500.000 bis 800.000 Ar pro Person, also 100 bis 160 €.

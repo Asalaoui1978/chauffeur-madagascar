@@ -1,0 +1,93 @@
+---
+import HeroPhoto from '../components/HeroPhoto.astro';
+import Base from '../layouts/Base.astro';
+import { getItineraires } from '../data/localized';
+import { getPhoto, photoUrl } from '../data/photos';
+import { site, whatsappLink } from '../data/site';
+import { L, t, parseUrl } from '../i18n';
+import { partageUi } from '../i18n/partage';
+import { prixCircuits } from '../i18n/prix-circuits';
+
+const { lang } = parseUrl(Astro.url);
+const tr = t(lang);
+const p = partageUi[lang];
+const itins = getItineraires(lang);
+const url = new URL(L(lang, '/partager-chauffeur/'), site.url).href;
+const message = p.msg.replace('{url}', url);
+const photo = getPhoto('piste-rouge');
+// Au centime par jour, à l'euro près sur la durée du circuit
+const eur = (n: number, dec: number) => { const v = n.toFixed(dec).replace(/\.00$/, ''); return lang === 'en' ? `€${v}` : `${v.replace('.', ',')} €`; };
+---
+<Base
+  title={p.title}
+  description={p.desc}
+  image={photo ? photoUrl(photo, 1200) : undefined}
+  breadcrumb={[{ name: tr.home_crumb, url: L(lang, '/') }, { name: p.lien, url: L(lang, '/partager-chauffeur/') }]}
+  jsonLd={{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }}
+>
+  <section class="hero small" style="padding:8rem 0 4rem">
+    <HeroPhoto photoKey="piste-rouge" />
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href={L(lang, '/')}>{tr.home_crumb}</a></li><li>{p.lien}</li></ol></nav>
+      <h1>{p.h1}</h1>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <p class="lead">{p.lead}</p>
+      <div class="actions"><a class="btn btn-whatsapp" href={whatsappLink(p.wa)} target="_blank" rel="noopener">{p.ctaBtn}</a></div>
+
+      <h2>{p.prixH}</h2>
+      <p>{p.prixP}</p>
+      <div class="tableau">
+        <table>
+          <thead><tr>{p.cols.map((c) => <th>{c}</th>)}</tr></thead>
+          <tbody>
+            {[1, 2, 3, 4].map((n) => <tr><td>{p.voyageurs(n)}</td><td>{eur(site.tarifJour / n, 2)}</td><td>{eur(Math.round((site.tarifJour * 10) / n), 0)}</td><td>{eur(Math.round((site.tarifJour * 15) / n), 0)}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="muted">{p.prixNote}</p>
+
+      <h2>{p.etapesH}</h2>
+      <ol>{p.etapes.map(([a, b]) => <li><strong>{a}</strong> {b}</li>)}</ol>
+      <div class="conseil">{p.franc}</div>
+
+      <h2>{p.msgH}</h2>
+      <p>{p.msgP}</p>
+      <textarea class="a-copier" id="annonce" rows="8" aria-label={p.msgH}>{message}</textarea>
+      <div class="actions"><button class="btn btn-primary" id="copier-annonce" type="button" data-ok={p.copie}>{p.copier}</button></div>
+
+      <h2>{p.accordH}</h2>
+      <ul>{p.accord.map((x) => <li>{x}</li>)}</ul>
+
+      <h2>{p.circuitsH}</h2>
+      <ul>{itins.map((it) => <li><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.title}</a> ({it.duree})</li>)}</ul>
+
+      <h2>{p.faqH}</h2>
+      {p.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
+
+      <aside class="cta-box">
+        <h2>{p.ctaH}</h2>
+        <p>{p.ctaP}</p>
+        <div class="actions">
+          <a class="btn btn-whatsapp" href={whatsappLink(p.wa)} target="_blank" rel="noopener">{p.ctaBtn}</a>
+          <a class="btn btn-ghost" href={L(lang, '/blog/prix-voyage-madagascar/')}>{prixCircuits[lang].budget}</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+<style>
+  .a-copier { width: 100%; padding: 1rem 1.1rem; font: inherit; line-height: 1.5; color: var(--encre); background: #fff; border: 1px solid rgb(31 26 23 / .25); border-radius: 12px; resize: vertical; }
+</style>
+<script>
+  const b = document.getElementById('copier-annonce') as HTMLButtonElement | null;
+  const z = document.getElementById('annonce') as HTMLTextAreaElement | null;
+  b?.addEventListener('click', async () => {
+    if (!z) return;
+    try { await navigator.clipboard.writeText(z.value); } catch { z.select(); document.execCommand('copy'); }
+    const avant = b.textContent; b.textContent = b.dataset.ok ?? '';
+    setTimeout(() => { b.textContent = avant; }, 2000);
+  });
+</script>

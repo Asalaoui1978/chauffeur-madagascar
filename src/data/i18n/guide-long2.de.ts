@@ -197,10 +197,21 @@ export const guideLong2: Record<string, GuideLong> = {
       { h: "Wie kommt man nach Andavadoaka?", p: [
         "Ab Tulear sind es rund 200 km Sandpiste über Ifaty, also 7 bis 9 Stunden. Wir starten bei Tagesanbruch, nur mit dem 4x4 und in der Trockenzeit.",
         "Ab Morombe im Norden sind es etwa fünfzig Kilometer und zwei Stunden. Andavadoaka liegt damit ideal auf dem Weg zwischen Tulear, Belo-sur-Mer und Morondava.",
+        "Wenn Ihnen 7 bis 9 Stunden Piste zu lang sind, können Sie die Fahrt mit einer Nacht in Ankasy an der Küste unterbrechen.",
+      ]},
+      { h: "Übernachten in Andavadoaka", p: [
+        "Es gibt nur wenige Unterkünfte und der Ort ist abgelegen: Buchen Sie, bevor Sie auf die Piste gehen, und fragen Sie nach, ob das Hotel zu Ihren Daten geöffnet ist.",
+        "Laguna Blu, am Strand von Ampasilava direkt neben dem Dorf: Bungalows mit Blick aufs Meer und ein Restaurant. Der Baobabwald ist fünf Minuten entfernt.",
+        "Olo Be Lodge, am Rand der Lagune: einige Bungalows und Suiten, ein Restaurant und Bootsausflüge.",
+        "Beide bieten Ausfahrten zu den Buckelwalen an, die vor allem von Juli bis September an Madagaskar vorbeiziehen.",
       ]},
       { h: "Das Dorf der Oktopus-Schutzgebiete", p: [
         "Im November 2004 schlossen die Fischer von Andavadoaka gemeinsam mit der NGO Blue Ventures ein Oktopus-Fanggebiet für sieben Monate. Bei der Wiedereröffnung waren die Tiere deutlich größer. Das Modell wurde seither mehr als 300 Mal in Madagaskar und anderswo übernommen.",
         "2006 schlossen sich die Nachbardörfer zusammen und gründeten Velondriake, ein von den Bewohnern selbst verwaltetes Meeresgebiet mit über 7.000 Einwohnern. Velondriake heißt in der Sprache der Vezo „mit dem Meer leben“.",
+      ]},
+      { h: "Der Name des Dorfes und das Vezo-Krankenhaus", p: [
+        "Andavadoaka bedeutet ungefähr „Land der Löcher“. Der Name geht auf einen durchlöcherten Felsen zurück, der heute das Wahrzeichen des Dorfes ist.",
+        "Seit dem 15. Oktober 2008 hat das Dorf auch ein eigenes Krankenhaus, das Hopitaly Vezo, gebaut und betrieben vom italienischen Verein Amici di Ampasilava mit Freiwilligen.",
       ]},
     ],
     pratique: [

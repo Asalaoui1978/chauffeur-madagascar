@@ -197,10 +197,21 @@ export const guideLong2: Record<string, GuideLong> = {
       { h: "How to get to Andavadoaka", p: [
         "From Tulear, allow about 200 km of sand track via Ifaty, or 7 to 9 hours. We leave at dawn, by 4x4 only, in the dry season.",
         "From Morombe, to the north, it's about fifty kilometres and two hours. That makes Andavadoaka a natural stop between Tulear, Belo-sur-Mer and Morondava.",
+        "If 7 to 9 hours of track sounds long, you can break the journey with a night at Ankasy, on the coast.",
+      ]},
+      { h: "Where to stay in Andavadoaka", p: [
+        "There are few places to stay and the village is remote: book before you take the track, and check that the hotel is open on your dates.",
+        "Laguna Blu, on Ampasilava beach right next to the village: bungalows facing the sea and a restaurant. The baobab forest is five minutes away.",
+        "Olo Be Lodge, on the edge of the lagoon: a handful of bungalows and suites, a restaurant and boat trips.",
+        "Both offer trips to see humpback whales, which pass along Madagascar mainly from July to September.",
       ]},
       { h: "The village behind the octopus reserves", p: [
         "In November 2004, with the NGO Blue Ventures, the fishers of Andavadoaka closed one octopus fishing area for seven months. When it reopened, the octopuses were noticeably bigger. The model has since been repeated more than 300 times in Madagascar and beyond.",
         "In 2006 the neighbouring villages joined together to create Velondriake, a marine area run by its own residents, home to more than 7,000 people. Velondriake means “to live with the sea” in the Vezo language.",
+      ]},
+      { h: "The village's name and the Vezo hospital", p: [
+        "Andavadoaka means roughly “the land of holes”. The name comes from a rock with a hole through it, now the symbol of the village.",
+        "Since 15 October 2008 the village has also had its own hospital, the Hopitaly Vezo, built and run by the Italian association Amici di Ampasilava with volunteers.",
       ]},
     ],
     pratique: [

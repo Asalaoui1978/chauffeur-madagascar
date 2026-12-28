@@ -197,10 +197,22 @@ export const guideLong2: Record<string, GuideLong> = {
       { h: "Come arrivare ad Andavadoaka", p: [
         "Da Tulear calcolate circa 200 km di pista di sabbia passando per Ifaty, cioè da 7 a 9 ore. Si parte all'alba, solo in 4x4 e nella stagione secca.",
         "Da Morombe, a nord, sono una cinquantina di chilometri e circa due ore. Andavadoaka è quindi una tappa naturale tra Tulear, Belo-sur-Mer e Morondava.",
+        "Se 7-9 ore di pista vi sembrano tante, si può spezzare il tragitto con una notte ad Ankasy, sulla costa.",
+      ]},
+      { h: "Dove dormire ad Andavadoaka", p: [
+        "Gli alloggi sono pochi e il posto è isolato: prenotate prima di partire e verificate che l'hotel sia aperto nelle vostre date.",
+        "Laguna Blu, sulla spiaggia di Ampasilava, accanto al villaggio: bungalow di fronte al mare e un ristorante. La foresta di baobab è a cinque minuti.",
+        "Olo Be Lodge, in riva alla laguna: pochi bungalow e suite, un ristorante e gite in barca.",
+        "Entrambi propongono uscite per vedere le megattere, che passano al largo del Madagascar soprattutto da luglio a settembre.",
       ]},
       { h: "Il villaggio delle riserve di polpi", p: [
         "Nel novembre 2004, con la ONG Blue Ventures, i pescatori di Andavadoaka hanno chiuso una zona di pesca del polpo per sette mesi. Alla riapertura i polpi erano decisamente più grandi. Da allora il modello è stato ripetuto più di 300 volte in Madagascar e altrove.",
         "Nel 2006 i villaggi vicini si sono uniti per creare Velondriake, un'area marina gestita dagli abitanti, dove vivono più di 7.000 persone. Velondriake significa «vivere con il mare» in lingua vezo.",
+      ]},
+      { h: "Il nome del villaggio e l'Hopitaly Vezo", p: [
+        "Andavadoaka significa all'incirca «paese dei buchi». Il nome viene da una roccia forata, diventata il simbolo del villaggio.",
+        "Dal 15 ottobre 2008 il villaggio ha anche un ospedale, l'Hopitaly Vezo, costruito e gestito dall'associazione italiana Amici di Ampasilava con i suoi volontari.",
+        "Venite a trovare un volontario o volete prolungare il soggiorno con un viaggio? Da Andavadoaka la pista continua verso Morondava, e da Tulear parte la RN7: chiedete a Patrick se è libero e un preventivo gratuito.",
       ]},
     ],
     pratique: [
