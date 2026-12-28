@@ -50,21 +50,21 @@ export const partageUi: Record<Lang, T> = {
   },
   de: {
     title: 'Fahrer in Madagaskar teilen und Kosten sparen', desc: 'Allein oder zu zweit in Madagaskar? Teilen Sie sich Auto und Fahrer: 50 € pro Tag, geteilt durch 2, 3 oder 4. Preise, Mustertext und Tipps.',
-    lien: 'Fahrer teilen', h1: 'Einen Fahrer in Madagaskar teilen', lead: 'Auto und Patrick kosten 50 € pro Tag, egal ob Sie allein oder zu viert reisen. Schon mit einer Mitreisenden oder einem Mitreisenden zahlen Sie nur die Hälfte.',
+    lien: 'Fahrer teilen', h1: 'Einen Fahrer in Madagaskar teilen', lead: 'Auto und Patrick kosten 50 € pro Tag, egal ob Sie allein oder zu viert reisen. Schon zu zweit zahlt jeder nur die Hälfte.',
     prixH: 'Wie viel zahlt jeder?', prixP: 'Der Preis gilt pro Auto, Fahrer inklusive. Er wird unter den Fahrgästen geteilt, höchstens 4.', cols: ['Reisende', 'Pro Tag', '10 Tage', '15 Tage'], voyageurs: (n) => (n === 1 ? 'Allein' : `Zu ${['', '', 'zweit', 'dritt', 'viert'][n]}`), prixNote: 'Preise pro Person, gerundet. Kraftstoff und Maut kommen hinzu und werden ebenfalls geteilt. Hotels, Mahlzeiten und Parkeintritte zahlt jeder selbst.',
     etapesH: 'Wie findet man Mitreisende?', etapes: [
-      ['Schreiben Sie Patrick.', 'Nennen Sie auf Englisch oder Französisch Ihre Daten, Ihre Route, Ihre Sprache und wie viele Mitreisende Sie suchen.'],
+      ['Schreiben Sie Patrick.', 'Nennen Sie auf Englisch oder Französisch Ihre Reisedaten, Ihre Route, Ihre Sprache und wie viele Mitreisende Sie suchen.'],
       ['Suchen Sie auch selbst.', 'Veröffentlichen Sie den Text unten in Facebook-Gruppen und Foren zu Reisen in Madagaskar.'],
       ['Sprechen Sie miteinander, bevor Sie entscheiden.', 'Erhält Patrick eine Anfrage, die zu Ihrer passt, sagt er es Ihnen. Ihre Kontaktdaten gibt er nur mit Ihrem Einverständnis weiter.'],
       ['Sie erhalten ein Angebot für die Gruppe.', 'Patrick berechnet Route und Kraftstoff, kostenlos und unverbindlich.'],
-    ], franc: 'Ehrlich gesagt: Patrick hat nicht immer andere Reisende mit denselben Daten. Je flexibler Daten und Route sind, desto besser stehen die Chancen.',
-    msgH: 'Der Text zum Kopieren', msgP: 'Ersetzen Sie die Angaben in Klammern und veröffentlichen Sie den Text.', msg: 'Hallo, ich reise vom [Datum] bis [Datum] nach Madagaskar und suche 1 bis 3 Personen, um ein Auto mit Fahrer zu teilen: 50 € pro Tag für das Auto, durch uns geteilt, plus Kraftstoff und Maut. Geplante Route: [Route]. Meine Daten sind [fest / flexibel]. Bei Interesse schreibt mir! Infos zum Fahrer: {url}', copier: 'Text kopieren', copie: 'Kopiert!',
+    ], franc: 'Ehrlich gesagt: Patrick hat nicht immer andere Reisende im selben Zeitraum. Je flexibler Reisedaten und Route sind, desto besser stehen die Chancen.',
+    msgH: 'Der Text zum Kopieren', msgP: 'Ersetzen Sie die Angaben in Klammern und veröffentlichen Sie den Text.', msg: 'Hallo, ich reise vom [Datum] bis [Datum] nach Madagaskar und suche 1 bis 3 Personen, um ein Auto mit Fahrer zu teilen: 50 € pro Tag für das Auto, durch uns geteilt, plus Kraftstoff und Maut. Geplante Route: [Route]. Meine Reisedaten sind [fest / flexibel]. Bei Interesse schreibt mir! Infos zum Fahrer: {url}', copier: 'Text kopieren', copie: 'Kopiert!',
     accordH: 'Was Sie vor der Abreise klären sollten', accord: ['Das Tempo: Aufbruch bei Tagesanbruch oder ausschlafen, wandern oder Strand.', 'Wie Kraftstoff und Maut geteilt werden und wer das Geld auslegt.', 'Was passiert, wenn jemand absagt: Die 50 € pro Tag teilen sich dann die übrigen Reisenden.', 'Das Gepäck: Zu viert nehmen Sie besser weiche Taschen als große Koffer.', 'Ein Videoanruf, bevor Sie zusagen. Und geben Sie Ihren Reiseplan jemandem zu Hause.'],
     circuitsH: 'Routen, die sich gut teilen lassen', faqH: 'Häufige Fragen', faq: [
       ['Kann ich allein mit Patrick reisen?', 'Ja. Sie zahlen dann die vollen 50 € pro Tag plus Kraftstoff und Maut.'],
       ['Wie viele Personen passen ins Auto?', 'Höchstens vier Fahrgäste, zusätzlich zu Patrick.'],
       ['Kann man auch nur einen Teil der Route teilen?', 'Das ist möglich, wenn die Etappen passen, zum Beispiel zwischen Antananarivo und dem Isalo auf der RN7. Fragen Sie in Ihrer Nachricht: Patrick sagt Ihnen, was machbar ist.'],
-    ], ctaH: 'Stehen Ihre Daten schon fest?', ctaP: 'Schreiben Sie Patrick auf Englisch oder Französisch: Er sagt Ihnen, ob er frei ist und ob eine passende Anfrage vorliegt.', ctaBtn: 'Meine Daten per WhatsApp senden', wa: 'Hello Tripack, I would like to share the car with other travellers. My dates: … My route: … Number of people: … My language: German (from your German website)',
+    ], ctaH: 'Stehen Ihre Reisedaten schon fest?', ctaP: 'Schreiben Sie Patrick auf Englisch oder Französisch: Er sagt Ihnen, ob er frei ist und ob eine passende Anfrage vorliegt.', ctaBtn: 'Reisedaten per WhatsApp senden', wa: 'Hello Tripack, I would like to share the car with other travellers. My dates: … My route: … Number of people: … My language: German (from your German website)',
   },
   it: {
     title: 'Dividere un autista in Madagascar e spendere meno', desc: 'Viaggiate da soli o in due in Madagascar? Dividete auto e autista: 50 € al giorno diviso 2, 3 o 4. Prezzi, messaggio da copiare e consigli.',

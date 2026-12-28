@@ -62,7 +62,7 @@ const eur = (n: number, dec: number) => { const v = n.toFixed(dec).replace(/\.00
       <ul>{p.accord.map((x) => <li>{x}</li>)}</ul>
 
       <h2>{p.circuitsH}</h2>
-      <ul>{itins.map((it) => <li><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.title}</a> ({it.duree})</li>)}</ul>
+      <ul>{itins.map((it) => <li><a href={L(lang, `/itineraires/${it.slug}/`)}>{it.title}</a><br /><span class="muted">{it.duree}</span></li>)}</ul>
 
       <h2>{p.faqH}</h2>
       {p.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
@@ -80,6 +80,7 @@ const eur = (n: number, dec: number) => { const v = n.toFixed(dec).replace(/\.00
 </Base>
 <style>
   .a-copier { width: 100%; padding: 1rem 1.1rem; font: inherit; line-height: 1.5; color: var(--encre); background: #fff; border: 1px solid rgb(31 26 23 / .25); border-radius: 12px; resize: vertical; }
+  @media (max-width: 640px) { .a-copier { min-height: 21rem; } }
 </style>
 <script>
   const b = document.getElementById('copier-annonce') as HTMLButtonElement | null;
