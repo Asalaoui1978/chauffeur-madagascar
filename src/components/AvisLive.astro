@@ -1,15 +1,26 @@
 ---
 // Avis déposés sur le site et validés (base D1, voir worker/index.js), chargés à l'affichage.
+// Un avis écrit dans une autre langue s'affiche traduit (src/data/i18n/avis-traductions.json, clé = id de l'avis), toujours signalé et avec l'original à un clic.
 // max : nombre d'avis montrés ; sauf : identifiants à ne pas montrer ici.
 import { parseUrl } from '../i18n';
 import { avisUi } from '../i18n/avis';
+import traductions from '../data/i18n/avis-traductions.json';
 interface Props { max?: number; sauf?: number[] }
 const { max = 100, sauf = [] } = Astro.props;
 const { lang } = parseUrl(Astro.url);
 const ui = avisUi[lang];
+const langues = new Intl.DisplayNames([lang], { type: 'language' });
+const trad = {
+  fr: { note: (l: string) => `Traduit, original en ${l}`, orig: "Voir l'original", retour: 'Voir la traduction' },
+  en: { note: (l: string) => `Translated, original in ${l}`, orig: 'See the original', retour: 'See the translation' },
+  de: { note: (l: string) => `Übersetzt, Original auf ${l}`, orig: 'Original anzeigen', retour: 'Übersetzung anzeigen' },
+  it: { note: (l: string) => `Tradotto, originale in ${l}`, orig: "Vedere l'originale", retour: 'Vedere la traduzione' },
+  es: { note: (l: string) => `Traducido, original en ${l}`, orig: 'Ver el original', retour: 'Ver la traducción' },
+}[lang];
+const notes = Object.fromEntries(['fr', 'en', 'de', 'it', 'es'].map((l) => [l, trad.note(langues.of(l) ?? l)]));
 const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a client of Patrick’s who then built this website', de: 'Kunde von Patrick und danach Ersteller dieser Website', it: 'cliente di Patrick, poi creatore di questo sito', es: 'cliente de Patrick y después creador de este sitio' }[lang];
 ---
-<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)}></div>
+<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)} data-trad={JSON.stringify(traductions[lang])} data-notes={JSON.stringify(notes)} data-orig={trad.orig} data-retour={trad.retour}></div>
 
 <script>
   const box = document.querySelector<HTMLElement>('[data-avis-live]');
@@ -20,21 +31,45 @@ const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a cl
       const liste = tous.filter((a) => !sauf.includes(a.id)).slice(0, Number(box.dataset.max));
       if (!liste.length) return;
       const mois = JSON.parse(box.dataset.months || '[]') as string[];
+      const lg = box.dataset.lang || 'fr';
+      const trads = JSON.parse(box.dataset.trad || '{}') as Record<string, { texte: string; voyage?: string }>;
+      const notes = JSON.parse(box.dataset.notes || '{}') as Record<string, string>;
+      // Le pays est saisi librement (« España », « FR »…) : on l'affiche dans la langue de la page
       const nomPays = (p: string) => {
-        if (!/^[A-Z]{2}$/.test(p)) return p;
-        try { return new Intl.DisplayNames([box.dataset.lang || 'fr'], { type: 'region' }).of(p) || p; } catch { return p; }
+        try {
+          const ici = new Intl.DisplayNames([lg], { type: 'region' });
+          if (/^[A-Z]{2}$/.test(p)) return ici.of(p) || p;
+          for (const l of ['fr', 'en', 'de', 'it', 'es']) {
+            const noms = new Intl.DisplayNames([l], { type: 'region' });
+            for (const c of ['FR', 'ES', 'DE', 'IT', 'BE', 'CH', 'GB', 'US', 'CA', 'AT', 'NL', 'PT', 'IE', 'LU', 'MG', 'RE', 'MU', 'AU', 'PL', 'CZ', 'SE', 'DK', 'NO']) if (noms.of(c)?.toLowerCase() === p.trim().toLowerCase()) return ici.of(c) || p;
+          }
+        } catch { /* navigateur ancien */ }
+        return p;
       };
       for (const a of liste) {
         const fig = document.createElement('figure'); fig.className = 'avis-card';
-        const q = document.createElement('blockquote'); q.lang = a.langue; q.style.whiteSpace = 'pre-line';
-        q.textContent = `${a.note ? '★'.repeat(a.note) + ' ' : ''}« ${String(a.texte).trim()} »`;
+        const q = document.createElement('blockquote'); q.style.whiteSpace = 'pre-line';
+        const t = a.langue !== lg ? trads[a.id] : undefined;
+        const montrer = (traduit: boolean) => {
+          q.lang = traduit ? lg : a.langue;
+          q.textContent = `${a.note ? '★'.repeat(a.note) + ' ' : ''}« ${String(traduit && t ? t.texte : a.texte).trim()} »`;
+        };
+        montrer(!!t);
         const cap = document.createElement('figcaption');
         const b = document.createElement('strong'); b.textContent = a.prenom;
         const sp = document.createElement('span'); sp.className = 'muted';
         const [y, m] = String(a.mois || '').split('-');
-        const details = [a.voyage, m ? `${mois[Number(m) - 1]} ${y}` : ''].filter(Boolean).join(', ');
+        const details = [t?.voyage ?? a.voyage, m ? `${mois[Number(m) - 1]} ${y}` : ''].filter(Boolean).join(', ');
         sp.textContent = (a.mention === 'createur' ? ` · ${box.dataset.createur}` : '') + (details ? ` · ${box.dataset.trip} : ${details}` : '');
-        cap.append(b, `, ${nomPays(a.pays)}`, sp); fig.append(q, cap); box.append(fig);
+        cap.append(b, `, ${nomPays(a.pays)}`, sp); fig.append(q, cap);
+        if (t) {
+          let traduit = true;
+          const p = document.createElement('p'); p.className = 'avis-trad muted';
+          const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = box.dataset.orig || '';
+          bt.addEventListener('click', () => { traduit = !traduit; montrer(traduit); bt.textContent = (traduit ? box.dataset.orig : box.dataset.retour) || ''; });
+          p.append(`${notes[a.langue] ?? ''} · `, bt); fig.append(p);
+        }
+        box.append(fig);
       }
       document.getElementById('avis-vide')?.remove();
     }).catch(() => {});
