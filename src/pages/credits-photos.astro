@@ -1,6 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import { photos, photoPage } from '../data/photos';
+import licences from '../data/wm-licences.json';
+
+const infos = licences as unknown as Record<string, [string, string]>;
+const licenceUrl = (l: string) => l === 'CC0' ? 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr' : `https://creativecommons.org/licenses/${l.slice(3, l.lastIndexOf(' ')).toLowerCase()}/${l.slice(l.lastIndexOf(' ') + 1)}/deed.fr`;
+// Une ligne par photo Wikimedia (les photos de voyage avec Tripack ont une source locale)
+const libres = Object.values(photos).filter((p, i, t) => photoPage(p) && t.findIndex((x) => x.file === p.file) === i)
+  .map((p) => ({ alt: p.alt, page: photoPage(p)!, auteur: infos[p.file!]?.[0] ?? p.author, licence: infos[p.file!]?.[1] }));
 ---
 <Base translated={false} title="Crédits photos" description="Crédits des photographies d'illustration utilisées sur le site, issues de Wikimedia Commons.">
   <section class="hero small">
@@ -11,12 +18,13 @@ import { photos, photoPage } from '../data/photos';
   </section>
   <section class="section">
     <div class="container narrow">
-      <p>Les photos d'illustration de ce site proviennent de <a href="https://commons.wikimedia.org">Wikimedia Commons</a> et sont publiées sous licences Creative Commons (CC BY, CC BY-SA) ou dans le domaine public. La licence exacte de chaque photo est indiquée sur sa page Wikimedia, accessible en cliquant sur son nom.</p>
+      <p>Les photos ci-dessous viennent de <a href="https://commons.wikimedia.org">Wikimedia Commons</a>. Elles ont été redimensionnées, et parfois recadrées. Chaque titre mène à la photo d'origine.</p>
       <ul>
-        {Object.values(photos).map((p) => (
-          <li>{p.alt} : {photoPage(p) ? <a href={photoPage(p)} target="_blank" rel="noopener">{p.author}</a> : p.author}</li>
+        {libres.map((p) => (
+          <li><a href={p.page} target="_blank" rel="noopener">{p.alt}</a> : {p.auteur}{p.licence && <>, <a href={licenceUrl(p.licence)} target="_blank" rel="license noopener">{p.licence}</a></>}</li>
         ))}
       </ul>
+      <p>Les autres photos et les vidéos ont été prises pendant les voyages avec Tripack.</p>
       <h2>Carte touristique</h2>
       <p>La <a href="/carte/#carte-touristique">carte touristique</a> reprend plusieurs des photos ci-dessus, recadrées, chacune sous sa licence d'origine, ainsi que :</p>
       <ul>
@@ -25,7 +33,6 @@ import { photos, photoPage } from '../data/photos';
         <li>Fossa, forêt de Kirindy : <a href="https://commons.wikimedia.org/wiki/File:Fossa,_Kirindy,_Madagascar_(21082532846).jpg" target="_blank" rel="noopener">Rod Waddington</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.fr" rel="license noopener">CC BY-SA 2.0</a></li>
         <li>Pictogrammes : <a href="https://game-icons.net" target="_blank" rel="noopener">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/deed.fr" rel="license noopener">CC BY 3.0</a>. Le lémurien et les animaux marins sont des dessins originaux.</li>
       </ul>
-      <p class="muted">Les photos de Tripack et de ses voyages seront ajoutées prochainement.</p>
     </div>
   </section>
 </Base>
