@@ -16,7 +16,7 @@ const url = new URL(L(lang, '/partager-chauffeur/'), site.url).href;
 const message = p.msg.replace('{url}', url);
 const photo = getPhoto('piste-rouge');
 // Au centime par jour, à l'euro près sur la durée du circuit
-const eur = (n: number, dec: number) => { const v = n.toFixed(dec).replace(/\.00$/, ''); return lang === 'en' ? `€${v}` : `${v.replace('.', ',')} €`; };
+const eur = (n: number, dec: number) => { const v = n.toFixed(dec).replace(/\.00$/, ''); const m = v.replace(/^(\d)(\d{3})(?!\d)/, lang === 'en' ? '$1,$2' : '$1\u202f$2'); return lang === 'en' ? `€${m}` : `${v === m ? v.replace('.', ',') : m} €`; };
 ---
 <Base
   title={p.title}
