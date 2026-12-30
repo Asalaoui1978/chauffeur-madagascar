@@ -1,0 +1,36 @@
+# Test réel des photos d'avis sur le site en ligne (à la demande). Crée un avis « TEST AUTO » en attente, à supprimer ensuite.
+name: Test des photos d'avis
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+      - run: |
+          cat > t.mjs <<'JS'
+          import { chromium } from 'playwright';
+          const H = 'https://chauffeurmadagascar.com';
+          const b = await chromium.launch();
+          const p = await b.newPage({ viewport: { width: 390, height: 850 } });
+          await p.addInitScript(() => localStorage.setItem('interne', '1'));
+          const err = [], envois = []; p.on('pageerror', (e) => err.push(e.message));
+          p.on('response', (r) => { if (r.url().endsWith('/api/avis/photo')) envois.push(r.status()); });
+          await p.goto(H + '/avis/', { waitUntil: 'load' });
+          await p.waitForSelector('.avis-card');
+          const debord = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+          const photo = await p.screenshot({ type: 'png' });
+          await p.fill('.avis-form [name=prenom]', 'TEST AUTO'); await p.fill('.avis-form [name=pays]', 'Test');
+          await p.fill('.avis-form [name=texte]', 'Test automatique, à supprimer'); await p.click('label[for=note5]');
+          await p.setInputFiles('.ph-choix', [1, 2].map((n) => ({ name: `${n}.png`, mimeType: 'image/png', buffer: photo })));
+          await p.waitForFunction(() => document.querySelectorAll('.ph-liste button').length === 2);
+          await p.check('.avis-form [name=accord]'); await p.check('.ph-ok'); await p.waitForTimeout(4200);
+          await p.click('.avis-form button[type=submit]');
+          await p.waitForSelector('.avis-msg.ok', { timeout: 20000 });
+          const msg = await p.textContent('.avis-msg');
+          console.log('AVIS', msg, 'photos', JSON.stringify(envois), 'débordement', debord, 'erreurs', err);
+          await b.close(); process.exit(envois.join() === '200,200' && debord <= 0 && !err.length ? 0 : 1);
+          JS
+          node t.mjs

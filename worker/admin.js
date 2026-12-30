@@ -2,6 +2,7 @@
 // - /admin/devis : demandes et statistiques ; /admin/devis?id=5 : fiche, réponse, notes
 // - /admin/avis : modération des avis ; connexion, invitations et mots de passe : voir comptes.js
 import { clean, esc, sha, jeton, document, vers, STYLE } from './outils.js';
+import { photoAdmin } from './photos.js';
 import { MODELES } from './modeles.js';
 import { ouvrirSession, connexion, inscription, compte, sortir } from './comptes.js';
 
@@ -38,6 +39,7 @@ export async function admin(request, env, url) {
   if (url.pathname === '/admin/sortir') return sortir(request, env);
   const ctx = await ouvrirSession(request, env, url);
   if (!ctx) return connexion(request, env, url, page);
+  if (url.pathname.startsWith('/admin/photo/')) return photoAdmin(env, url);
   if (url.pathname === '/admin/avis') return avis(request, env, ctx);
   if (url.pathname === '/admin/compte') return compte(request, env, url, ctx, page);
   if (url.pathname === '/admin/devis') {
@@ -54,16 +56,19 @@ async function avis(request, env, ctx) {
     const id = parseInt(f.get('id'), 10);
     const action = f.get('action');
     if (id && ['publie', 'refuse', 'en_attente'].includes(action)) await env.DB.prepare('UPDATE avis SET statut = ? WHERE id = ?').bind(action, id).run();
-    if (id && action === 'supprimer') await env.DB.prepare('DELETE FROM avis WHERE id = ?').bind(id).run();
+    if (id && action === 'supprimer') await env.DB.batch([env.DB.prepare('DELETE FROM avis_photos WHERE avis_id = ?').bind(id), env.DB.prepare('DELETE FROM avis WHERE id = ?').bind(id)]);
+    if (id && action === 'photo') await env.DB.prepare('DELETE FROM avis_photos WHERE id = ?').bind(id).run();
     return vers('/admin/avis');
   }
   const { results } = await env.DB.prepare("SELECT * FROM avis ORDER BY CASE statut WHEN 'en_attente' THEN 0 WHEN 'publie' THEN 1 ELSE 2 END, cree DESC LIMIT 200").all();
+  const { results: photos } = await env.DB.prepare('SELECT id, avis_id FROM avis_photos ORDER BY id').all();
+  const galerie = (a) => photos.filter((p) => p.avis_id === a.id).map((p, i) => `<figure><a href="/admin/photo/${p.id}.jpg" target="_blank" rel="noopener"><img src="/admin/photo/${p.id}-mini.jpg" alt="Photo ${i + 1} de ${esc(a.prenom)}" loading="lazy"></a>${bouton(p.id, 'photo', '🗑 Retirer', 'Supprimer définitivement cette photo ?')}</figure>`).join('');
   const lignes = results.map((a) => `<article class="${esc(a.statut)}">
     <p><b>${esc(a.prenom)}</b>, ${esc(a.pays)} · ${esc(a.voyage || '')} ${esc(a.mois || '')} · ${a.note ? '★'.repeat(a.note) : ''} · <i>${esc(a.langue)}</i> · reçu le ${quand(a.cree)} · <b>${esc(a.statut.replace('_', ' '))}</b></p>
-    <blockquote>${esc(a.texte)}</blockquote>
+    <blockquote>${esc(a.texte)}</blockquote><div class="b">${galerie(a)}</div>
     <div class="b">${a.statut !== 'publie' ? bouton(a.id, 'publie', '✅ Publier') : bouton(a.id, 'en_attente', '↩︎ Retirer du site')}${a.statut !== 'refuse' ? bouton(a.id, 'refuse', '🚫 Refuser') : ''}${bouton(a.id, 'supprimer', '🗑 Supprimer', 'Supprimer définitivement cet avis ?')}</div>
   </article>`).join('') || '<p>Aucun avis pour l’instant.</p>';
-  return page(ctx, 'Avis des voyageurs', `<p>Un avis n’apparaît sur le site qu’après « Publier ». Il s’affiche alors sur la page Avis dans les 5 minutes.</p>${lignes}`);
+  return page(ctx, 'Avis des voyageurs', `<p>Un avis n’apparaît sur le site qu’après « Publier ». Il s’affiche alors sur la page Avis dans les 5 minutes, avec ses photos. Retirez d’abord les photos à ne pas montrer, par exemple si un enfant est reconnaissable et que vous avez un doute sur l’accord des parents.</p>${lignes}`);
 }
 
 async function modifierDevis(request, env, url, ctx) {

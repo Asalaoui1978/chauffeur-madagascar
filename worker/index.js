@@ -1,12 +1,14 @@
 // Worker du site : sert les pages statiques (dist/) et gère les avis des voyageurs.
 // - POST /api/avis : dépôt d'un avis (mis en attente, jamais publié sans validation)
 // - GET  /api/avis : avis validés (affichés sur la page Avis)
+// - POST /api/avis/photo, GET /photos-avis/<id>.jpg : photos jointes aux avis (worker/photos.js)
 // - POST /api/devis : demande de devis (table devis, effacée après 12 mois) ; POST /api/compteur : visites anonymes
 // - /message/<jeton> : conversation privée avec un voyageur (worker/message.js)
 // - /admin/... : espace de Patrick et Alexandre (devis, avis, accès), voir worker/admin.js
 
 import { clean, jeton, sha } from './outils.js';
 import { admin } from './admin.js';
+import { ajouterPhoto, photoPublique } from './photos.js';
 import { message } from './message.js';
 
 const HOTE = 'chauffeurmadagascar.com';
@@ -30,9 +32,10 @@ async function deposer(request, env) {
   const ipHash = (await sha(ip + (env.SEL || 'tripack'))).slice(0, 16);
   const { n } = await env.DB.prepare("SELECT count(*) AS n FROM avis WHERE ip_hash = ? AND cree > datetime('now', '-1 day')").bind(ipHash).first();
   if (n >= 5) return json({ ok: false, erreur: 'limite' }, 429);
-  await env.DB.prepare('INSERT INTO avis (prenom, pays, voyage, mois, note, texte, langue, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
-    .bind(avis.prenom, avis.pays, avis.voyage || null, avis.mois || null, avis.note, avis.texte, avis.langue, ipHash).run();
-  return json({ ok: true });
+  const secret = jeton();
+  await env.DB.prepare('INSERT INTO avis (prenom, pays, voyage, mois, note, texte, langue, ip_hash, jeton) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
+    .bind(avis.prenom, avis.pays, avis.voyage || null, avis.mois || null, avis.note, avis.texte, avis.langue, ipHash, secret).run();
+  return json({ ok: true, photos: secret });
 }
 
 // Demande de devis : enregistrée dans la base, effacée au bout de 12 mois
@@ -77,7 +80,11 @@ async function compter(request, env) {
 }
 
 async function publies(env) {
-  const { results } = await env.DB.prepare("SELECT id, prenom, pays, voyage, mois, note, texte, langue, mention FROM avis WHERE statut = 'publie' ORDER BY cree DESC LIMIT 100").all();
+  const [{ results }, photos] = await env.DB.batch([
+    env.DB.prepare("SELECT id, prenom, pays, voyage, mois, note, texte, langue, mention FROM avis WHERE statut = 'publie' ORDER BY cree DESC LIMIT 100"),
+    env.DB.prepare("SELECT p.id, p.avis_id, p.largeur, p.hauteur FROM avis_photos p JOIN avis a ON a.id = p.avis_id WHERE a.statut = 'publie' ORDER BY p.id"),
+  ]);
+  for (const a of results) a.photos = photos.results.filter((p) => p.avis_id === a.id).map((p) => ({ id: p.id, l: p.largeur, h: p.hauteur }));
   return new Response(JSON.stringify(results), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
 }
 
@@ -92,6 +99,8 @@ export default {
     try {
       if (url.pathname === '/api/avis' && request.method === 'POST') return await deposer(request, env);
       if (url.pathname === '/api/avis' && request.method === 'GET') return await publies(env);
+      if (url.pathname === '/api/avis/photo' && request.method === 'POST') return await ajouterPhoto(request, env);
+      if (url.pathname.startsWith('/photos-avis/')) return await photoPublique(env, url);
       if (url.pathname === '/api/devis' && request.method === 'POST') return await devis(request, env);
       if (url.pathname === '/api/compteur' && request.method === 'POST') return await compter(request, env);
       if (url.pathname.startsWith('/message/')) return await message(request, env, url);

@@ -9,14 +9,14 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 
 const T = {
-  fr: { ok: 'Merci ! Votre avis est bien reçu. Il apparaîtra sur cette page après relecture.', err: "L'envoi n'a pas fonctionné. Vous pouvez l'envoyer par WhatsApp, il est déjà rédigé :", wa: 'Envoyer par WhatsApp', wait: 'Envoi…', name: 'Prénom', country: 'Pays ou ville', trip: 'Circuit (ex. RN7, 12 jours)', month: 'Mois du voyage', rating: 'Note', text: 'Votre avis', consent: "J'accepte que mon avis soit publié sur ce site avec mon prénom et mon pays.", send: 'Envoyer mon avis', how: "Votre avis est relu par Patrick avant d'être publié sur cette page.", head: 'Bonjour Patrick, voici mon avis pour le site (je suis d’accord pour qu’il soit publié) :', l_name: 'Prénom', l_country: 'Pays', l_trip: 'Circuit', l_month: 'Mois', l_rating: 'Note' },
-  en: { ok: 'Thank you! Your review has been received. It will appear on this page once it has been read.', err: 'Sending failed. You can send it on WhatsApp instead, it is already written:', wa: 'Send on WhatsApp', wait: 'Sending…', name: 'First name', country: 'Country or city', trip: 'Route (e.g. RN7, 12 days)', month: 'Month of the trip', rating: 'Rating', text: 'Your review', consent: 'I agree that my review may be published on this site with my first name and country.', send: 'Send my review', how: "Patrick reads every review before it is published on this page.", head: 'Hi Patrick, here is my review for the website (I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  de: { ok: 'Vielen Dank! Ihre Bewertung ist angekommen. Sie erscheint auf dieser Seite, sobald sie gelesen wurde.', err: 'Das Senden hat nicht funktioniert. Sie können sie per WhatsApp schicken, sie ist bereits geschrieben:', wa: 'Per WhatsApp senden', wait: 'Wird gesendet…', name: 'Vorname', country: 'Land oder Stadt', trip: 'Route (z. B. RN7, 12 Tage)', month: 'Reisemonat', rating: 'Bewertung', text: 'Ihre Bewertung', consent: 'Ich bin einverstanden, dass meine Bewertung mit Vornamen und Land auf dieser Website veröffentlicht wird.', send: 'Bewertung senden', how: "Patrick liest jede Bewertung, bevor sie auf dieser Seite veröffentlicht wird.", head: 'Hi Patrick, here is my review for the website (from your German website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  it: { ok: 'Grazie! La vostra recensione è arrivata. Apparirà su questa pagina dopo la lettura.', err: "L'invio non è riuscito. Potete inviarla su WhatsApp, è già scritta:", wa: 'Invia su WhatsApp', wait: 'Invio…', name: 'Nome', country: 'Paese o città', trip: 'Itinerario (es. RN7, 12 giorni)', month: 'Mese del viaggio', rating: 'Voto', text: 'La vostra recensione', consent: 'Accetto che la mia recensione sia pubblicata su questo sito con il mio nome e il mio paese.', send: 'Invia la recensione', how: "Patrick legge ogni recensione prima di pubblicarla su questa pagina.", head: 'Hi Patrick, here is my review for the website (from your Italian website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
-  es: { ok: '¡Gracias! Hemos recibido su opinión. Aparecerá en esta página después de leerla.', err: 'El envío no ha funcionado. Puede enviarla por WhatsApp, ya está redactada:', wa: 'Enviar por WhatsApp', wait: 'Enviando…', name: 'Nombre', country: 'País o ciudad', trip: 'Recorrido (p. ej. RN7, 12 días)', month: 'Mes del viaje', rating: 'Nota', text: 'Su opinión', consent: 'Acepto que mi opinión se publique en este sitio con mi nombre y mi país.', send: 'Enviar mi opinión', how: "Patrick lee cada opinión antes de publicarla en esta página.", head: 'Hi Patrick, here is my review for the website (from your Spanish website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  fr: { ph: "Vos photos du voyage (facultatif, 4 maximum)", phOk: "Ces photos sont les miennes, les personnes reconnaissables sont d’accord (les parents pour les enfants), et j’accepte qu’elles soient publiées sur ce site avec mon avis.", phWait: "Envoi des photos…", phErr: "Votre avis est bien reçu, mais certaines photos n’ont pas pu être envoyées. Vous pouvez les envoyer à Patrick sur WhatsApp.", phLire: "Cette photo ne peut pas être lue. Choisissez une photo JPEG, PNG ou WebP.", phMax: "Seules les 4 premières photos sont gardées.", phOter: "Retirer la photo", ok: 'Merci ! Votre avis est bien reçu. Il apparaîtra sur cette page après relecture.', err: "L'envoi n'a pas fonctionné. Vous pouvez l'envoyer par WhatsApp, il est déjà rédigé :", wa: 'Envoyer par WhatsApp', wait: 'Envoi…', name: 'Prénom', country: 'Pays ou ville', trip: 'Circuit (ex. RN7, 12 jours)', month: 'Mois du voyage', rating: 'Note', text: 'Votre avis', consent: "J'accepte que mon avis soit publié sur ce site avec mon prénom et mon pays.", send: 'Envoyer mon avis', how: "Votre avis est relu par Patrick avant d'être publié sur cette page.", head: 'Bonjour Patrick, voici mon avis pour le site (je suis d’accord pour qu’il soit publié) :', l_name: 'Prénom', l_country: 'Pays', l_trip: 'Circuit', l_month: 'Mois', l_rating: 'Note' },
+  en: { ph: "Your trip photos (optional, 4 maximum)", phOk: "These photos are mine, the people who can be recognised agree (parents for children), and I agree to their publication on this site with my review.", phWait: "Sending photos…", phErr: "Your review has been received, but some photos could not be sent. You can send them to Patrick on WhatsApp.", phLire: "This photo cannot be read. Please choose a JPEG, PNG or WebP photo.", phMax: "Only the first 4 photos are kept.", phOter: "Remove photo", ok: 'Thank you! Your review has been received. It will appear on this page once it has been read.', err: 'Sending failed. You can send it on WhatsApp instead, it is already written:', wa: 'Send on WhatsApp', wait: 'Sending…', name: 'First name', country: 'Country or city', trip: 'Route (e.g. RN7, 12 days)', month: 'Month of the trip', rating: 'Rating', text: 'Your review', consent: 'I agree that my review may be published on this site with my first name and country.', send: 'Send my review', how: "Patrick reads every review before it is published on this page.", head: 'Hi Patrick, here is my review for the website (I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  de: { ph: "Ihre Reisefotos (freiwillig, höchstens 4)", phOk: "Diese Fotos sind von mir, die erkennbaren Personen sind einverstanden (bei Kindern die Eltern), und ich stimme der Veröffentlichung mit meiner Bewertung auf dieser Website zu.", phWait: "Fotos werden gesendet…", phErr: "Ihre Bewertung ist angekommen, aber einige Fotos konnten nicht gesendet werden. Sie können sie Patrick per WhatsApp schicken.", phLire: "Dieses Foto kann nicht gelesen werden. Bitte wählen Sie ein Foto in JPEG, PNG oder WebP.", phMax: "Nur die ersten 4 Fotos werden übernommen.", phOter: "Foto entfernen", ok: 'Vielen Dank! Ihre Bewertung ist angekommen. Sie erscheint auf dieser Seite, sobald sie gelesen wurde.', err: 'Das Senden hat nicht funktioniert. Sie können sie per WhatsApp schicken, sie ist bereits geschrieben:', wa: 'Per WhatsApp senden', wait: 'Wird gesendet…', name: 'Vorname', country: 'Land oder Stadt', trip: 'Route (z. B. RN7, 12 Tage)', month: 'Reisemonat', rating: 'Bewertung', text: 'Ihre Bewertung', consent: 'Ich bin einverstanden, dass meine Bewertung mit Vornamen und Land auf dieser Website veröffentlicht wird.', send: 'Bewertung senden', how: "Patrick liest jede Bewertung, bevor sie auf dieser Seite veröffentlicht wird.", head: 'Hi Patrick, here is my review for the website (from your German website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  it: { ph: "Le vostre foto del viaggio (facoltativo, massimo 4)", phOk: "Queste foto sono mie, le persone riconoscibili sono d’accordo (i genitori per i bambini) e accetto che siano pubblicate su questo sito con la mia recensione.", phWait: "Invio delle foto…", phErr: "La vostra recensione è arrivata, ma alcune foto non sono state inviate. Potete inviarle a Patrick su WhatsApp.", phLire: "Questa foto non può essere letta. Scegliete una foto JPEG, PNG o WebP.", phMax: "Vengono conservate solo le prime 4 foto.", phOter: "Togliere la foto", ok: 'Grazie! La vostra recensione è arrivata. Apparirà su questa pagina dopo la lettura.', err: "L'invio non è riuscito. Potete inviarla su WhatsApp, è già scritta:", wa: 'Invia su WhatsApp', wait: 'Invio…', name: 'Nome', country: 'Paese o città', trip: 'Itinerario (es. RN7, 12 giorni)', month: 'Mese del viaggio', rating: 'Voto', text: 'La vostra recensione', consent: 'Accetto che la mia recensione sia pubblicata su questo sito con il mio nome e il mio paese.', send: 'Invia la recensione', how: "Patrick legge ogni recensione prima di pubblicarla su questa pagina.", head: 'Hi Patrick, here is my review for the website (from your Italian website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
+  es: { ph: "Sus fotos del viaje (opcional, 4 como máximo)", phOk: "Estas fotos son mías, las personas reconocibles están de acuerdo (los padres en el caso de los niños) y acepto que se publiquen en este sitio con mi opinión.", phWait: "Enviando las fotos…", phErr: "Hemos recibido su opinión, pero algunas fotos no se han podido enviar. Puede enviárselas a Patrick por WhatsApp.", phLire: "Esta foto no se puede leer. Elija una foto JPEG, PNG o WebP.", phMax: "Solo se conservan las 4 primeras fotos.", phOter: "Quitar la foto", ok: '¡Gracias! Hemos recibido su opinión. Aparecerá en esta página después de leerla.', err: 'El envío no ha funcionado. Puede enviarla por WhatsApp, ya está redactada:', wa: 'Enviar por WhatsApp', wait: 'Enviando…', name: 'Nombre', country: 'País o ciudad', trip: 'Recorrido (p. ej. RN7, 12 días)', month: 'Mes del viaje', rating: 'Nota', text: 'Su opinión', consent: 'Acepto que mi opinión se publique en este sitio con mi nombre y mi país.', send: 'Enviar mi opinión', how: "Patrick lee cada opinión antes de publicarla en esta página.", head: 'Hi Patrick, here is my review for the website (from your Spanish website, I agree to it being published):', l_name: 'First name', l_country: 'Country', l_trip: 'Route', l_month: 'Month', l_rating: 'Rating' },
 }[lang];
 ---
-<form class="devis avis-form" data-lang={lang} data-ok={T.ok} data-err={T.err} data-wait={T.wait} data-wa={site.whatsapp} data-head={T.head} data-labels={JSON.stringify([T.l_name, T.l_country, T.l_trip, T.l_month, T.l_rating])}>
+<form class="devis avis-form" data-lang={lang} data-ok={T.ok} data-err={T.err} data-wait={T.wait} data-wa={site.whatsapp} data-head={T.head} data-photos={JSON.stringify([T.phWait, T.phErr, T.phLire, T.phMax, T.phOter])} data-labels={JSON.stringify([T.l_name, T.l_country, T.l_trip, T.l_month, T.l_rating])}>
   <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" />
   <div class="row2">
     <label>{T.name}<input name="prenom" required maxlength="40" autocomplete="given-name" /></label>
@@ -31,6 +31,10 @@ const T = {
     {[5, 4, 3, 2, 1].map((n) => (<><input type="radio" name="note" id={`note${n}`} value={n} required={n === 5} /><label for={`note${n}`} title={`${n}/5`}>★</label></>))}
   </fieldset>
   <label>{T.text}<textarea name="texte" required rows="6" maxlength="2000"></textarea></label>
+  <label>{T.ph}<input type="file" class="ph-choix" accept="image/jpeg,image/png,image/webp" multiple /></label>
+  <div class="ph-liste" hidden></div>
+  <p class="ph-info muted" role="status"></p>
+  <label class="check ph-accord" hidden><input type="checkbox" class="ph-ok" /> {T.phOk}</label>
   <label class="check"><input type="checkbox" name="accord" required /> {T.consent}</label>
   <button class="btn btn-primary" type="submit">{T.send}</button>
   <p class="muted" style="font-size:.9rem">{T.how}</p>
@@ -44,6 +48,53 @@ const T = {
     const msg = f.querySelector<HTMLElement>('.avis-msg')!;
     const wa = f.querySelector<HTMLElement>('.avis-wa')!;
     const btn = f.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const [phWait, phErr, phLire, phMax, phOter] = JSON.parse(f.dataset.photos || '[]') as string[];
+    const choix = f.querySelector<HTMLInputElement>('.ph-choix')!;
+    const vignettes = f.querySelector<HTMLElement>('.ph-liste')!;
+    const info = f.querySelector<HTMLElement>('.ph-info')!;
+    const accordPhotos = f.querySelector<HTMLInputElement>('.ph-ok')!;
+    type Photo = { grande: string; mini: string; largeur: number; hauteur: number };
+    let photos: Photo[] = [];
+    // Réduit la photo et la réencode : plus légère, et sans position GPS
+    const reduire = (img: ImageBitmap, cote: number, max: number): { b64: string; l: number; h: number } => {
+      const k = Math.min(1, cote / Math.max(img.width, img.height));
+      const c = document.createElement('canvas');
+      c.width = Math.max(1, Math.round(img.width * k)); c.height = Math.max(1, Math.round(img.height * k));
+      const x = c.getContext('2d')!;
+      x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+      for (const q of [0.82, 0.7, 0.55, 0.4]) {
+        const b64 = c.toDataURL('image/jpeg', q).split(',')[1] ?? '';
+        if (b64.length > 200 && b64.length <= max) return { b64, l: c.width, h: c.height };
+      }
+      if (cote < 300) throw new Error('taille');
+      return reduire(img, Math.round(cote * 0.7), max);
+    };
+    const afficher = () => {
+      vignettes.replaceChildren(...photos.map((p, i) => {
+        const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', `${phOter} ${i + 1}`);
+        const im = document.createElement('img'); im.src = `data:image/jpeg;base64,${p.mini}`; im.alt = '';
+        const s = document.createElement('span'); s.textContent = '✕'; s.setAttribute('aria-hidden', 'true');
+        b.append(im, s); b.addEventListener('click', () => { photos.splice(i, 1); info.textContent = ''; afficher(); choix.focus(); });
+        return b;
+      }));
+      vignettes.hidden = !photos.length;
+      accordPhotos.required = photos.length > 0;
+      f.querySelector<HTMLElement>('.ph-accord')!.hidden = !photos.length;
+    };
+    choix.addEventListener('change', async () => {
+      const fichiers = [...(choix.files || [])];
+      choix.value = ''; info.textContent = ''; btn.disabled = true;
+      for (const fichier of fichiers) {
+        if (photos.length >= 4) { info.textContent = phMax ?? ''; break; }
+        try {
+          const img = await createImageBitmap(fichier);
+          const g = reduire(img, 1600, 700000), m = reduire(img, 480, 110000);
+          img.close();
+          photos.push({ grande: g.b64, mini: m.b64, largeur: g.l, hauteur: g.h });
+        } catch { info.textContent = phLire ?? ''; }
+      }
+      btn.disabled = false; afficher();
+    });
     f.addEventListener('submit', async (e) => {
       e.preventDefault();
       const d = new FormData(f);
@@ -65,9 +116,21 @@ const T = {
           body: JSON.stringify({ ...Object.fromEntries(d), note, accord: d.get('accord') === 'on', langue: f.dataset.lang, t: debut }),
         });
         if (!r.ok) throw new Error(String(r.status));
-        f.querySelectorAll('input, textarea, fieldset, button, .muted').forEach((el) => ((el as HTMLElement).hidden = true));
+        // L'avis est enregistré : une photo qui échoue ne doit pas le faire renvoyer
+        let ratees = 0;
+        if (photos.length) {
+          btn.textContent = phWait ?? '';
+          const { photos: jeton } = await r.json().catch(() => ({}));
+          for (const p of photos) {
+            try {
+              const rp = await fetch('/api/avis/photo', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...p, jeton, accord: accordPhotos.checked }) });
+              if (!rp.ok) ratees++;
+            } catch { ratees++; }
+          }
+        }
+        f.querySelectorAll('input, textarea, fieldset, button, .muted, .ph-liste').forEach((el) => ((el as HTMLElement).hidden = true));
         f.querySelectorAll('label, .row2').forEach((el) => ((el as HTMLElement).hidden = true));
-        msg.textContent = f.dataset.ok || '';
+        msg.textContent = (ratees ? phErr : f.dataset.ok) || '';
         msg.className = 'avis-msg ok';
       } catch {
         msg.textContent = f.dataset.err || '';
@@ -85,8 +148,17 @@ const T = {
   .avis-msg.ok { font-weight: 600; color: var(--foret, #2e7d4f); font-size: 1.1rem; }
   .avis-msg.err { font-weight: 600; }
   .avis-form .row2 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .ph-liste { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .avis-form [hidden] { display: none !important; }
+  .ph-info { margin: 0; }
+  .ph-info:empty { display: none; }
+  .ph-liste :global(button) { position: relative; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 10px; }
+  .ph-liste :global(img) { display: block; width: 96px; height: 96px; object-fit: cover; border-radius: 10px; }
+  .ph-liste :global(span) { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; line-height: 28px; text-align: center; border-radius: 50%; background: #1f1a17; color: #fff; }
   .avis-form .check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; }
-  .avis-form .check input { margin-top: .3rem; }
+  .avis-form .check input { width: 20px; height: 20px; flex: none; margin-top: .2rem; }
+  .avis-form .ph-choix { color: transparent; }
+  .ph-choix::file-selector-button { font: inherit; color: #1f1a17; padding: .5rem .9rem; border: 1px solid #8a8178; border-radius: 8px; background: #fff; cursor: pointer; }
   .stars { border: 0; padding: 0; margin: 0; display: inline-flex; flex-direction: row-reverse; justify-content: flex-end; gap: .2rem; }
   .stars legend { font-weight: 600; font-size: .95rem; margin-bottom: .3rem; float: left; width: 100%; }
   .stars input { position: absolute; opacity: 0; width: 1px; height: 1px; }

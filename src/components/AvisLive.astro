@@ -18,13 +18,18 @@ const trad = {
   es: { note: (l: string) => `Traducido, original en ${l}`, orig: 'Ver el original', retour: 'Ver la traducción' },
 }[lang];
 const notes = Object.fromEntries(['fr', 'en', 'de', 'it', 'es'].map((l) => [l, trad.note(langues.of(l) ?? l)]));
+const ph = { fr: ['Photo du voyage de', 'Fermer'], en: ['Trip photo by', 'Close'], de: ['Reisefoto von', 'Schließen'], it: ['Foto del viaggio di', 'Chiudere'], es: ['Foto del viaje de', 'Cerrar'] }[lang];
 const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a client of Patrick’s who then built this website', de: 'Kunde von Patrick und danach Ersteller dieser Website', it: 'cliente di Patrick, poi creatore di questo sito', es: 'cliente de Patrick y después creador de este sitio' }[lang];
 ---
-<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)} data-trad={JSON.stringify(traductions[lang])} data-notes={JSON.stringify(notes)} data-orig={trad.orig} data-retour={trad.retour}></div>
+<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)} data-trad={JSON.stringify(traductions[lang])} data-notes={JSON.stringify(notes)} data-orig={trad.orig} data-retour={trad.retour} data-photo={ph[0]}></div>
+<dialog class="avis-zoom" id="avis-zoom"><button type="button" autofocus>{ph[1]}</button><img alt="" /></dialog>
 
 <script>
   const box = document.querySelector<HTMLElement>('[data-avis-live]');
   if (box) {
+    const zoom = document.getElementById('avis-zoom') as HTMLDialogElement | null;
+    zoom?.addEventListener('click', () => zoom.close()); // le bouton, la photo ou le fond
+    zoom?.addEventListener('close', () => zoom.querySelector('img')!.removeAttribute('src'));
     fetch('/api/avis').then((r) => (r.ok ? r.json() : [])).then((tous: any[]) => {
       if (!Array.isArray(tous)) return;
       const sauf = JSON.parse(box.dataset.sauf || '[]') as number[];
@@ -68,6 +73,23 @@ const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a cl
           const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = box.dataset.orig || '';
           bt.addEventListener('click', () => { traduit = !traduit; montrer(traduit); bt.textContent = (traduit ? box.dataset.orig : box.dataset.retour) || ''; });
           p.append(`${notes[a.langue] ?? ''} · `, bt); fig.append(p);
+        }
+        if (Array.isArray(a.photos) && a.photos.length) {
+          const d = document.createElement('div'); d.className = 'avis-photos';
+          a.photos.forEach((p: { id: number; l: number; h: number }, i: number) => {
+            const n = Number(p.id), grande = `/photos-avis/${n}.jpg`;
+            const lien = document.createElement('a'); lien.href = grande;
+            const im = document.createElement('img'); im.loading = 'lazy'; im.width = 160; im.height = 160;
+            im.src = `/photos-avis/${n}-mini.jpg`; im.alt = `${box.dataset.photo} ${a.prenom} (${i + 1})`;
+            lien.addEventListener('click', (e) => {
+              if (!zoom?.showModal || e.ctrlKey || e.metaKey || e.shiftKey) return;
+              e.preventDefault();
+              const g = zoom.querySelector('img')!;
+              g.width = p.l; g.height = p.h; g.src = grande; g.alt = im.alt; zoom.showModal();
+            });
+            lien.append(im); d.append(lien);
+          });
+          q.after(d);
         }
         box.append(fig);
       }

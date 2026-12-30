@@ -45,3 +45,10 @@ CREATE TABLE IF NOT EXISTS invitations (empreinte TEXT PRIMARY KEY, nom TEXT NOT
 CREATE TABLE IF NOT EXISTS essais (qui TEXT NOT NULL, cree TEXT NOT NULL DEFAULT (datetime('now')));
 CREATE INDEX IF NOT EXISTS essais_qui ON essais (qui, cree);
 -- config.admin_hash : ancien lien ?cle=..., supprimé dès qu'Alexandre a créé son compte
+
+-- Photos jointes à un avis (réduites et débarrassées de leurs données GPS par le navigateur, JPEG en base64). Visibles seulement si l'avis est publié.
+-- jeton : autorise l'ajout de photos juste après l'envoi de l'avis
+-- ALTER TABLE avis ADD COLUMN jeton TEXT;
+CREATE TABLE IF NOT EXISTS avis_photos (id INTEGER PRIMARY KEY AUTOINCREMENT, avis_id INTEGER NOT NULL, cree TEXT NOT NULL DEFAULT (datetime('now')), -- cree = date de l'accord du voyageur
+  grande TEXT NOT NULL, mini TEXT NOT NULL, largeur INTEGER NOT NULL, hauteur INTEGER NOT NULL, octets INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS avis_photos_avis ON avis_photos (avis_id);
