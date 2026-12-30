@@ -29,7 +29,7 @@ Usually **not** included: national park entrance fees, the compulsory local guid
 
 ## What price range?
 
-Rates vary with the season (July–August is the busiest period), the type of vehicle and the route. To give you an idea, travellers who share their experience on forums often mention a range of **around €40 to €60 per day for a 4x4 with driver, driver's expenses included, fuel extra**. A saloon car for the RN7 costs less than a 4x4 for the West coast. My rate is a little above that range: €70 per day, with an air-conditioned 4x4 and a driver-guide who has 20 years on the road and speaks English and French.
+Rates vary with the season (July–August is the busiest period), the type of vehicle and the route. To give you an idea, allow **€70 to €80 per day at the moment for a 4x4 with driver, fuel extra**. A saloon car for the RN7 costs less than a 4x4 for the West coast. My rate is at the lower end of that range: €70 per day, with an air-conditioned 4x4 and a driver-guide who has 20 years on the road and speaks English and French.
 
 These figures are only a guide: the only price that matters is the detailed quote for **your** trip. A very low rate often hides a tired vehicle or "extras" discovered on the road; a very high rate doesn't necessarily mean better service.
 

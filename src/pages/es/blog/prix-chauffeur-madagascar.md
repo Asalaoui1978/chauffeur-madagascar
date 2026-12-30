@@ -29,7 +29,7 @@ Por lo general **no** están incluidos: las entradas a los parques nacionales, l
 
 ## ¿Qué orden de precios?
 
-Las tarifas varían según la temporada (julio y agosto son los meses más solicitados), el tipo de vehículo y la ruta. Para dar una idea, los viajeros que comparten su experiencia en los foros suelen hablar de una horquilla de **unos 40 a 60 € al día por un 4x4 con chófer, gastos del chófer incluidos, combustible aparte**. Un turismo para la RN7 cuesta menos que un 4x4 para la costa Oeste. Mi tarifa está algo por encima de esa horquilla: 70 € al día, con un 4x4 climatizado y un chófer-guía con 20 años de carretera que habla inglés y francés.
+Las tarifas varían según la temporada (julio y agosto son los meses más solicitados), el tipo de vehículo y la ruta. Para dar una idea, calcule en este momento **de 70 a 80 € al día por un 4x4 con chófer, combustible aparte**. Un turismo para la RN7 cuesta menos que un 4x4 para la costa Oeste. Mi tarifa está en la parte baja de esa horquilla: 70 € al día, con un 4x4 climatizado y un chófer-guía con 20 años de carretera que habla inglés y francés.
 
 Son cifras orientativas: el único precio que cuenta es el presupuesto detallado para **su** viaje. Una tarifa muy baja suele esconder un vehículo cansado o «suplementos» descubiertos por el camino; una tarifa muy alta no significa necesariamente mejor servicio.
 

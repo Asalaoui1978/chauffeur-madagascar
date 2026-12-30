@@ -29,7 +29,7 @@ In genere **non** sono inclusi: gli ingressi ai parchi nazionali, le guide local
 
 ## Quale ordine di prezzo?
 
-Le tariffe variano secondo la stagione (luglio-agosto è il periodo più richiesto), il tipo di veicolo e la strada. Per dare un'idea, i viaggiatori che raccontano la loro esperienza sui forum parlano spesso di una forbice di **circa 40-60 € al giorno per un 4x4 con autista, spese dell'autista comprese, carburante a parte**. Una berlina per la RN7 costa meno di un 4x4 per la costa Ovest. La mia tariffa è un po' sopra questa forbice: 70 € al giorno, con un 4x4 climatizzato e un autista-guida che ha 20 anni di strada e parla inglese e francese.
+Le tariffe variano secondo la stagione (luglio-agosto è il periodo più richiesto), il tipo di veicolo e la strada. Per dare un'idea, calcolate al momento **70-80 € al giorno per un 4x4 con autista, carburante a parte**. Una berlina per la RN7 costa meno di un 4x4 per la costa Ovest. La mia tariffa è nella parte bassa di questa forbice: 70 € al giorno, con un 4x4 climatizzato e un autista-guida che ha 20 anni di strada e parla inglese e francese.
 
 Sono cifre indicative: l'unico prezzo che conta è il preventivo dettagliato per **il vostro** viaggio. Una tariffa molto bassa nasconde spesso un veicolo stanco o «supplementi» scoperti per strada; una tariffa molto alta non significa per forza un servizio migliore.
 

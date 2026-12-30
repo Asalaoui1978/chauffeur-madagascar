@@ -29,7 +29,7 @@ Ne sont généralement **pas** inclus : les entrées des parcs nationaux, les gu
 
 ## Quel ordre de prix ?
 
-Les tarifs varient selon la saison (juillet-août est la période la plus demandée), le type de véhicule et la route. Pour donner un ordre d'idée, les voyageurs qui partagent leur expérience sur les forums parlent souvent d'une fourchette d'**environ 40 à 60 € par jour pour un 4x4 avec chauffeur, frais du chauffeur compris, carburant en plus**. Une berline pour la RN7 coûte moins cher qu'un 4x4 pour la côte Ouest. Mon tarif est un peu au-dessus de cette fourchette : 70 € par jour, avec un 4x4 climatisé et un chauffeur-guide qui a 20 ans de route et parle français et anglais.
+Les tarifs varient selon la saison (juillet-août est la période la plus demandée), le type de véhicule et la route. Pour donner un ordre d'idée, comptez en ce moment **70 à 80 € par jour pour un 4x4 avec chauffeur, carburant en plus**. Une berline pour la RN7 coûte moins cher qu'un 4x4 pour la côte Ouest. Mon tarif est en bas de cette fourchette : 70 € par jour, avec un 4x4 climatisé et un chauffeur-guide qui a 20 ans de route et parle français et anglais.
 
 Ces chiffres sont indicatifs : le seul prix qui compte, c'est le devis détaillé pour **votre** voyage. Un tarif très bas cache souvent un véhicule fatigué ou des « suppléments » découverts en route ; un tarif très élevé n'est pas forcément synonyme de meilleur service.
 

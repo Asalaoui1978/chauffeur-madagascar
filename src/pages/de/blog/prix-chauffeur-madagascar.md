@@ -29,7 +29,7 @@ Meist **nicht** enthalten: Eintritt in die Nationalparks, die dort vorgeschriebe
 
 ## In welcher Preisspanne?
 
-Die Tarife hängen von der Saison (Juli–August ist die gefragteste Zeit), vom Fahrzeugtyp und von der Route ab. Zur Orientierung: Reisende, die in Foren von ihren Erfahrungen berichten, nennen oft eine Spanne von **etwa 40 bis 60 € pro Tag für einen 4x4 mit Fahrer, Spesen des Fahrers inklusive, Kraftstoff extra**. Eine Limousine für die RN7 kostet weniger als ein 4x4 für die Westküste. Mein Preis liegt etwas über dieser Spanne: 70 € pro Tag, mit klimatisiertem 4x4 und einem Fahrer und Guide, der seit 20 Jahren unterwegs ist und Englisch und Französisch spricht.
+Die Tarife hängen von der Saison (Juli–August ist die gefragteste Zeit), vom Fahrzeugtyp und von der Route ab. Zur Orientierung: Rechnen Sie derzeit mit **70 bis 80 € pro Tag für einen 4x4 mit Fahrer, Kraftstoff extra**. Eine Limousine für die RN7 kostet weniger als ein 4x4 für die Westküste. Mein Preis liegt am unteren Ende dieser Spanne: 70 € pro Tag, mit klimatisiertem 4x4 und einem Fahrer und Guide, der seit 20 Jahren unterwegs ist und Englisch und Französisch spricht.
 
 Diese Zahlen sind nur Richtwerte: Entscheidend ist allein das detaillierte Angebot für **Ihre** Reise. Ein sehr niedriger Tarif verbirgt oft ein müdes Fahrzeug oder „Extras“, die man unterwegs entdeckt; ein sehr hoher Tarif bedeutet nicht unbedingt besseren Service.
 
