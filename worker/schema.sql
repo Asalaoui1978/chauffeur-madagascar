@@ -27,3 +27,10 @@ CREATE INDEX IF NOT EXISTS devis_statut ON devis (statut, cree);
 
 -- Compteur anonyme de visites et de clics (total par jour, page et origine)
 CREATE TABLE IF NOT EXISTS compteur (jour TEXT NOT NULL, type TEXT NOT NULL, page TEXT NOT NULL, source TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 1, PRIMARY KEY (jour, type, page, source));
+
+-- Suivi d'une demande de devis : réponses envoyées, notes internes, prise en charge (effacé avec la demande)
+CREATE TABLE IF NOT EXISTS devis_suivi (id INTEGER PRIMARY KEY AUTOINCREMENT, devis_id INTEGER NOT NULL, cree TEXT NOT NULL DEFAULT (datetime('now')),
+  auteur TEXT NOT NULL, type TEXT NOT NULL, -- reponse | note | prise
+  canal TEXT, texte TEXT); -- canal : whatsapp | email | autre
+CREATE INDEX IF NOT EXISTS devis_suivi_devis ON devis_suivi (devis_id, cree);
+-- Accès : config.admin_hash = clé d'Alexandre, config.admin_hash_patrick = clé de Patrick (créée depuis /admin/acces)

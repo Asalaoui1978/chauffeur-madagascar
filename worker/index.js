@@ -2,28 +2,16 @@
 // - POST /api/avis : dépôt d'un avis (mis en attente, jamais publié sans validation)
 // - GET  /api/avis : avis validés (affichés sur la page Avis)
 // - POST /api/devis : demande de devis (table devis, effacée après 12 mois) ; POST /api/compteur : visites anonymes
-// - /admin/avis et /admin/devis?cle=... : modération des avis, suivi des demandes et des visites (empreinte de la clé dans la table config)
+// - /admin/... : espace de Patrick et Alexandre (devis, avis, accès), voir worker/admin.js
+
+import { clean, sha } from './outils.js';
+import { admin } from './admin.js';
 
 const HOTE = 'chauffeurmadagascar.com';
 const ANCIENS_HOTES = ['www.chauffeurmadagascar.com', 'chauffeur.visitbelosurmer.com'];
 const LANGS = ['fr', 'en', 'de', 'it', 'es'];
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
-const clean = (v, max) => String(v ?? '').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').trim().slice(0, max);
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-
-async function sha(text) {
-  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
-  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
-}
-
-function sameKey(a, b) {
-  if (!a || !b || a.length !== b.length) return false;
-  let r = 0;
-  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
-  return r === 0;
-}
-
 async function deposer(request, env) {
   let d;
   try { d = await request.json(); } catch { return json({ ok: false, erreur: 'format' }, 400); }
@@ -66,6 +54,7 @@ async function devis(request, env) {
     env.DB.prepare('INSERT INTO devis (prenom, contact, personnes, debut, fin, jours, itineraire, message, langue, page, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
       .bind(x.prenom, x.contact, x.personnes, x.debut, x.fin, x.jours, x.itineraire || null, x.message || null, x.langue, x.page || null, ipHash),
     env.DB.prepare("DELETE FROM devis WHERE cree < datetime('now', '-12 months')"),
+    env.DB.prepare('DELETE FROM devis_suivi WHERE devis_id NOT IN (SELECT id FROM devis)'),
   ]);
   return json({ ok: true });
 }
@@ -89,70 +78,6 @@ async function publies(env) {
   return new Response(JSON.stringify(results), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
 }
 
-const STYLE = `body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:auto;padding:1rem;background:#faf6f0}nav a{margin-right:1rem}article{background:#fff;border-radius:12px;padding:1rem;margin:1rem 0;border-left:6px solid #e0a03a}article.publie,article.repondu{border-color:#2e7d4f}article.refuse,article.classe{opacity:.55;border-color:#999}blockquote{margin:.5rem 0;white-space:pre-wrap}.b{display:flex;gap:.5rem;flex-wrap:wrap}button,.lien{font:inherit;padding:.5rem .8rem;border-radius:8px;border:1px solid #ccc;background:#fff;color:#1f1a17;text-decoration:none}.lien{background:#24513f;color:#fff}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.3rem .5rem;border-bottom:1px solid #e6ddd2}`;
-const pageAdmin = (titre, cle, corps) => new Response(`<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${titre} – Tripack</title><style>${STYLE}</style></head>
-<body><nav><a href="/admin/devis?cle=${encodeURIComponent(cle)}">Demandes de devis</a><a href="/admin/avis?cle=${encodeURIComponent(cle)}">Avis</a></nav><h1>${titre}</h1>${corps}<script>try{localStorage.setItem('interne','1')}catch(e){}</script></body></html>`,
-  { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'referrer-policy': 'no-referrer' } });
-const bouton = (id, action, texte) => `<form method="post"><input type="hidden" name="id" value="${id}"><button name="action" value="${action}">${texte}</button></form>`;
-
-async function admin(request, env, url) {
-  // La clé n'est jamais stockée en clair : on compare son empreinte SHA-256 à celle de la table config
-  const cle = url.searchParams.get('cle') || '';
-  const ref = await env.DB.prepare("SELECT valeur FROM config WHERE cle = 'admin_hash'").first();
-  if (!cle || !ref || !sameKey(await sha(cle), ref.valeur)) return new Response('Accès refusé', { status: 403 });
-  return url.pathname === '/admin/devis' ? adminDevis(request, env, url, cle) : adminAvis(request, env, url, cle);
-}
-
-async function adminAvis(request, env, url, cle) {
-  if (request.method === 'POST') {
-    const f = await request.formData();
-    const id = parseInt(f.get('id'), 10);
-    const action = f.get('action');
-    if (id && ['publie', 'refuse', 'en_attente'].includes(action)) await env.DB.prepare('UPDATE avis SET statut = ? WHERE id = ?').bind(action, id).run();
-    if (id && action === 'supprimer') await env.DB.prepare('DELETE FROM avis WHERE id = ?').bind(id).run();
-    return Response.redirect(url.toString(), 303);
-  }
-  const { results } = await env.DB.prepare("SELECT * FROM avis ORDER BY CASE statut WHEN 'en_attente' THEN 0 WHEN 'publie' THEN 1 ELSE 2 END, cree DESC LIMIT 200").all();
-  const lignes = results.map((a) => `<article class="${a.statut}">
-    <p><b>${esc(a.prenom)}</b>, ${esc(a.pays)} · ${esc(a.voyage || '')} ${esc(a.mois || '')} · ${a.note ? '★'.repeat(a.note) : ''} · <i>${esc(a.langue)}</i> · reçu le ${esc(a.cree)} · <b>${esc(a.statut.replace('_', ' '))}</b></p>
-    <blockquote>${esc(a.texte)}</blockquote>
-    <div class="b">${a.statut !== 'publie' ? bouton(a.id, 'publie', '✅ Publier') : bouton(a.id, 'en_attente', '↩︎ Retirer du site')}${a.statut !== 'refuse' ? bouton(a.id, 'refuse', '🚫 Refuser') : ''}${bouton(a.id, 'supprimer', '🗑 Supprimer')}</div>
-  </article>`).join('') || '<p>Aucun avis pour l’instant.</p>';
-  return pageAdmin('Avis des voyageurs', cle, `<p>Un avis n’apparaît sur le site qu’après « Publier ». Il s’affiche alors sur la page Avis dans les 5 minutes.</p>${lignes}`);
-}
-
-async function adminDevis(request, env, url, cle) {
-  if (request.method === 'POST') {
-    const f = await request.formData();
-    const id = parseInt(f.get('id'), 10);
-    const action = f.get('action');
-    if (id && ['nouveau', 'repondu', 'classe'].includes(action)) await env.DB.prepare('UPDATE devis SET statut = ? WHERE id = ?').bind(action, id).run();
-    if (id && action === 'supprimer') await env.DB.prepare('DELETE FROM devis WHERE id = ?').bind(id).run();
-    return Response.redirect(url.toString(), 303);
-  }
-  const [demandes, totaux, pages, sources] = await env.DB.batch([
-    env.DB.prepare("SELECT * FROM devis ORDER BY CASE statut WHEN 'nouveau' THEN 0 WHEN 'repondu' THEN 1 ELSE 2 END, cree DESC LIMIT 200"),
-    env.DB.prepare("SELECT type, sum(n) AS n FROM compteur WHERE jour > date('now', '-30 days') GROUP BY type"),
-    env.DB.prepare("SELECT page, sum(CASE type WHEN 'vue' THEN n ELSE 0 END) AS vues, sum(CASE type WHEN 'whatsapp' THEN n ELSE 0 END) AS wa FROM compteur WHERE jour > date('now', '-30 days') GROUP BY page ORDER BY wa DESC, vues DESC LIMIT 15"),
-    env.DB.prepare("SELECT source, sum(n) AS n FROM compteur WHERE type = 'vue' AND source <> 'interne' AND jour > date('now', '-30 days') GROUP BY source ORDER BY n DESC"),
-  ]).then((r) => r.map((x) => x.results));
-  const lien = (c) => {
-    if (c.includes('@')) return `<a class="lien" href="mailto:${encodeURIComponent(c)}?subject=${encodeURIComponent('Votre voyage à Madagascar / Your trip to Madagascar')}">✉️ Répondre par e-mail</a>`;
-    return `<a class="lien" href="https://wa.me/${c.replace(/\D/g, '').replace(/^00/, '')}">💬 Répondre sur WhatsApp</a>`;
-  };
-  const lignes = demandes.map((a) => `<article class="${a.statut}">
-    <p><b>${esc(a.prenom)}</b> · ${esc(a.contact)} · <i>${esc(a.langue)}</i> · reçu le ${esc(a.cree)} (heure UTC) · <b>${esc(a.statut)}</b></p>
-    <p>${a.personnes ? `${a.personnes} pers. · ` : ''}${a.debut ? `du ${esc(a.debut)} ` : ''}${a.fin ? `au ${esc(a.fin)} · ` : ''}${a.jours ? `${a.jours} j × 50 € = ${a.jours * 50} € · ` : ''}${esc(a.itineraire || '')}</p>
-    ${a.message ? `<blockquote>${esc(a.message)}</blockquote>` : ''}
-    <div class="b">${lien(a.contact)}${a.statut !== 'repondu' ? bouton(a.id, 'repondu', '✅ Répondu') : ''}${a.statut !== 'classe' ? bouton(a.id, 'classe', '📁 Classer') : bouton(a.id, 'nouveau', '↩︎ Rouvrir')}${bouton(a.id, 'supprimer', '🗑 Supprimer')}</div>
-  </article>`).join('') || '<p>Aucune demande pour l’instant.</p>';
-  const t = Object.fromEntries(totaux.map((x) => [x.type, x.n]));
-  const stats = `<h2>30 derniers jours</h2><p><b>${t.vue || 0}</b> pages vues · <b>${t.whatsapp || 0}</b> clics WhatsApp · <b>${t.devis || 0}</b> demandes envoyées</p>
-    <table><tr><th>D’où viennent les visites</th><th>Arrivées</th></tr>${sources.map((x) => `<tr><td>${esc(x.source)}</td><td>${x.n}</td></tr>`).join('')}</table>
-    <table><tr><th>Page</th><th>Vues</th><th>WhatsApp</th></tr>${pages.map((x) => `<tr><td>${esc(x.page)}</td><td>${x.vues}</td><td>${x.wa}</td></tr>`).join('')}</table>`;
-  return pageAdmin('Demandes de devis', cle, lignes + stats);
-}
-
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -166,7 +91,7 @@ export default {
       if (url.pathname === '/api/avis' && request.method === 'GET') return await publies(env);
       if (url.pathname === '/api/devis' && request.method === 'POST') return await devis(request, env);
       if (url.pathname === '/api/compteur' && request.method === 'POST') return await compter(request, env);
-      if (url.pathname === '/admin/avis' || url.pathname === '/admin/devis') return await admin(request, env, url);
+      if (/^\/admin(\/|$)/.test(url.pathname)) return await admin(request, env, url);
     } catch (e) {
       return json({ ok: false, erreur: 'serveur' }, 500);
     }
