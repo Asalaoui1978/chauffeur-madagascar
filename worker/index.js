@@ -9,6 +9,7 @@
 import { clean, jeton, sha } from './outils.js';
 import { admin } from './admin.js';
 import { ajouterPhoto, photoPublique } from './photos.js';
+import { PAGE_AVIS, pageAvis } from './avis-page.js';
 import { message } from './message.js';
 
 const HOTE = 'chauffeurmadagascar.com';
@@ -79,12 +80,17 @@ async function compter(request, env) {
   return new Response(null, { status: 204 });
 }
 
-async function publies(env) {
+async function lireAvis(env) {
   const [{ results }, photos] = await env.DB.batch([
     env.DB.prepare("SELECT id, prenom, pays, voyage, mois, note, texte, langue, mention FROM avis WHERE statut = 'publie' ORDER BY cree DESC LIMIT 100"),
     env.DB.prepare("SELECT p.id, p.avis_id, p.largeur, p.hauteur FROM avis_photos p JOIN avis a ON a.id = p.avis_id WHERE a.statut = 'publie' ORDER BY p.id"),
   ]);
   for (const a of results) a.photos = photos.results.filter((p) => p.avis_id === a.id).map((p) => ({ id: p.id, l: p.largeur, h: p.hauteur }));
+  return results;
+}
+
+async function publies(env) {
+  const results = await lireAvis(env);
   return new Response(JSON.stringify(results), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
 }
 
@@ -103,6 +109,7 @@ export default {
       if (url.pathname.startsWith('/photos-avis/')) return await photoPublique(env, url);
       if (url.pathname === '/api/devis' && request.method === 'POST') return await devis(request, env);
       if (url.pathname === '/api/compteur' && request.method === 'POST') return await compter(request, env);
+      if (request.method === 'GET' && PAGE_AVIS.test(url.pathname)) return await pageAvis(request, env, lireAvis);
       if (url.pathname.startsWith('/message/')) return await message(request, env, url);
       if (/^\/admin(\/|$)/.test(url.pathname)) return await admin(request, env, url);
     } catch (e) {

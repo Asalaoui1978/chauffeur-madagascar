@@ -14,6 +14,7 @@ const maj = (chemin) => {
   if (p === '/guide/andavadoaka/' || p === '/partager-chauffeur/') return '2026-12-28';
   if (/^\/(chauffeur|itineraires|blog|infos-pratiques)\//.test(p) || p === '/guide/isalo/' || p === '/guide/nosy-be/') return '2026-12-25';
   if (/^\/(guide|que-voir)\/.+/.test(p)) return '2026-12-24';
+  if (p === '/avis/') return '2026-12-30';
   if (p === '/' || p === '/contact/') return '2026-12-23';
   return undefined;
 };

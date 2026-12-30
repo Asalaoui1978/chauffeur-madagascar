@@ -1,0 +1,36 @@
+# Vérifie sur le site en ligne que les avis sont lisibles dans le HTML, sans JavaScript, puis que l'affichage normal ne les double pas (à la demande, ne crée rien).
+name: Test des avis dans le HTML
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm init -y >/dev/null && npm i playwright@1 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+      - run: |
+          cat > t.mjs <<'JS'
+          import { chromium } from 'playwright';
+          const H = 'https://chauffeurmadagascar.com';
+          const n = (await (await fetch(H + '/api/avis')).json()).length;
+          const b = await chromium.launch();
+          let echec = 0;
+          for (const l of ['', '/en', '/de', '/it', '/es']) {
+            const vu = {};
+            for (const js of [false, true]) {
+              const c = await b.newContext({ javaScriptEnabled: js, viewport: { width: 390, height: 850 } });
+              if (js) await c.addInitScript(() => localStorage.setItem('interne', '1'));
+              const p = await c.newPage(); const err = []; p.on('pageerror', (e) => err.push(e.message));
+              const r = await p.goto(H + l + '/avis/', { waitUntil: js ? 'networkidle' : 'load' });
+              const cartes = p.locator('.avis-card');
+              vu[js ? 'js' : 'html'] = { statut: r.status(), fiches: await cartes.count(), premiere: (await cartes.first().locator('blockquote').textContent()).slice(0, 45), pied: await cartes.first().locator('figcaption').textContent(), vide: await p.locator('#avis-vide').count(), err };
+              await c.close();
+            }
+            const ok = [vu.js, vu.html].every((v) => v.fiches === n && !v.vide && !v.err.length) && vu.js.premiere === vu.html.premiere && vu.js.pied === vu.html.pied;
+            console.log('PAGE', l || '/fr', ok ? 'OK' : 'ECHEC', JSON.stringify(vu.html), ok ? '' : JSON.stringify(vu.js));
+            if (!ok) echec = 1;
+          }
+          await b.close(); process.exit(echec);
+          JS
+          node t.mjs

@@ -51,6 +51,7 @@ const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a cl
         } catch { /* navigateur ancien */ }
         return p;
       };
+      box.replaceChildren(); // fiches déjà inscrites par le Worker (worker/avis-page.js) : remplacées par les fiches interactives
       for (const a of liste) {
         const fig = document.createElement('figure'); fig.className = 'avis-card';
         const q = document.createElement('blockquote'); q.style.whiteSpace = 'pre-line';
