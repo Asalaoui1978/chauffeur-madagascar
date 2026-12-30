@@ -32,7 +32,11 @@ jobs:
             await p.waitForSelector('#devis-ok:not([hidden])', { timeout: 15000 });
             const r = await p.evaluate(() => ({ titre: document.getElementById('devis-titre').textContent, wa: decodeURIComponent(document.getElementById('devis-wa').href), cache: document.getElementById('devis').hidden, debord: document.documentElement.scrollWidth - innerWidth }));
             console.log('DEVIS', path, 'adresse invalide refusée:', refuse, JSON.stringify(r), 'erreurs', err);
-            if (!r.cache || !refuse || err.length) echec = 1;
+            const prive = await p.evaluate(() => { const a = document.getElementById('devis-suivi'); return a && !a.hidden ? a.href : ''; });
+            const statut = prive ? (await p.goto(prive)).status() : 0;
+            const lisible = statut === 200 && (await p.textContent('main')).includes('Test automatique');
+            console.log('PAGE PRIVEE', statut, 'demande visible:', lisible);
+            if (!r.cache || !refuse || !lisible || err.length) echec = 1;
             await p.close();
           }
           await b.close(); process.exit(echec);

@@ -2,10 +2,12 @@
 // - POST /api/avis : dépôt d'un avis (mis en attente, jamais publié sans validation)
 // - GET  /api/avis : avis validés (affichés sur la page Avis)
 // - POST /api/devis : demande de devis (table devis, effacée après 12 mois) ; POST /api/compteur : visites anonymes
+// - /message/<jeton> : conversation privée avec un voyageur (worker/message.js)
 // - /admin/... : espace de Patrick et Alexandre (devis, avis, accès), voir worker/admin.js
 
-import { clean, sha } from './outils.js';
+import { clean, jeton, sha } from './outils.js';
 import { admin } from './admin.js';
+import { message } from './message.js';
 
 const HOTE = 'chauffeurmadagascar.com';
 const ANCIENS_HOTES = ['www.chauffeurmadagascar.com', 'chauffeur.visitbelosurmer.com'];
@@ -50,13 +52,14 @@ async function devis(request, env) {
   const ipHash = (await sha((request.headers.get('cf-connecting-ip') || '') + (env.SEL || 'tripack'))).slice(0, 16);
   const { n } = await env.DB.prepare("SELECT count(*) AS n FROM devis WHERE ip_hash = ? AND cree > datetime('now', '-1 day')").bind(ipHash).first();
   if (n >= 5) return json({ ok: false, erreur: 'limite' }, 429);
+  const secret = jeton();
   await env.DB.batch([
-    env.DB.prepare('INSERT INTO devis (prenom, contact, personnes, debut, fin, jours, itineraire, message, langue, page, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
-      .bind(x.prenom, x.contact, x.personnes, x.debut, x.fin, x.jours, x.itineraire || null, x.message || null, x.langue, x.page || null, ipHash),
+    env.DB.prepare('INSERT INTO devis (prenom, contact, personnes, debut, fin, jours, itineraire, message, langue, page, ip_hash, jeton) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)')
+      .bind(x.prenom, x.contact, x.personnes, x.debut, x.fin, x.jours, x.itineraire || null, x.message || null, x.langue, x.page || null, ipHash, secret),
     env.DB.prepare("DELETE FROM devis WHERE cree < datetime('now', '-12 months')"),
     env.DB.prepare('DELETE FROM devis_suivi WHERE devis_id NOT IN (SELECT id FROM devis)'),
   ]);
-  return json({ ok: true });
+  return json({ ok: true, suivi: `/message/${secret}` });
 }
 
 // Compteur anonyme : un total par jour, par page et par origine. Ni cookie, ni adresse IP, ni identifiant.
@@ -91,6 +94,7 @@ export default {
       if (url.pathname === '/api/avis' && request.method === 'GET') return await publies(env);
       if (url.pathname === '/api/devis' && request.method === 'POST') return await devis(request, env);
       if (url.pathname === '/api/compteur' && request.method === 'POST') return await compter(request, env);
+      if (url.pathname.startsWith('/message/')) return await message(request, env, url);
       if (/^\/admin(\/|$)/.test(url.pathname)) return await admin(request, env, url);
     } catch (e) {
       return json({ ok: false, erreur: 'serveur' }, 500);

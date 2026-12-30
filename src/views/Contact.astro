@@ -62,6 +62,7 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
       <div class="conseil" id="devis-ok" tabindex="-1" hidden>
         <strong id="devis-titre"></strong> <span id="devis-texte"></span>
         <div class="actions" style="margin-top:.8rem"><a class="btn btn-whatsapp" id="devis-wa" target="_blank" rel="noopener">{dv.waBtn}</a></div>
+        <p style="margin:.8rem 0 0"><a id="devis-suivi" href="/" target="_blank" rel="noopener" hidden>{dv.suivi}</a></p>
       </div>
 
       <p style="margin-top:2rem"><strong>{dv.ou}</strong></p>
@@ -120,17 +121,18 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
         `${f.get('message') || ''}`;
       const b = form.querySelector('button[type=submit]'), libelle = b.textContent;
       b.disabled = true; b.textContent = dv.wait;
-      let ok = false;
+      let ok = false, suivi = '';
       try {
         let page = ''; try { page = sessionStorage.getItem('arrivee') || ''; } catch {}
         const r = await fetch('/api/devis', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ...Object.fromEntries(f), itineraire: opt, langue: lang, page, t: debutForm }) });
-        ok = r.ok && (await r.json()).ok === true;
+        const j = r.ok ? await r.json() : {}; ok = j.ok === true; suivi = j.suivi || '';
       } catch {}
       b.disabled = false; b.textContent = libelle;
       const boite = document.getElementById('devis-ok');
       document.getElementById('devis-titre').textContent = ok ? dv.ok : dv.err;
       document.getElementById('devis-texte').textContent = ok ? dv.okP : '';
       document.getElementById('devis-wa').href = `https://wa.me/${numero}?text=${encodeURIComponent(text)}`;
+      const ls = document.getElementById('devis-suivi'); ls.hidden = !/^\/message\/[0-9a-f]+$/.test(suivi); if (!ls.hidden) ls.href = suivi;
       boite.hidden = false; if (ok) { form.hidden = true; window.compter?.('devis'); }
       boite.focus(); boite.scrollIntoView({ block: 'center' });
     });

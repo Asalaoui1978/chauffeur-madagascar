@@ -1,39 +1,22 @@
 // Espace d'administration de Patrick et Alexandre.
 // - /admin/devis : demandes et statistiques ; /admin/devis?id=5 : fiche, réponse, notes
-// - /admin/avis : modération des avis ; /admin/acces : lien personnel de Patrick (Alexandre seulement)
-// Chacun ouvre une fois son lien (?cle=...) : la clé passe dans un cookie, puis disparaît de l'adresse.
-import { clean, esc, sha, sameKey } from './outils.js';
+// - /admin/avis : modération des avis ; connexion, invitations et mots de passe : voir comptes.js
+import { clean, esc, sha, jeton, document, vers, STYLE } from './outils.js';
 import { MODELES } from './modeles.js';
+import { ouvrirSession, connexion, inscription, compte, sortir } from './comptes.js';
 
 const TARIF = 50; // € par jour, comme tarifJour dans src/data/site.ts
 const PLACES = 4;
-const WHATSAPP_PATRICK = '261347090909';
-const COMPTES = { admin_hash: 'Alexandre', admin_hash_patrick: 'Patrick' };
 const STATUTS = { nouveau: 'à traiter', repondu: 'répondu', classe: 'classé' };
 const LANGUES = { fr: 'français', en: 'anglais', de: 'allemand', it: 'italien', es: 'espagnol' };
 const QUESTIONS = { vols: 'Dates et heures de vol', jours: 'Nombre de jours', groupe: 'Adultes, enfants, bagages', route: 'Étapes souhaitées', hotels: 'Budget hôtels' };
 
-const STYLE = `*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:auto;padding:1rem;background:#faf6f0;color:#1f1a17}nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}nav span{margin-left:auto}a{color:#24513f}h1{line-height:1.2}
-article,.carte{background:#fff;border-radius:12px;padding:1rem;margin:1rem 0}article{border-left:6px solid #e0a03a}article.publie,article.repondu{border-color:#2e7d4f}article.refuse,article.classe{opacity:.7;border-color:#999}
-blockquote,.texte{margin:.5rem 0;white-space:pre-wrap;overflow-wrap:anywhere}.b{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}button,.lien{font:inherit;min-height:44px;padding:.5rem .9rem;border-radius:8px;border:1px solid #8a8178;background:#fff;color:#1f1a17;text-decoration:none;cursor:pointer}.lien,.fort{background:#24513f;color:#fff;border-color:#24513f}
-:focus-visible{outline:3px solid #e0a03a;outline-offset:2px}label{display:block;margin:.6rem 0;font-weight:600}label.c{font-weight:400;display:flex;gap:.5rem;align-items:center;margin:.2rem 0;min-height:36px}input:not([type=checkbox]),select,textarea{display:block;width:100%;font:inherit;font-weight:400;padding:.6rem;border:1px solid #8a8178;border-radius:8px;background:#fff;color:inherit}input[type=checkbox]{width:20px;height:20px}fieldset{border:0;padding:0;margin:.8rem 0}legend{font-weight:600;padding:0}
-.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:0 1rem}.alerte{background:#fdf0d5;border-radius:8px;padding:.6rem .8rem}.petit{font-size:.9rem;color:#5b524b}table{border-collapse:collapse;width:100%;margin-bottom:1rem}td,th{text-align:left;padding:.3rem .5rem;border-bottom:1px solid #e6ddd2;overflow-wrap:anywhere}[hidden]{display:none!important}`;
-
 function page(ctx, titre, corps, script = '', status = 200) {
-  const nonce = crypto.randomUUID();
-  return new Response(`<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${esc(titre)} – Tripack</title><style>${STYLE}</style></head>
-<body>${ctx.auteur ? `<nav><a href="/admin/devis">Demandes de devis</a><a href="/admin/avis">Avis</a>${ctx.chef ? '<a href="/admin/acces">Accès de Patrick</a>' : ''}<span>${ctx.auteur} · <a href="/admin/sortir">Se déconnecter</a></span></nav>` : ''}<main><h1>${esc(titre)}</h1>${corps}</main>
-<script nonce="${nonce}">try{localStorage.setItem('interne','1')}catch(e){}document.addEventListener('submit',function(e){var q=e.submitter&&e.submitter.dataset.confirmer;if(q&&!confirm(q))e.preventDefault()});${script}</script></body></html>`, {
-    status,
-    headers: {
-      'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex', 'referrer-policy': 'no-referrer',
-      'content-security-policy': `default-src 'none'; style-src 'unsafe-inline'; script-src 'nonce-${nonce}'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'`,
-    },
-  });
+  const nav = ctx.auteur ? `<nav><a href="/admin/devis">Demandes de devis</a><a href="/admin/avis">Avis</a><a href="/admin/compte">Compte</a><span>${esc(ctx.auteur)} · <a href="/admin/sortir">Se déconnecter</a></span></nav>` : '';
+  return document('fr', titre, STYLE, `${nav}<main><h1>${esc(titre)}</h1>${corps}</main>`,
+    `try{localStorage.setItem('interne','1')}catch(e){}document.addEventListener('submit',function(e){var q=e.submitter&&e.submitter.dataset.confirmer;if(q&&!confirm(q))e.preventDefault()});${script}`, status);
 }
 
-const vers = (adresse, cookie) => new Response(null, { status: 303, headers: { location: adresse, 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', ...(cookie ? { 'set-cookie': cookie } : {}) } });
-const cookie = (valeur, duree) => `acces=${encodeURIComponent(valeur)}; Path=/admin; Max-Age=${duree}; HttpOnly; Secure; SameSite=Lax`;
 const bouton = (id, action, texte, confirmer = '') => `<form method="post"><input type="hidden" name="id" value="${id}"><button name="action" value="${action}"${confirmer ? ` data-confirmer="${esc(confirmer)}"` : ''}>${texte}</button></form>`;
 const quand = (utc) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Indian/Antananarivo' }).format(new Date(`${utc.replace(' ', 'T')}Z`));
 const jour = (d) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`));
@@ -48,32 +31,19 @@ export function coordonnees(contact) {
   return { email, tel, indicatif: !tel || !tel.startsWith('0') };
 }
 
-async function identifier(cle, env) {
-  if (!cle) return null;
-  const empreinte = await sha(cle);
-  const { results } = await env.DB.prepare("SELECT cle, valeur FROM config WHERE cle IN ('admin_hash', 'admin_hash_patrick')").all();
-  const trouve = results.find((r) => sameKey(empreinte, r.valeur));
-  return trouve ? { auteur: COMPTES[trouve.cle], chef: trouve.cle === 'admin_hash' } : null;
-}
-
 export async function admin(request, env, url) {
-  const parAdresse = url.searchParams.get('cle') || '';
-  let parCookie = '';
-  try { parCookie = decodeURIComponent((request.headers.get('cookie') || '').match(/(?:^|;\s*)acces=([^;]*)/)?.[1] || ''); } catch { /* cookie illisible : ignoré */ }
-  const ctx = await identifier(parAdresse || parCookie, env);
-  if (!ctx) return page({}, 'Accès refusé', '<p>Ouvrez votre lien personnel. S’il ne marche plus, demandez-en un nouveau à Alexandre.</p>', '', 403);
   if (request.method === 'POST' && !['same-origin', null].includes(request.headers.get('sec-fetch-site'))) return new Response('Refusé', { status: 403 });
-  if (url.pathname === '/admin/sortir') return vers('/', cookie('', 0));
-  if (parAdresse && request.method === 'GET') {
-    url.searchParams.delete('cle');
-    return vers(url.pathname + url.search, cookie(parAdresse, 31536000));
-  }
+  if (url.pathname === '/admin/inscription') return inscription(request, env, url, page);
+  if (url.pathname === '/admin/connexion' && request.method === 'POST') return connexion(request, env, url, page);
+  if (url.pathname === '/admin/sortir') return sortir(request, env);
+  const ctx = await ouvrirSession(request, env, url);
+  if (!ctx) return connexion(request, env, url, page);
   if (url.pathname === '/admin/avis') return avis(request, env, ctx);
-  if (url.pathname === '/admin/acces' && ctx.chef) return acces(request, env, url, ctx);
+  if (url.pathname === '/admin/compte') return compte(request, env, url, ctx, page);
   if (url.pathname === '/admin/devis') {
     if (request.method === 'POST') return modifierDevis(request, env, url, ctx);
     const id = parseInt(url.searchParams.get('id'), 10);
-    return id ? fiche(env, id, ctx) : liste(env, ctx);
+    return id ? fiche(env, url, id, ctx) : liste(env, ctx);
   }
   return vers('/admin/devis');
 }
@@ -96,24 +66,6 @@ async function avis(request, env, ctx) {
   return page(ctx, 'Avis des voyageurs', `<p>Un avis n’apparaît sur le site qu’après « Publier ». Il s’affiche alors sur la page Avis dans les 5 minutes.</p>${lignes}`);
 }
 
-async function acces(request, env, url, ctx) {
-  if (request.method === 'POST') {
-    const action = (await request.formData()).get('action');
-    if (action === 'retirer') await env.DB.prepare("DELETE FROM config WHERE cle = 'admin_hash_patrick'").run();
-    if (action === 'creer') {
-      const cle = [...crypto.getRandomValues(new Uint8Array(24))].map((x) => x.toString(16).padStart(2, '0')).join('');
-      await env.DB.prepare("INSERT INTO config (cle, valeur) VALUES ('admin_hash_patrick', ?) ON CONFLICT (cle) DO UPDATE SET valeur = excluded.valeur").bind(await sha(cle)).run();
-      const lien = `${url.origin}/admin/devis?cle=${cle}`;
-      const message = `Bonjour Patrick, voici ton lien personnel pour répondre aux demandes de devis. Garde-le pour toi et ajoute la page à tes favoris : ${lien}`;
-      return page(ctx, 'Lien de Patrick', `<div class="carte"><p>Ce lien ne s’affiche qu’une fois : envoyez-le maintenant.</p><p class="texte"><b>${esc(lien)}</b></p><div class="b"><a class="lien" target="_blank" rel="noopener" href="https://wa.me/${WHATSAPP_PATRICK}?text=${encodeURIComponent(message)}">💬 L’envoyer à Patrick sur WhatsApp</a></div><p>N’ouvrez pas ce lien ici : vous seriez connecté à la place de Patrick.</p></div>`);
-    }
-    return vers('/admin/acces');
-  }
-  const actif = await env.DB.prepare("SELECT 1 AS oui FROM config WHERE cle = 'admin_hash_patrick'").first();
-  return page(ctx, 'Accès de Patrick', `<div class="carte"><p>${actif ? 'Patrick a un lien personnel actif.' : 'Patrick n’a pas encore de lien.'} Il voit les demandes et les avis, et ses réponses portent son nom.</p>
-    <form method="post" class="b"><button class="fort" name="action" value="creer"${actif ? ' data-confirmer="L’ancien lien de Patrick ne marchera plus. Continuer ?"' : ''}>${actif ? 'Créer un nouveau lien' : 'Créer le lien de Patrick'}</button>${actif ? '<button name="action" value="retirer" data-confirmer="Retirer l’accès de Patrick ?">Retirer l’accès</button>' : ''}</form></div>`);
-}
-
 async function modifierDevis(request, env, url, ctx) {
   const f = await request.formData();
   const id = parseInt(f.get('id'), 10);
@@ -130,6 +82,10 @@ async function modifierDevis(request, env, url, ctx) {
   if (action === 'prise') await suivi('prise', null, null).run();
   const texte = clean(f.get('texte'), 6000);
   if (action === 'note' && texte) await suivi('note', null, texte).run();
+  if (action === 'message' && texte) {
+    await env.DB.batch([suivi('message', 'site', texte), statut('repondu')]);
+    return vers(`/admin/devis?id=${id}&enregistre=1&prevenir=1`);
+  }
   if (action === 'reponse' && texte) {
     const canal = ['whatsapp', 'email'].includes(f.get('canal')) ? f.get('canal') : 'autre';
     await env.DB.batch([suivi('reponse', canal, texte), statut('repondu')]);
@@ -146,7 +102,8 @@ function resume(a) {
 async function liste(env, ctx) {
   const [demandes, totaux, pages, sources] = (await env.DB.batch([
     env.DB.prepare(`SELECT d.*, (SELECT auteur FROM devis_suivi s WHERE s.devis_id = d.id AND s.type = 'prise' ORDER BY s.id DESC LIMIT 1) AS pris,
-      (SELECT auteur FROM devis_suivi s WHERE s.devis_id = d.id AND s.type = 'reponse' ORDER BY s.id DESC LIMIT 1) AS repondant
+      (SELECT auteur FROM devis_suivi s WHERE s.devis_id = d.id AND s.type IN ('reponse', 'message') ORDER BY s.id DESC LIMIT 1) AS repondant,
+      (SELECT type FROM devis_suivi s WHERE s.devis_id = d.id AND s.type IN ('reponse', 'message', 'recu') ORDER BY s.id DESC LIMIT 1) AS dernier
       FROM devis d ORDER BY CASE statut WHEN 'nouveau' THEN 0 WHEN 'repondu' THEN 1 ELSE 2 END, cree DESC LIMIT 200`),
     env.DB.prepare("SELECT type, sum(n) AS n FROM compteur WHERE jour > date('now', '-30 days') GROUP BY type"),
     env.DB.prepare("SELECT page, sum(CASE type WHEN 'vue' THEN n ELSE 0 END) AS vues, sum(CASE type WHEN 'whatsapp' THEN n ELSE 0 END) AS wa FROM compteur WHERE jour > date('now', '-30 days') GROUP BY page ORDER BY wa DESC, vues DESC LIMIT 15"),
@@ -154,7 +111,7 @@ async function liste(env, ctx) {
   ])).map((x) => x.results);
   const lignes = demandes.map((a) => `<article class="${esc(a.statut)}">
     <p><b>${esc(a.prenom)}</b> · ${esc(LANGUES[a.langue] || a.langue)} · reçu le ${quand(a.cree)} · <b>${STATUTS[a.statut] || esc(a.statut)}${a.statut === 'repondu' && a.repondant ? ` par ${esc(a.repondant)}` : ''}</b></p>
-    <p>${resume(a)}</p>${a.statut === 'nouveau' && a.pris ? `<p>👤 ${esc(a.pris)} s’en occupe</p>` : ''}
+    <p>${resume(a)}</p>${a.dernier === 'recu' && a.statut === 'nouveau' ? '<p>💬 <b>Nouveau message du voyageur</b></p>' : ''}${a.statut === 'nouveau' && a.pris ? `<p>👤 ${esc(a.pris)} s’en occupe</p>` : ''}
     <div class="b"><a class="lien" href="/admin/devis?id=${a.id}">${a.statut === 'nouveau' ? 'Lire et répondre' : 'Ouvrir'}</a></div>
   </article>`).join('') || '<p>Aucune demande pour l’instant.</p>';
   const t = Object.fromEntries(totaux.map((x) => [x.type, x.n]));
@@ -164,38 +121,54 @@ async function liste(env, ctx) {
     <table><tr><th>Page</th><th>Vues</th><th>WhatsApp</th></tr>${pages.map((x) => `<tr><td>${esc(x.page)}</td><td>${x.vues}</td><td>${x.wa}</td></tr>`).join('')}</table>`);
 }
 
-async function fiche(env, id, ctx) {
+async function fiche(env, url, id, ctx) {
   const a = await env.DB.prepare('SELECT * FROM devis WHERE id = ?').bind(id).first();
   if (!a) return page(ctx, 'Demande introuvable', '<p>Elle a peut-être été supprimée. <a href="/admin/devis">Voir les demandes</a></p>', '', 404);
-  const { results: suivi } = await env.DB.prepare('SELECT * FROM devis_suivi WHERE devis_id = ? ORDER BY id DESC').bind(id).all();
+  const { results: suivi } = await env.DB.prepare('SELECT * FROM devis_suivi WHERE devis_id = ? ORDER BY id').bind(id).all();
+  if (!a.jeton) {
+    await env.DB.prepare('UPDATE devis SET jeton = ? WHERE id = ? AND jeton IS NULL').bind(jeton(), id).run();
+    a.jeton = (await env.DB.prepare('SELECT jeton FROM devis WHERE id = ?').bind(id).first()).jeton;
+  }
+  const lien = `${url.origin}/message/${a.jeton}`;
   const { email, tel, indicatif } = coordonnees(a.contact);
   const calcul = joursEntre(a);
-  const pris = suivi.find((s) => s.type === 'prise');
+  const pris = suivi.findLast((s) => s.type === 'prise');
   const alertes = [
     a.jours && calcul && a.jours !== calcul && `Le voyageur indique ${a.jours} jours, mais ses dates en couvrent ${calcul}. À vérifier avec lui.`,
     a.personnes > PLACES && `${a.personnes} voyageurs : la voiture n’a que ${PLACES} places passagers.`,
     !indicatif && 'Le numéro n’a pas d’indicatif de pays : WhatsApp risque de ne pas le trouver.',
   ].filter(Boolean).map((x) => `<p class="alerte">⚠️ ${esc(x)}</p>`).join('');
-  const titres = { reponse: 'a répondu', note: 'a noté', prise: 's’occupe de cette demande' };
-  const canaux = { whatsapp: ' sur WhatsApp', email: ' par e-mail', autre: '' };
-  const historique = suivi.map((s) => `<div class="carte"><p><b>${esc(s.auteur)}</b> ${titres[s.type] || ''}${canaux[s.canal] || ''} · <span class="petit">${quand(s.cree)}</span></p>${s.texte ? `<div class="texte">${esc(s.texte)}</div>` : ''}</div>`).join('');
+  const titres = { reponse: 'a répondu', message: 'a répondu', recu: 'a écrit', note: 'a noté', prise: 's’occupe de cette demande' };
+  const canaux = { whatsapp: ' sur WhatsApp', email: ' par e-mail', site: ' sur le site', autre: '' };
+  const historique = suivi.map((s) => `<div class="carte ${s.type === 'recu' ? 'eux' : s.type === 'message' ? 'moi' : ''}"><p><b>${esc(s.auteur)}</b> ${titres[s.type] || ''}${canaux[s.canal] || ''} · <span class="petit">${quand(s.cree)}</span></p>${s.texte ? `<div class="texte">${esc(s.texte)}</div>` : ''}</div>`).join('');
+  const m = MODELES[a.langue] || MODELES.en;
+  const annonce = m.annonce.replace('{prenom}', a.prenom).replace('{lien}', lien);
+  const prevenir = `<section class="carte moi"><h2>${url.searchParams.get('prevenir') ? 'Réponse enregistrée sur le site' : 'Conversation sur le site'}</h2>
+    <p>${url.searchParams.get('prevenir') ? `Dernière étape : prévenez ${esc(a.prenom)}. Le site n’envoie pas d’alerte tout seul.` : `Page privée de ${esc(a.prenom)}, pour lire vos réponses et vous écrire.`}</p>
+    <div class="b">${tel ? `<a class="lien" target="_blank" rel="noopener" href="https://wa.me/${tel}?text=${encodeURIComponent(annonce)}">💬 Envoyer le lien sur WhatsApp</a>` : ''}${email ? `<a class="lien" href="mailto:${encodeURIComponent(email).replace('%40', '@')}?subject=${encodeURIComponent(m.objet)}&amp;body=${encodeURIComponent(annonce)}">✉️ Envoyer le lien par e-mail</a>` : ''}</div>
+    <p class="petit texte">${esc(lien)}</p></section>`;
   const options = Object.entries(LANGUES).map(([k, v]) => `<option value="${k}"${k === a.langue ? ' selected' : ''}>${v}</option>`).join('');
   const corps = `<article class="${esc(a.statut)}"><p><b>${STATUTS[a.statut] || esc(a.statut)}</b> · ${esc(LANGUES[a.langue] || a.langue)} · reçu le ${quand(a.cree)} (heure de Madagascar)</p>
     <p>${resume(a)}</p><p>Contact : <b class="texte">${esc(a.contact)}</b></p>${a.message ? `<blockquote>${esc(a.message)}</blockquote>` : ''}${alertes}${pris ? `<p>👤 ${esc(pris.auteur)} s’en occupe</p>` : ''}
     <div class="b">${a.statut === 'nouveau' && pris?.auteur !== ctx.auteur ? bouton(id, 'prise', '👤 Je m’en occupe') : ''}${a.statut !== 'nouveau' ? bouton(id, 'nouveau', '↩︎ Remettre à traiter') : ''}${a.statut !== 'classe' ? bouton(id, 'classe', '📁 Classer') : ''}${bouton(id, 'supprimer', '🗑 Supprimer', 'Supprimer définitivement cette demande et son historique ?')}</div></article>
+  ${url.searchParams.get('prevenir') ? prevenir : ''}
+  ${historique ? `<h2>Échanges</h2>${historique}` : ''}
   <section class="carte"><h2>Répondre</h2>
     <div id="reglages"><div class="g"><label>Langue<select id="langue">${options}</select></label><label>Jours<input id="jours" type="number" min="1" max="120" value="${a.jours || calcul || ''}"></label><label>€ par jour<input id="tarif" type="number" min="1" value="${TARIF}"></label><label>Carburant estimé (€)<input id="carburant" type="number" min="0" placeholder="facultatif"></label></div>
     <label class="c"><input type="checkbox" id="dispo"> Disponibilité vérifiée : la confirmer dans le message</label>
     <label>Visites et activités (facultatif, une par ligne, dans la langue du voyageur)<textarea id="visites" rows="3"></textarea></label>
     <fieldset><legend>Questions à poser</legend>${Object.entries(QUESTIONS).map(([k, v]) => `<label class="c"><input type="checkbox" data-q="${k}"${k === 'vols' || (k === 'jours' && a.jours && calcul && a.jours !== calcul) || (k === 'route' && !a.itineraire) ? ' checked' : ''}> ${v}</label>`).join('')}</fieldset></div>
-    <form method="post" id="envoi"><input type="hidden" name="id" value="${id}"><input type="hidden" name="action" value="reponse"><input type="hidden" name="canal" id="canal" value="autre">
+    <form method="post" id="envoi"><input type="hidden" name="id" value="${id}"><input type="hidden" name="canal" id="canal" value="autre">
       <label>Message (modifiable)<textarea name="texte" id="texte" rows="16" maxlength="6000" required></textarea></label>
       <p id="modifie" class="petit" hidden>Vous avez modifié le texte : les réglages ne le changent plus. <button type="button" id="refaire">Refaire le message</button></p>
-      <div class="b">${tel ? '<a class="lien" id="wa" target="_blank" rel="noopener">💬 Ouvrir dans WhatsApp</a>' : ''}${email ? '<a class="lien" id="mail">✉️ Ouvrir dans l’e-mail</a>' : ''}<button type="button" id="copier">📋 Copier</button></div>
+      <div class="b"><button class="fort" id="site" name="action" value="message">📨 Répondre sur le site</button></div>
+      <p class="petit">Le voyageur lit la réponse sur sa page privée et peut vous répondre. Vous lui envoyez ensuite le lien.</p>
+      <details><summary>Ou répondre par WhatsApp ou e-mail</summary><div class="b">${tel ? '<a class="lien" id="wa" target="_blank" rel="noopener">💬 Ouvrir dans WhatsApp</a>' : ''}${email ? '<a class="lien" id="mail">✉️ Ouvrir dans l’e-mail</a>' : ''}<button type="button" id="copier">📋 Copier</button></div>
       <p class="petit">Rien ne part tout seul : vous envoyez le message depuis WhatsApp ou votre messagerie, puis vous l’enregistrez ici.</p>
-      <div class="b"><button class="fort" id="fait">✅ Message envoyé : enregistrer</button></div></form></section>
+      <div class="b"><button id="fait" name="action" value="reponse">✅ Message envoyé : enregistrer</button></div></details></form></section>
+  ${url.searchParams.get('prevenir') ? '' : prevenir}
   <section class="carte"><h2>Note interne</h2><form method="post"><input type="hidden" name="id" value="${id}"><label>Visible seulement par vous deux<textarea name="texte" rows="2" maxlength="6000" required></textarea></label><button name="action" value="note">Ajouter la note</button></form></section>
-  <h2>Historique</h2>${historique || '<p>Rien pour l’instant.</p>'}`;
+`;
   const donnees = JSON.stringify({ id, prenom: a.prenom, auteur: ctx.auteur, tel, email, modeles: MODELES }).replace(/</g, '\\u003c');
   return page(ctx, a.prenom, corps, `(${client})(${donnees});`);
 }

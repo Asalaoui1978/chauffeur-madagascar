@@ -1,6 +1,7 @@
 // Phrases des réponses aux demandes de devis, dans la langue du voyageur. {…} est remplacé dans la page.
 export const MODELES = {
   fr: {
+    annonce: "Bonjour {prenom}, votre réponse pour Madagascar est prête. Lisez-la et répondez ici, c’est votre page privée : {lien}", titre: "Votre demande de voyage", prive: "Page privée : gardez ce lien, il suffit pour lire et répondre. Vos messages sont effacés 12 mois après votre demande.", demande: "Votre demande", vous: "Vous", champ: "Votre message", envoyer: "Envoyer", recu: "Merci, votre message est bien arrivé.", recuP: "Nous vous répondrons ici. Gardez le lien de cette page et revenez la consulter.", limite: "Trop de messages aujourd’hui. Réessayez demain ou écrivez-nous sur WhatsApp.", absent: "Page introuvable", absentP: "Cette conversation n’existe pas ou a été effacée.",
     objet: 'Votre voyage à Madagascar', bonjour: 'Bonjour {prenom},', merci: 'Merci pour votre demande, nous l’avons bien reçue.',
     dispo: 'La voiture et le chauffeur sont disponibles à vos dates.',
     prix: 'Voiture et chauffeur : {jours} jours × {tarif} € = {total} €. C’est le prix de la voiture, jusqu’à 4 passagers, pas un prix par personne.',
@@ -11,6 +12,7 @@ export const MODELES = {
     suite: 'Je vous confirmerai ensuite la disponibilité et le prix définitif.', fin: 'Bien cordialement,',
   },
   en: {
+    annonce: "Hello {prenom}, your reply about Madagascar is ready. Read it and answer here, this is your private page: {lien}", titre: "Your travel request", prive: "Private page: keep this link, it is all you need to read and reply. Your messages are deleted 12 months after your request.", demande: "Your request", vous: "You", champ: "Your message", envoyer: "Send", recu: "Thank you, your message has arrived.", recuP: "We will reply here. Keep the link to this page and come back to check it.", limite: "Too many messages today. Please try again tomorrow or write to us on WhatsApp.", absent: "Page not found", absentP: "This conversation does not exist or has been deleted.",
     objet: 'Your trip to Madagascar', bonjour: 'Hello {prenom},', merci: 'Thank you for your request, we have received it.',
     dispo: 'The car and driver are available on your dates.',
     prix: 'Car and driver: {jours} days × €{tarif} = €{total}. This is the price for the car, up to 4 passengers, not per person.',
@@ -21,6 +23,7 @@ export const MODELES = {
     suite: 'I will then confirm availability and the final price.', fin: 'Kind regards,',
   },
   de: {
+    annonce: "Guten Tag {prenom}, unsere Antwort zu Ihrer Madagaskar-Reise ist da. Hier können Sie sie lesen und antworten, das ist Ihre private Seite: {lien}", titre: "Ihre Reiseanfrage", prive: "Private Seite: Bewahren Sie diesen Link auf, er genügt zum Lesen und Antworten. Ihre Nachrichten werden 12 Monate nach Ihrer Anfrage gelöscht.", demande: "Ihre Anfrage", vous: "Sie", champ: "Ihre Nachricht", envoyer: "Senden", recu: "Vielen Dank, Ihre Nachricht ist angekommen.", recuP: "Wir antworten Ihnen hier. Bewahren Sie den Link auf und schauen Sie wieder vorbei.", limite: "Zu viele Nachrichten heute. Bitte versuchen Sie es morgen wieder oder schreiben Sie uns auf WhatsApp.", absent: "Seite nicht gefunden", absentP: "Diese Unterhaltung existiert nicht oder wurde gelöscht.",
     objet: 'Ihre Reise nach Madagaskar', bonjour: 'Guten Tag {prenom},', merci: 'vielen Dank für Ihre Anfrage, wir haben sie erhalten.',
     dispo: 'Auto und Fahrer sind an Ihren Reisedaten verfügbar.',
     prix: 'Auto mit Fahrer: {jours} Tage × {tarif} € = {total} €. Das ist der Preis für das Auto mit bis zu 4 Fahrgästen, nicht pro Person.',
@@ -31,6 +34,7 @@ export const MODELES = {
     suite: 'Danach bestätige ich Ihnen die Verfügbarkeit und den endgültigen Preis.', fin: 'Mit freundlichen Grüßen',
   },
   it: {
+    annonce: "Buongiorno {prenom}, la risposta per il suo viaggio in Madagascar è pronta. Può leggerla e rispondere qui, è la sua pagina privata: {lien}", titre: "La sua richiesta di viaggio", prive: "Pagina privata: conservi questo link, basta per leggere e rispondere. I messaggi vengono cancellati 12 mesi dopo la richiesta.", demande: "La sua richiesta", vous: "Lei", champ: "Il suo messaggio", envoyer: "Inviare", recu: "Grazie, il suo messaggio è arrivato.", recuP: "Le risponderemo qui. Conservi il link di questa pagina e torni a consultarla.", limite: "Troppi messaggi oggi. Riprovi domani o ci scriva su WhatsApp.", absent: "Pagina non trovata", absentP: "Questa conversazione non esiste o è stata cancellata.",
     objet: 'Il suo viaggio in Madagascar', bonjour: 'Buongiorno {prenom},', merci: 'grazie per la sua richiesta, l’abbiamo ricevuta.',
     dispo: 'L’auto e l’autista sono disponibili nelle sue date.',
     prix: 'Auto con autista: {jours} giorni × {tarif} € = {total} €. È il prezzo dell’auto, fino a 4 passeggeri, non a persona.',
@@ -41,6 +45,7 @@ export const MODELES = {
     suite: 'Poi le confermerò la disponibilità e il prezzo definitivo.', fin: 'Cordiali saluti,',
   },
   es: {
+    annonce: "Hola {prenom}, la respuesta para su viaje a Madagascar está lista. Puede leerla y responder aquí, es su página privada: {lien}", titre: "Su solicitud de viaje", prive: "Página privada: guarde este enlace, basta para leer y responder. Sus mensajes se borran 12 meses después de su solicitud.", demande: "Su solicitud", vous: "Usted", champ: "Su mensaje", envoyer: "Enviar", recu: "Gracias, su mensaje ha llegado.", recuP: "Le responderemos aquí. Guarde el enlace de esta página y vuelva a consultarla.", limite: "Demasiados mensajes hoy. Inténtelo mañana o escríbanos por WhatsApp.", absent: "Página no encontrada", absentP: "Esta conversación no existe o se ha borrado.",
     objet: 'Su viaje a Madagascar', bonjour: 'Hola {prenom}:', merci: 'Gracias por su solicitud, la hemos recibido.',
     dispo: 'El coche y el chófer están disponibles en sus fechas.',
     prix: 'Coche con chófer: {jours} días × {tarif} € = {total} €. Es el precio del coche, hasta 4 pasajeros, no por persona.',
