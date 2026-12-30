@@ -88,4 +88,4 @@ Los lémures están entre los mamíferos más amenazados del mundo. Según la [U
 - **En 10 a 14 días:** Andasibe y la RN7. Puede ver el indri, el lémur dorado del bambú, los de cola anillada y los sifakas en un solo viaje. Es mi consejo para la primera vez.
 - **En la estación seca:** la costa Oeste, con Kirindy y sus paseos nocturnos.
 
-Las etapas se describen en [qué ver en Madagascar](/es/que-voir/), y todos estos lugares están en el [mapa turístico](/es/carte/). Le llevo por [50 € al día](/es/chauffeur/), sin combustible ni peajes. Dígame con qué lémur sueña y preparo la ruta a su alrededor.
+Las etapas se describen en [qué ver en Madagascar](/es/que-voir/), y todos estos lugares están en el [mapa turístico](/es/carte/). Le llevo por [70 € al día](/es/chauffeur/), sin combustible ni peajes. Dígame con qué lémur sueña y preparo la ruta a su alrededor.

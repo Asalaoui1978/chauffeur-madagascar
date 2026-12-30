@@ -88,4 +88,4 @@ I lemuri sono tra i mammiferi più minacciati al mondo. Secondo l'[IUCN](https:/
 - **In 10-14 giorni:** Andasibe e la RN7. Potete vedere l'indri, il lemure dorato del bambù, i lemuri catta e i sifaka in un solo viaggio. È il mio consiglio per la prima volta.
 - **Nella stagione secca:** la costa Ovest, con Kirindy e le sue passeggiate notturne.
 
-Le tappe sono descritte in [cosa vedere in Madagascar](/it/que-voir/), e tutti questi luoghi sono sulla [cartina turistica](/it/carte/). Vi accompagno per [50 € al giorno](/it/chauffeur/), carburante e pedaggi esclusi. Ditemi quale lemure sognate di vedere e costruisco il viaggio intorno.
+Le tappe sono descritte in [cosa vedere in Madagascar](/it/que-voir/), e tutti questi luoghi sono sulla [cartina turistica](/it/carte/). Vi accompagno per [70 € al giorno](/it/chauffeur/), carburante e pedaggi esclusi. Ditemi quale lemure sognate di vedere e costruisco il viaggio intorno.

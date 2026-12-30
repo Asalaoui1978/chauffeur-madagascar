@@ -12,7 +12,7 @@ export const site = {
   facebook: 'https://www.facebook.com/share/14uCRcZVfkL/',
   email: '', // [À COMPLÉTER] e-mail (laisser vide pour le masquer)
   languages: ["mg", "fr", "en"], // codes de langue (schema.org knowsLanguage)
-  tarifJour: 50, // € par jour, chauffeur + véhicule, hors carburant et péages (confirmé nov. 2026)
+  tarifJour: 70, // € par jour, chauffeur + véhicule, hors carburant et péages (70 € depuis le 30 déc. 2026, 50 € avant)
   vehicle: 'Kia Sportage 4x4', // quatre roues motrices, climatisé, 5 places (confirmé nov. 2026)
   beloSurMerSite: 'https://visitbelosurmer.com/',
 };
@@ -23,9 +23,9 @@ export const whatsappLink = (message = 'Bonjour Tripack, je prépare un voyage �
 // Offre « chauffeur + 4x4 à la journée » pour les données structurées (schema.org)
 export const dayOffer = {
   '@type': 'Offer',
-  price: '50',
+  price: String(site.tarifJour),
   priceCurrency: 'EUR',
   availability: 'https://schema.org/InStock',
-  priceSpecification: { '@type': 'UnitPriceSpecification', price: 50, priceCurrency: 'EUR', unitCode: 'DAY', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'DAY' } },
+  priceSpecification: { '@type': 'UnitPriceSpecification', price: site.tarifJour, priceCurrency: 'EUR', unitCode: 'DAY', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'DAY' } },
   description: 'Private driver-guide with air-conditioned Kia Sportage 4x4 (up to 4 passengers), per day, excluding fuel and tolls',
 };

@@ -90,4 +90,4 @@ Les lémuriens sont parmi les mammifères les plus menacés du monde. Selon l'[U
 - **En 10 à 14 jours :** Andasibe et la RN7. Vous voyez l'indri, le lémur bambou doré, les makis catta et les sifakas dans un seul voyage. C'est mon conseil pour une première fois.
 - **En saison sèche :** la côte Ouest, avec Kirindy et ses balades de nuit.
 
-Les étapes sont détaillées dans [que voir à Madagascar](/que-voir/), et tous ces lieux sont sur la [carte touristique](/carte/). Pour le trajet, je vous conduis pour [50 € par jour](/chauffeur/), hors carburant et péages. Dites-moi quel lémurien vous fait rêver, je construis la route autour.
+Les étapes sont détaillées dans [que voir à Madagascar](/que-voir/), et tous ces lieux sont sur la [carte touristique](/carte/). Pour le trajet, je vous conduis pour [70 € par jour](/chauffeur/), hors carburant et péages. Dites-moi quel lémurien vous fait rêver, je construis la route autour.

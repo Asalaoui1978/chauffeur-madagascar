@@ -4,7 +4,7 @@ layout: ../../layouts/Article.astro
 title: "Combien coûte un chauffeur à Madagascar ? Prix et ce qui est inclus"
 description: "Prix d'une voiture ou d'un 4x4 avec chauffeur à Madagascar, ce qui est compris (ou pas), le carburant, les pièges à éviter et comment obtenir un devis clair."
 date: "2026-11-12"
-updated: "2026-12-23"
+updated: "2026-12-30"
 photo: "threepac-4x4"
 keywords: ["prix chauffeur Madagascar", "location voiture avec chauffeur Madagascar", "4x4 avec chauffeur Madagascar tarif"]
 ---
@@ -29,7 +29,7 @@ Ne sont généralement **pas** inclus : les entrées des parcs nationaux, les gu
 
 ## Quel ordre de prix ?
 
-Les tarifs varient selon la saison (juillet-août est la période la plus demandée), le type de véhicule et la route. Pour donner un ordre d'idée, les voyageurs qui partagent leur expérience sur les forums parlent souvent d'une fourchette d'**environ 40 à 60 € par jour pour un 4x4 avec chauffeur, frais du chauffeur compris, carburant en plus**. Une berline pour la RN7 coûte moins cher qu'un 4x4 pour la côte Ouest.
+Les tarifs varient selon la saison (juillet-août est la période la plus demandée), le type de véhicule et la route. Pour donner un ordre d'idée, les voyageurs qui partagent leur expérience sur les forums parlent souvent d'une fourchette d'**environ 40 à 60 € par jour pour un 4x4 avec chauffeur, frais du chauffeur compris, carburant en plus**. Une berline pour la RN7 coûte moins cher qu'un 4x4 pour la côte Ouest. Mon tarif est un peu au-dessus de cette fourchette : 70 € par jour, avec un 4x4 climatisé et un chauffeur-guide qui a 20 ans de route et parle français et anglais.
 
 Ces chiffres sont indicatifs : le seul prix qui compte, c'est le devis détaillé pour **votre** voyage. Un tarif très bas cache souvent un véhicule fatigué ou des « suppléments » découverts en route ; un tarif très élevé n'est pas forcément synonyme de meilleur service.
 
@@ -52,7 +52,7 @@ Un bon chauffeur répond à toutes ces questions sans hésiter, par écrit.
 
 ## Comment je fais mes devis
 
-Mon tarif est simple : **50 € par jour** pour moi et mon 4x4 Kia Sportage climatisé (jusqu'à 4 passagers), **hors carburant et péages**. Je m'occupe moi-même de mes repas et de mon hébergement : vous n'avez rien à payer pour moi en plus. Le carburant dépend surtout de la route : goudron ou pistes.
+Mon tarif est simple : **70 € par jour** pour moi et mon 4x4 Kia Sportage climatisé (jusqu'à 4 passagers), **hors carburant et péages**. Je m'occupe moi-même de mes repas et de mon hébergement : vous n'avez rien à payer pour moi en plus. Le carburant dépend surtout de la route : goudron ou pistes.
 
 Chaque voyage est différent, alors je fais un devis sur mesure : dites-moi vos dates, combien vous êtes et ce que vous voulez voir, et je vous envoie un prix détaillé avec ce qui est inclus et ce qui ne l'est pas. Le plus simple est de passer par [le formulaire de devis](/contact/) : un e-mail ou un numéro WhatsApp suffit pour recevoir la réponse.
 

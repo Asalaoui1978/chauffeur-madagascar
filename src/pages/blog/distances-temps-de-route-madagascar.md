@@ -94,7 +94,7 @@ De janvier à mars, les pluies peuvent couper une route en quelques heures. Gard
 
 ## Combien coûte un trajet avec chauffeur ?
 
-Le tarif est de **50 € par jour pour la voiture et le chauffeur**, jusqu'à 4 personnes, hors carburant et péages. Un trajet de deux jours coûte donc 100 €, plus le carburant. Si vous ne faites qu'un aller, demandez comment est compté le retour du véhicule.
+Le tarif est de **70 € par jour pour la voiture et le chauffeur**, jusqu'à 4 personnes, hors carburant et péages. Un trajet de deux jours coûte donc 100 €, plus le carburant. Si vous ne faites qu'un aller, demandez comment est compté le retour du véhicule.
 
 - [Le prix de chaque circuit](/chauffeur/)
 - [Le budget complet d'un voyage](/blog/prix-voyage-madagascar/)

@@ -31,8 +31,8 @@ export const villes: Ville[] = [
     text: {
       fr: {
         name: 'Antananarivo',
-        title: 'Location voiture Antananarivo avec chauffeur : 50 €/jour',
-        description: "Location de 4x4 avec chauffeur à Antananarivo (Tana), 50 €/jour hors carburant : accueil à Ivato, visites, excursions et départ des circuits. Devis gratuit.",
+        title: 'Location voiture Antananarivo avec chauffeur : 70 €/jour',
+        description: "Location de 4x4 avec chauffeur à Antananarivo (Tana), 70 €/jour hors carburant : accueil à Ivato, visites, excursions et départ des circuits. Devis gratuit.",
         h1: 'Location de voiture avec chauffeur à Antananarivo',
         intro: [
           "Tana est la base de Tripack. C'est d'ici que partent presque tous les circuits : la RN7 vers le Sud, la route du Sud-Est vers les Pangalanes, et la route du Nord vers Nosy Be.",
@@ -47,8 +47,8 @@ export const villes: Ville[] = [
       },
       en: {
         name: 'Antananarivo',
-        title: 'Antananarivo car rental with driver: €50/day, 4x4 included',
-        description: '4x4 hire with an English-speaking driver in Antananarivo (Tana), €50/day excluding fuel: Ivato airport pick-up, city tours, day trips. Free quote.',
+        title: 'Antananarivo car rental with driver: €70/day, 4x4 included',
+        description: '4x4 hire with an English-speaking driver in Antananarivo (Tana), €70/day excluding fuel: Ivato airport pick-up, city tours, day trips. Free quote.',
         h1: 'Car rental with driver in Antananarivo',
         intro: [
           "Tana is Tripack's home base. Almost every tour starts here: the RN7 to the South, the South-East road to the Pangalanes, and the northern road to Nosy Be.",
@@ -63,7 +63,7 @@ export const villes: Ville[] = [
       },
       de: {
         name: "Antananarivo",
-        title: "Mietwagen mit Fahrer in Antananarivo: 4x4 für 50 € pro Tag",
+        title: "Mietwagen mit Fahrer in Antananarivo: 4x4 für 70 € pro Tag",
         description: "Englischsprachiger Privatfahrer in Antananarivo: Flughafentransfer, Stadtrundfahrt in Tana, Ausflüge und Start der Rundreisen RN7, Südosten und Nosy Be.",
         h1: "Mietwagen mit Fahrer in Antananarivo",
         intro: [
@@ -79,7 +79,7 @@ export const villes: Ville[] = [
       },
       it: {
         name: 'Antananarivo',
-        title: 'Noleggio auto con autista ad Antananarivo: 4x4 a 50 €/giorno',
+        title: 'Noleggio auto con autista ad Antananarivo: 4x4 a 70 €/giorno',
         description: "Autista privato ad Antananarivo: accoglienza in aeroporto, visite di Tana, escursioni e partenza dei circuiti RN7, Sud-Est e Nosy Be con Tripack.",
         h1: 'Noleggio auto con autista ad Antananarivo',
         intro: [
@@ -95,7 +95,7 @@ export const villes: Ville[] = [
       },
       es: {
         name: 'Antananarivo',
-        title: 'Alquiler de coche con chófer en Antananarivo: 4x4, 50 €/día',
+        title: 'Alquiler de coche con chófer en Antananarivo: 4x4, 70 €/día',
         description: 'Chófer privado en Antananarivo: recogida en el aeropuerto, visitas de Tana, excursiones y salida de los circuitos RN7, Sudeste y Nosy Be con Tripack.',
         h1: 'Alquiler de coche con chófer en Antananarivo',
         intro: [

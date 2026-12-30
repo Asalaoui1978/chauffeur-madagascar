@@ -64,7 +64,7 @@ def poissons(x, y, col, flip=1):
 mer = lambda x, y, *l: ''.join(f'<text x="{x}" y="{y + i * 24}" class="m" text-anchor="middle">{t}</text>' for i, t in enumerate(l))
 FR = {'file': 'carte-touristique-madagascar', 't': ['Carte touristique', 'de Madagascar'], 'st': 'Les lieux à voir, en photos', 'cat': [c[1] for c in CAT.values()], 'route': 'Routes de Patrick',
  'sea': ['Baleines à bosse', 'Requin-baleine', 'Dauphins', 'Raie manta', 'Tortue marine'], 'ocean': ['Océan Indien', 'Canal du', 'Mozambique'], 'notes': ['Photos', 'Pictogrammes', 'Tracés indicatifs'],
- 'pdf': 'Tripack, chauffeur-guide avec 4x4 · dès 50 € par jour · WhatsApp +261 34 70 909 09', 'p': [[q[0], q[1]] for q in P]}
+ 'pdf': 'Tripack, chauffeur-guide avec 4x4 · dès 70 € par jour · WhatsApp +261 34 70 909 09', 'p': [[q[0], q[1]] for q in P]}
 LANGS = {'fr': FR, **json.load(open('scripts/carte-touristique-textes.json'))}
 def dessine(L):
     random.seed(4)

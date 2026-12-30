@@ -88,4 +88,4 @@ Lemurs are among the most threatened mammals in the world. According to the [IUC
 - **In 10 to 14 days:** Andasibe and the RN7. You can see the indri, the golden bamboo lemur, ring-tailed lemurs and sifakas in a single trip. This is my advice for a first visit.
 - **In the dry season:** the West coast, with Kirindy and its night walks.
 
-The stages are described in [what to see in Madagascar](/en/que-voir/), and all these places are on the [tourist map](/en/carte/). I drive you for [€50 per day](/en/chauffeur/), excluding fuel and tolls. Tell me which lemur you dream of, and I will build the route around it.
+The stages are described in [what to see in Madagascar](/en/que-voir/), and all these places are on the [tourist map](/en/carte/). I drive you for [€70 per day](/en/chauffeur/), excluding fuel and tolls. Tell me which lemur you dream of, and I will build the route around it.

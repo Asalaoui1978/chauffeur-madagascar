@@ -9,7 +9,7 @@ keywords: ["prix voyage Madagascar", "budget Madagascar", "combien coûte un voy
 faqTitle: "Questions fréquentes sur le budget"
 faq:
   - q: "Quel budget pour 10 jours à Madagascar à deux ?"
-    a: "Environ 970 à 1 370 € pour deux sur la RN7, soit 490 à 690 € par personne, avec voiture et chauffeur, carburant, hôtels, repas, deux parcs et visa. Le vol international, les boissons et les achats sont en plus."
+    a: "Environ 1 170 à 1 570 € pour deux sur la RN7, soit 590 à 790 € par personne, avec voiture et chauffeur, carburant, hôtels, repas, deux parcs et visa. Le vol international, les boissons et les achats sont en plus."
   - q: "Combien coûte le visa pour Madagascar ?"
     a: "Fin décembre 2026, l'e-visa affiché sur le portail officiel coûte 30 € jusqu'à 15 jours, 35 € de 16 à 30 jours et 40 € de 31 à 60 jours."
   - q: "Peut-on payer par carte à Madagascar ?"
@@ -22,22 +22,22 @@ faq:
 
 | Poste | Calcul | Pour deux |
 | --- | --- | --- |
-| Voiture et chauffeur | 10 jours × 50 € | 500 € |
+| Voiture et chauffeur | 10 jours × 70 € | 700 € |
 | Carburant | 1 000 km, hypothèse de 10 L aux 100 km, à 5 300 Ar le litre | environ 106 € |
 | Hôtels | 9 nuits en chambre double, de 50 000 à 200 000 Ar | 90 à 360 € |
 | Repas | 2 repas par jour et par personne, de 20 000 à 30 000 Ar | 160 à 240 € |
 | Parcs | Ranomafana et l'Isalo, une journée chacun | 48 € |
 | Guides des parcs | 2 visites, de 20 000 à 150 000 Ar | 8 à 60 € |
 | E-visa | jusqu'à 15 jours, 30 € par personne | 60 € |
-| **Total** | | **environ 970 à 1 370 €** |
+| **Total** | | **environ 1 170 à 1 570 €** |
 
-Cela fait **490 à 690 € par personne**. Il faut ajouter le vol international, les boissons, les pourboires et les souvenirs. À quatre dans la voiture, la part du transport est divisée par deux.
+Cela fait **590 à 790 € par personne**. Il faut ajouter le vol international, les boissons, les pourboires et les souvenirs. À quatre dans la voiture, la part du transport est divisée par deux.
 
 C'est un ordre de grandeur, pas un devis : le kilométrage et la consommation dépendent de la route. Si vous terminez à Tuléar, demandez aussi comment est compté le retour du véhicule.
 
 ## Le transport : le poste à regarder en premier
 
-Mon tarif est de **50 € par jour pour la voiture et le chauffeur ensemble**, jusqu'à 4 passagers, hors carburant et péages. Mes repas et mon hébergement sont à ma charge. Comparez bien : certaines offres affichent un prix pour le chauffeur seul, et la voiture s'ajoute ensuite.
+Mon tarif est de **70 € par jour pour la voiture et le chauffeur ensemble**, jusqu'à 4 passagers, hors carburant et péages. Mes repas et mon hébergement sont à ma charge. Comparez bien : certaines offres affichent un prix pour le chauffeur seul, et la voiture s'ajoute ensuite.
 
 - [Le prix de chaque circuit, calculé](/chauffeur/)
 - [Partager la voiture avec d'autres voyageurs](/partager-chauffeur/)

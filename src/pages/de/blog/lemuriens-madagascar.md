@@ -88,4 +88,4 @@ Lemuren gehören zu den am stärksten bedrohten Säugetieren der Welt. Laut [IUC
 - **In 10 bis 14 Tagen:** Andasibe und die RN7. So können Sie Indri, Goldenen Bambuslemur, Kattas und Sifakas auf einer einzigen Reise sehen. Das ist mein Rat für das erste Mal.
 - **In der Trockenzeit:** die Westküste mit Kirindy und seinen Nachtwanderungen.
 
-Die Etappen stehen bei den [Sehenswürdigkeiten Madagaskars](/de/que-voir/), und alle Orte finden Sie auf der [Touristenkarte](/de/carte/). Ich fahre Sie für [50 € pro Tag](/de/chauffeur/), ohne Kraftstoff und Mautgebühren. Sagen Sie mir, von welchem Lemur Sie träumen, und ich plane die Route darum herum.
+Die Etappen stehen bei den [Sehenswürdigkeiten Madagaskars](/de/que-voir/), und alle Orte finden Sie auf der [Touristenkarte](/de/carte/). Ich fahre Sie für [70 € pro Tag](/de/chauffeur/), ohne Kraftstoff und Mautgebühren. Sagen Sie mir, von welchem Lemur Sie träumen, und ich plane die Route darum herum.

@@ -94,7 +94,7 @@ De enero a marzo, las lluvias pueden cortar una carretera en pocas horas. Guarde
 
 ## ¿Cuánto cuesta un trayecto con chófer?
 
-La tarifa es de **50 € al día por el coche y el chófer**, hasta 4 personas, sin combustible ni peajes. Un trayecto de dos días cuesta, por tanto, 100 € más el combustible. Si solo hace la ida, pregunte cómo se cuenta el regreso del vehículo.
+La tarifa es de **70 € al día por el coche y el chófer**, hasta 4 personas, sin combustible ni peajes. Un trayecto de dos días cuesta, por tanto, 100 € más el combustible. Si solo hace la ida, pregunte cómo se cuenta el regreso del vehículo.
 
 - [El precio de cada circuito](/es/chauffeur/)
 - [El presupuesto completo de un viaje](/es/blog/prix-voyage-madagascar/)

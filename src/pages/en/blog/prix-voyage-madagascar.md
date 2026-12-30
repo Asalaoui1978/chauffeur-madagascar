@@ -9,7 +9,7 @@ keywords: ["Madagascar trip cost", "Madagascar travel budget", "how much does a 
 faqTitle: "Budget questions"
 faq:
   - q: "How much do 10 days in Madagascar cost for two?"
-    a: "About €970 to €1,370 for two on the RN7, or €490 to €690 each, including car and driver, fuel, hotels, meals, two parks and visa. International flights, drinks and shopping are extra."
+    a: "About €1,170 to €1,570 for two on the RN7, or €590 to €790 each, including car and driver, fuel, hotels, meals, two parks and visa. International flights, drinks and shopping are extra."
   - q: "How much is a Madagascar visa?"
     a: "In late December 2026 the official portal lists the e-visa at €30 for up to 15 days, €35 for 16 to 30 days and €40 for 31 to 60 days."
   - q: "Can you pay by card in Madagascar?"
@@ -22,22 +22,22 @@ faq:
 
 | Item | How it is worked out | For two |
 | --- | --- | --- |
-| Car and driver | 10 days × €50 | €500 |
+| Car and driver | 10 days × €70 | €700 |
 | Fuel | 1,000 km, assuming 10 L per 100 km, at 5,300 Ar per litre | about €106 |
 | Hotels | 9 nights in a double room, 50,000 to 200,000 Ar | €90 to €360 |
 | Meals | 2 meals a day each, 20,000 to 30,000 Ar | €160 to €240 |
 | Parks | Ranomafana and Isalo, one day each | €48 |
 | Park guides | 2 visits, 20,000 to 150,000 Ar | €8 to €60 |
 | E-visa | up to 15 days, €30 each | €60 |
-| **Total** | | **about €970 to €1,370** |
+| **Total** | | **about €1,170 to €1,570** |
 
-That is **€490 to €690 per person**. Add the international flight, drinks, tips and souvenirs. With four in the car, each person's share of the transport is halved.
+That is **€590 to €790 per person**. Add the international flight, drinks, tips and souvenirs. With four in the car, each person's share of the transport is halved.
 
 This is an estimate, not a quote: distance and fuel use depend on the route. If you finish in Tulear, also ask how the car's return journey is charged.
 
 ## Transport: look at this first
 
-My rate is **€50 per day for the car and the driver together**, up to 4 passengers, excluding fuel and tolls. I pay for my own meals and accommodation. Compare carefully: some offers show a price for the driver alone, and the car is then added on top.
+My rate is **€70 per day for the car and the driver together**, up to 4 passengers, excluding fuel and tolls. I pay for my own meals and accommodation. Compare carefully: some offers show a price for the driver alone, and the car is then added on top.
 
 - [The price of each tour, worked out](/en/chauffeur/)
 - [Sharing the car with other travellers](/en/partager-chauffeur/)

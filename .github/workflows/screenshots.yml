@@ -10,6 +10,19 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm install && npm run build
+      - name: Ancien tarif encore visible dans les pages ?
+        run: |
+          cat > /tmp/tarif.py <<'P'
+          import re, glob, html
+          n = 0; vus = {}
+          for f in glob.glob('dist/**/*.html', recursive=True):
+              t = html.unescape(open(f, encoding='utf8').read())
+              for m in re.finditer(r'(?<![\d.,\u202f])(?:12[.,]50|50)\s?(?:€|EUR|euros?)|€\s?(?:12\.50|50)(?![\d.,]?\d)|"price": ?"?50\b', t):
+                  n += 1; print('RESTE', f, t[max(0, m.start() - 60):m.end() + 20].replace('\n', ' '))
+              if '70 €' in t or '€70' in t or '70\u202f€' in t or '70\xa0€' in t: vus[f] = 1
+          print('ANCIEN TARIF :', n, '| pages avec 70 € :', len(vus))
+          P
+          python3 /tmp/tarif.py
       - run: npx -y playwright@1.49.0 install --with-deps chromium firefox >/dev/null
       - run: |
           npx -y http-server dist -p 8080 -s &
@@ -35,7 +48,7 @@ jobs:
               await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
               await p.click('#copier'); await p.waitForTimeout(500);
               console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
-              for (const [w, path] of [[390, '/avis/'], [390, '/de/avis/'], [390, '/en/avis/'], [390, '/es/avis/'], [390, '/it/avis/']]) {
+              for (const [w, path] of [[390, '/'], [390, '/chauffeur/'], [390, '/partager-chauffeur/'], [390, '/en/contact/'], [390, '/blog/prix-voyage-madagascar/'], [390, '/de/blog/prix-chauffeur-madagascar/'], [390, '/es/chauffeur/antananarivo/'], [390, '/it/itineraires/rn7-tana-tulear/'], [390, '/guide/isalo/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight), 'écart logo-menu', await p.evaluate(() => { const c = document.querySelector('.site-header .container'); return Math.round(document.querySelector('.nav').getBoundingClientRect().left - c.children[0].getBoundingClientRect().right); }));

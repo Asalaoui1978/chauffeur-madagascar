@@ -94,7 +94,7 @@ Da gennaio a marzo le piogge possono interrompere una strada in poche ore. Tenet
 
 ## Quanto costa un tragitto con autista?
 
-La tariffa è di **50 € al giorno per auto e autista**, fino a 4 persone, carburante e pedaggi esclusi. Un tragitto di due giorni costa quindi 100 €, più il carburante. Se fate solo l'andata, chiedete come viene conteggiato il ritorno del veicolo.
+La tariffa è di **70 € al giorno per auto e autista**, fino a 4 persone, carburante e pedaggi esclusi. Un tragitto di due giorni costa quindi 100 €, più il carburante. Se fate solo l'andata, chiedete come viene conteggiato il ritorno del veicolo.
 
 - [Il prezzo di ogni tour](/it/chauffeur/)
 - [Il budget completo di un viaggio](/it/blog/prix-voyage-madagascar/)

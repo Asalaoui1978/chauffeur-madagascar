@@ -9,7 +9,7 @@ keywords: ["viaggio Madagascar costo", "budget Madagascar", "quanto costa un via
 faqTitle: "Domande sul budget"
 faq:
   - q: "Quanto costano 10 giorni in Madagascar in due?"
-    a: "Circa 970-1.370 € per due sulla RN7, cioè 490-690 € a persona, con auto e autista, carburante, hotel, pasti, due parchi e visto. Volo internazionale, bevande e acquisti sono a parte."
+    a: "Circa 1.170-1.570 € per due sulla RN7, cioè 590-790 € a persona, con auto e autista, carburante, hotel, pasti, due parchi e visto. Volo internazionale, bevande e acquisti sono a parte."
   - q: "Quanto costa il visto per il Madagascar?"
     a: "A fine dicembre 2026 l’e-visa costa sul portale ufficiale 30 € fino a 15 giorni, 35 € da 16 a 30 giorni e 40 € da 31 a 60 giorni."
   - q: "Si può pagare con la carta in Madagascar?"
@@ -22,22 +22,22 @@ faq:
 
 | Voce | Calcolo | Per due |
 | --- | --- | --- |
-| Auto e autista | 10 giorni × 50 € | 500 € |
+| Auto e autista | 10 giorni × 70 € | 700 € |
 | Carburante | 1.000 km, ipotesi di 10 L ogni 100 km, a 5.300 Ar al litro | circa 106 € |
 | Hotel | 9 notti in camera doppia, da 50.000 a 200.000 Ar | da 90 a 360 € |
 | Pasti | 2 pasti al giorno a testa, da 20.000 a 30.000 Ar | da 160 a 240 € |
 | Parchi | Ranomafana e Isalo, un giorno ciascuno | 48 € |
 | Guide dei parchi | 2 visite, da 20.000 a 150.000 Ar | da 8 a 60 € |
 | E-visa | fino a 15 giorni, 30 € a persona | 60 € |
-| **Totale** | | **circa 970-1.370 €** |
+| **Totale** | | **circa 1.170-1.570 €** |
 
-Sono **490-690 € a persona**. Vanno aggiunti il volo internazionale, le bevande, le mance e i souvenir. In quattro nell'auto, la quota del trasporto si dimezza.
+Sono **590-790 € a persona**. Vanno aggiunti il volo internazionale, le bevande, le mance e i souvenir. In quattro nell'auto, la quota del trasporto si dimezza.
 
 È un ordine di grandezza, non un preventivo: chilometri e consumi dipendono dal percorso. Se terminate a Tulear, chiedete anche come viene calcolato il ritorno del veicolo.
 
 ## Il trasporto: la prima voce da guardare
 
-La mia tariffa è di **50 € al giorno per auto e autista insieme**, fino a 4 passeggeri, carburante e pedaggi esclusi. Pasti e alloggio miei sono a mio carico. Confrontate bene: alcune offerte indicano il prezzo del solo autista, e l'auto si aggiunge dopo.
+La mia tariffa è di **70 € al giorno per auto e autista insieme**, fino a 4 passeggeri, carburante e pedaggi esclusi. Pasti e alloggio miei sono a mio carico. Confrontate bene: alcune offerte indicano il prezzo del solo autista, e l'auto si aggiunge dopo.
 
 - [Il prezzo di ogni tour, già calcolato](/it/chauffeur/)
 - [Dividere l’auto con altri viaggiatori](/it/partager-chauffeur/)

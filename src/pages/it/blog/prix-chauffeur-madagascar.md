@@ -4,7 +4,7 @@ layout: ../../../layouts/Article.astro
 title: "Quanto costa un autista in Madagascar? Prezzi e cosa è incluso"
 description: "Prezzo di un'auto o di un 4x4 con autista in Madagascar, cosa è compreso (e cosa no), il carburante, le trappole da evitare e come ottenere un preventivo chiaro."
 date: "2026-11-12"
-updated: "2026-12-23"
+updated: "2026-12-30"
 photo: "threepac-4x4"
 keywords: ["prezzo autista Madagascar", "noleggio auto con autista Madagascar", "4x4 con autista Madagascar costo"]
 ---
@@ -29,7 +29,7 @@ In genere **non** sono inclusi: gli ingressi ai parchi nazionali, le guide local
 
 ## Quale ordine di prezzo?
 
-Le tariffe variano secondo la stagione (luglio-agosto è il periodo più richiesto), il tipo di veicolo e la strada. Per dare un'idea, i viaggiatori che raccontano la loro esperienza sui forum parlano spesso di una forbice di **circa 40-60 € al giorno per un 4x4 con autista, spese dell'autista comprese, carburante a parte**. Una berlina per la RN7 costa meno di un 4x4 per la costa Ovest.
+Le tariffe variano secondo la stagione (luglio-agosto è il periodo più richiesto), il tipo di veicolo e la strada. Per dare un'idea, i viaggiatori che raccontano la loro esperienza sui forum parlano spesso di una forbice di **circa 40-60 € al giorno per un 4x4 con autista, spese dell'autista comprese, carburante a parte**. Una berlina per la RN7 costa meno di un 4x4 per la costa Ovest. La mia tariffa è un po' sopra questa forbice: 70 € al giorno, con un 4x4 climatizzato e un autista-guida che ha 20 anni di strada e parla inglese e francese.
 
 Sono cifre indicative: l'unico prezzo che conta è il preventivo dettagliato per **il vostro** viaggio. Una tariffa molto bassa nasconde spesso un veicolo stanco o «supplementi» scoperti per strada; una tariffa molto alta non significa per forza un servizio migliore.
 
@@ -52,7 +52,7 @@ Un buon autista risponde a tutte queste domande senza esitare, per iscritto.
 
 ## Come faccio i miei preventivi
 
-La mia tariffa è semplice: **50 € al giorno** per me e il mio 4x4 Kia Sportage climatizzato (fino a 4 passeggeri), **carburante e pedaggi esclusi**. Provvedo da solo a pasti e alloggio: non pagate nulla in più per me. Il carburante dipende soprattutto dalla strada: asfalto o piste.
+La mia tariffa è semplice: **70 € al giorno** per me e il mio 4x4 Kia Sportage climatizzato (fino a 4 passeggeri), **carburante e pedaggi esclusi**. Provvedo da solo a pasti e alloggio: non pagate nulla in più per me. Il carburante dipende soprattutto dalla strada: asfalto o piste.
 
 Ogni viaggio è diverso, quindi faccio un preventivo su misura: ditemi le date, quanti siete e cosa volete vedere, e vi mando un prezzo dettagliato con cosa è incluso e cosa no. La cosa più semplice è usare [il modulo di preventivo](/it/contact/): basta un’e-mail o un numero WhatsApp per ricevere la risposta.
 

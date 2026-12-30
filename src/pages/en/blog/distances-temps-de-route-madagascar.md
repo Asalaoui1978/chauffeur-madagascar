@@ -94,7 +94,7 @@ From January to March, rain can cut a road within hours. Keep a spare day before
 
 ## How much does a trip with a driver cost?
 
-The rate is **€50 per day for the car and the driver**, up to 4 people, excluding fuel and tolls. A two-day trip therefore costs €100 plus fuel. If you only travel one way, ask how the car's return is charged.
+The rate is **€70 per day for the car and the driver**, up to 4 people, excluding fuel and tolls. A two-day trip therefore costs €140 plus fuel. If you only travel one way, ask how the car's return is charged.
 
 - [The price of each tour](/en/chauffeur/)
 - [The full budget for a trip](/en/blog/prix-voyage-madagascar/)

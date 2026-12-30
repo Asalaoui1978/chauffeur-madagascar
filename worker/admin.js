@@ -6,7 +6,7 @@ import { photoAdmin } from './photos.js';
 import { MODELES } from './modeles.js';
 import { ouvrirSession, connexion, inscription, compte, sortir } from './comptes.js';
 
-const TARIF = 50; // € par jour, comme tarifJour dans src/data/site.ts
+const TARIF = 70; // € par jour, comme tarifJour dans src/data/site.ts
 const PLACES = 4;
 const STATUTS = { nouveau: 'à traiter', repondu: 'répondu', classe: 'classé' };
 const LANGUES = { fr: 'français', en: 'anglais', de: 'allemand', it: 'italien', es: 'espagnol' };

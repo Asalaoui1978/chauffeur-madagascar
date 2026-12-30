@@ -9,7 +9,7 @@ keywords: ["viaje a Madagascar precio", "presupuesto Madagascar", "cuánto cuest
 faqTitle: "Preguntas sobre el presupuesto"
 faq:
   - q: "¿Cuánto cuestan 10 días en Madagascar para dos?"
-    a: "Unos 970 a 1.370 € para dos en la RN7, es decir, de 490 a 690 € por persona, con coche y chófer, combustible, hoteles, comidas, dos parques y visado. El vuelo internacional, las bebidas y las compras van aparte."
+    a: "Unos 1.170 a 1.570 € para dos en la RN7, es decir, de 590 a 790 € por persona, con coche y chófer, combustible, hoteles, comidas, dos parques y visado. El vuelo internacional, las bebidas y las compras van aparte."
   - q: "¿Cuánto cuesta el visado para Madagascar?"
     a: "A finales de diciembre de 2026, el e-visado cuesta en el portal oficial 30 € hasta 15 días, 35 € de 16 a 30 días y 40 € de 31 a 60 días."
   - q: "¿Se puede pagar con tarjeta en Madagascar?"
@@ -22,22 +22,22 @@ faq:
 
 | Partida | Cálculo | Para dos |
 | --- | --- | --- |
-| Coche y chófer | 10 días × 50 € | 500 € |
+| Coche y chófer | 10 días × 70 € | 700 € |
 | Combustible | 1.000 km, suponiendo 10 L cada 100 km, a 5.300 Ar el litro | unos 106 € |
 | Hoteles | 9 noches en habitación doble, de 50.000 a 200.000 Ar | de 90 a 360 € |
 | Comidas | 2 comidas al día por persona, de 20.000 a 30.000 Ar | de 160 a 240 € |
 | Parques | Ranomafana e Isalo, un día cada uno | 48 € |
 | Guías de los parques | 2 visitas, de 20.000 a 150.000 Ar | de 8 a 60 € |
 | E-visado | hasta 15 días, 30 € por persona | 60 € |
-| **Total** | | **unos 970 a 1.370 €** |
+| **Total** | | **unos 1.170 a 1.570 €** |
 
-Son **de 490 a 690 € por persona**. Hay que añadir el vuelo internacional, las bebidas, las propinas y los recuerdos. Con cuatro personas en el coche, su parte del transporte se reduce a la mitad.
+Son **de 590 a 790 € por persona**. Hay que añadir el vuelo internacional, las bebidas, las propinas y los recuerdos. Con cuatro personas en el coche, su parte del transporte se reduce a la mitad.
 
 Es un orden de magnitud, no un presupuesto en firme: los kilómetros y el consumo dependen de la ruta. Si termina en Tulear, pregunte también cómo se cobra el regreso del vehículo.
 
 ## El transporte: lo primero que hay que mirar
 
-Mi tarifa es de **50 € al día por el coche y el chófer juntos**, hasta 4 pasajeros, sin combustible ni peajes. Mis comidas y mi alojamiento corren de mi cuenta. Compare bien: algunas ofertas indican solo el precio del chófer, y el coche se suma después.
+Mi tarifa es de **70 € al día por el coche y el chófer juntos**, hasta 4 pasajeros, sin combustible ni peajes. Mis comidas y mi alojamiento corren de mi cuenta. Compare bien: algunas ofertas indican solo el precio del chófer, y el coche se suma después.
 
 - [El precio de cada circuito, ya calculado](/es/chauffeur/)
 - [Compartir el coche con otros viajeros](/es/partager-chauffeur/)

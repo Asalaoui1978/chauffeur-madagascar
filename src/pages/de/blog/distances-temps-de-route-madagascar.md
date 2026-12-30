@@ -94,7 +94,7 @@ Von Januar bis März kann Regen eine Straße innerhalb von Stunden unterbrechen.
 
 ## Was kostet eine Fahrt mit Fahrer?
 
-Der Preis beträgt **50 € pro Tag für Auto und Fahrer**, bis zu 4 Personen, ohne Kraftstoff und Maut. Eine Fahrt von zwei Tagen kostet also 100 € plus Kraftstoff. Wenn Sie nur in eine Richtung fahren, fragen Sie, wie die Rückfahrt des Autos berechnet wird.
+Der Preis beträgt **70 € pro Tag für Auto und Fahrer**, bis zu 4 Personen, ohne Kraftstoff und Maut. Eine Fahrt von zwei Tagen kostet also 100 € plus Kraftstoff. Wenn Sie nur in eine Richtung fahren, fragen Sie, wie die Rückfahrt des Autos berechnet wird.
 
 - [Der Preis jeder Rundreise](/de/chauffeur/)
 - [Das ganze Reisebudget](/de/blog/prix-voyage-madagascar/)

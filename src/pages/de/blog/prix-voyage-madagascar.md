@@ -9,7 +9,7 @@ keywords: ["Madagaskar Reise Kosten", "Madagaskar Reisekosten", "Madagaskar Budg
 faqTitle: "Fragen zum Budget"
 faq:
   - q: "Was kosten 10 Tage Madagaskar zu zweit?"
-    a: "Etwa 970 bis 1.370 € für zwei Personen auf der RN7, also 490 bis 690 € pro Person, mit Auto und Fahrer, Kraftstoff, Hotels, Essen, zwei Parks und Visum. Internationaler Flug, Getränke und Einkäufe kommen hinzu."
+    a: "Etwa 1.170 bis 1.570 € für zwei Personen auf der RN7, also 590 bis 790 € pro Person, mit Auto und Fahrer, Kraftstoff, Hotels, Essen, zwei Parks und Visum. Internationaler Flug, Getränke und Einkäufe kommen hinzu."
   - q: "Was kostet das Visum für Madagaskar?"
     a: "Ende Dezember 2026 kostet das E-Visum auf dem offiziellen Portal 30 € bis 15 Tage, 35 € für 16 bis 30 Tage und 40 € für 31 bis 60 Tage."
   - q: "Kann man in Madagaskar mit Karte zahlen?"
@@ -22,22 +22,22 @@ faq:
 
 | Posten | Rechnung | Für zwei |
 | --- | --- | --- |
-| Auto und Fahrer | 10 Tage × 50 € | 500 € |
+| Auto und Fahrer | 10 Tage × 70 € | 700 € |
 | Kraftstoff | 1.000 km, angenommen 10 L auf 100 km, 5.300 Ar pro Liter | etwa 106 € |
 | Hotels | 9 Nächte im Doppelzimmer, 50.000 bis 200.000 Ar | 90 bis 360 € |
 | Essen | 2 Mahlzeiten pro Tag und Person, 20.000 bis 30.000 Ar | 160 bis 240 € |
 | Parks | Ranomafana und Isalo, je ein Tag | 48 € |
 | Parkführer | 2 Besuche, 20.000 bis 150.000 Ar | 8 bis 60 € |
 | E-Visum | bis 15 Tage, 30 € pro Person | 60 € |
-| **Summe** | | **etwa 970 bis 1.370 €** |
+| **Summe** | | **etwa 1.170 bis 1.570 €** |
 
-Das sind **490 bis 690 € pro Person**. Hinzu kommen der internationale Flug, Getränke, Trinkgelder und Souvenirs. Zu viert im Auto halbiert sich Ihr Anteil an den Transportkosten.
+Das sind **590 bis 790 € pro Person**. Hinzu kommen der internationale Flug, Getränke, Trinkgelder und Souvenirs. Zu viert im Auto halbiert sich Ihr Anteil an den Transportkosten.
 
 Das ist eine Größenordnung, kein Angebot: Strecke und Verbrauch hängen von der Route ab. Wenn Ihre Reise in Tulear endet, fragen Sie auch, wie die Rückfahrt des Autos berechnet wird.
 
 ## Transport: der wichtigste Posten
 
-Mein Preis beträgt **50 € pro Tag für Auto und Fahrer zusammen**, bis zu 4 Passagiere, ohne Kraftstoff und Maut. Meine Mahlzeiten und meine Unterkunft zahle ich selbst. Vergleichen Sie genau: Manche Angebote nennen nur den Preis für den Fahrer, das Auto kommt dann noch dazu.
+Mein Preis beträgt **70 € pro Tag für Auto und Fahrer zusammen**, bis zu 4 Passagiere, ohne Kraftstoff und Maut. Meine Mahlzeiten und meine Unterkunft zahle ich selbst. Vergleichen Sie genau: Manche Angebote nennen nur den Preis für den Fahrer, das Auto kommt dann noch dazu.
 
 - [Der Preis jeder Rundreise, ausgerechnet](/de/chauffeur/)
 - [Das Auto mit anderen Reisenden teilen](/de/partager-chauffeur/)
