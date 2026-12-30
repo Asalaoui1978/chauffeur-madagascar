@@ -23,6 +23,10 @@
   "4": {
    "texte": "Travelling with Tripack lets you really get to know Madagascar and go around the country with complete peace of mind. He is always ready to help and adapts very well to your tastes and your pace. He is responsible and very friendly, and always has a smile for everyone!",
    "voyage": "12-day tour"
+  },
+  "5": {
+   "texte": "Patrick is a great driver!\nHe knows how to repair the car (and those of other travellers stuck at the side of the road), which is essential when you know the state of the tracks and roads in Madagascar!\nHis driving is pleasant and you always feel safe.\nThis country has to be earned, because conditions are sometimes tiring, but the magnificent landscapes are your reward 🤩.\nThank you Patrick for this great trip, we will set off with you again without hesitation as soon as we come back to Madagascar!!",
+   "voyage": "North of the island, Diego"
   }
  },
  "de": {
@@ -39,6 +43,10 @@
   "4": {
    "texte": "Mit Tripack zu reisen heißt, Madagaskar wirklich kennenzulernen und ganz entspannt durchs Land zu fahren. Er ist immer hilfsbereit und passt sich sehr gut an Ihre Vorlieben und Ihr Tempo an. Er ist verantwortungsbewusst und sehr sympathisch und hat immer ein Lächeln für alle!",
    "voyage": "12-tägige Rundreise"
+  },
+  "5": {
+   "texte": "Patrick ist ein super Fahrer!\nEr kann das Auto reparieren (und auch die Autos anderer Reisender, die am Straßenrand liegen geblieben sind), und das ist unverzichtbar, wenn man den Zustand der Pisten und Straßen auf Madagaskar kennt!\nSein Fahrstil ist angenehm und man fühlt sich immer sicher.\nDieses Land muss man sich verdienen, denn die Bedingungen sind manchmal anstrengend, aber man wird mit herrlichen Landschaften belohnt 🤩.\nDanke, Patrick, für diese tolle Reise, wir fahren ohne zu zögern wieder mit dir, sobald wir nach Madagaskar zurückkommen!!",
+   "voyage": "Norden der Insel, Diego"
   }
  },
  "it": {
@@ -55,6 +63,10 @@
   "4": {
    "texte": "Viaggiare con Tripack ti fa conoscere davvero il Madagascar e girare il paese in tutta tranquillità. È sempre disposto ad aiutare e si adatta molto bene ai tuoi gusti e ai tuoi tempi. È una persona responsabile e molto simpatica, ha sempre un sorriso per tutti!",
    "voyage": "tour di 12 giorni"
+  },
+  "5": {
+   "texte": "Patrick è un super autista!\nSa riparare l’auto (e quella degli altri viaggiatori in difficoltà a bordo strada), cosa indispensabile quando si conosce lo stato delle piste e delle strade in Madagascar!\nLa sua guida è piacevole e ci si sente sempre al sicuro.\nQuesto paese bisogna meritarselo, perché le condizioni a volte sono faticose, ma si è ricompensati da paesaggi magnifici 🤩.\nGrazie Patrick per questo splendido viaggio, ripartiremo con te senza esitare appena torneremo in Madagascar!!",
+   "voyage": "Nord dell’isola, Diego"
   }
  },
  "es": {
@@ -63,6 +75,10 @@
   },
   "2": {
    "texte": "Viajé con Patrick y 3 amigas. No podemos más que recomendar viajar con él. Siempre de buen humor, sonriente y atento. Contribuyó mucho al éxito de nuestro viaje. ¡Conoce Madagascar de memoria y siempre tiene una anécdota que contar!\nLas carreteras de Madagascar, a veces duras, no tienen secretos para él, y con él siempre nos sentimos seguras.\n¡¡¡Lo recomendamos muchísimo!!!"
+  },
+  "5": {
+   "texte": "¡Patrick es un chófer estupendo!\nSabe reparar el coche (y el de otros viajeros en apuros al borde de la carretera), algo indispensable cuando se conoce el estado de las pistas y carreteras de Madagascar.\nSu conducción es agradable y uno se siente siempre seguro.\nEste país hay que ganárselo, porque las condiciones a veces son cansadas, pero la recompensa son unos paisajes magníficos 🤩.\n¡¡Gracias, Patrick, por este gran viaje, volveremos a salir contigo sin dudarlo en cuanto regresemos a Madagascar!!",
+   "voyage": "Norte de la isla, Diego"
   }
  }
 }
