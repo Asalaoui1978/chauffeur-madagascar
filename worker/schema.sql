@@ -52,3 +52,26 @@ CREATE INDEX IF NOT EXISTS essais_qui ON essais (qui, cree);
 CREATE TABLE IF NOT EXISTS avis_photos (id INTEGER PRIMARY KEY AUTOINCREMENT, avis_id INTEGER NOT NULL, cree TEXT NOT NULL DEFAULT (datetime('now')), -- cree = date de l'accord du voyageur
   grande TEXT NOT NULL, mini TEXT NOT NULL, largeur INTEGER NOT NULL, hauteur INTEGER NOT NULL, octets INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS avis_photos_avis ON avis_photos (avis_id);
+
+-- Gestion (worker/gestion.js). Montants en centimes d'euro.
+-- source : « site » (formulaire de devis : effacé au bout de 12 mois si aucun voyage ni paiement) ou « manuel »
+CREATE TABLE IF NOT EXISTS clients (id INTEGER PRIMARY KEY AUTOINCREMENT, cree TEXT NOT NULL DEFAULT (datetime('now')), source TEXT NOT NULL DEFAULT 'manuel',
+  nom TEXT NOT NULL, email TEXT, tel TEXT, pays TEXT, langue TEXT NOT NULL DEFAULT 'fr', notes TEXT);
+CREATE INDEX IF NOT EXISTS clients_email ON clients (email);
+CREATE INDEX IF NOT EXISTS clients_tel ON clients (tel);
+-- Un voyage suit tout le chemin : devis envoyé, confirmé, terminé, ou perdu
+CREATE TABLE IF NOT EXISTS voyages (id INTEGER PRIMARY KEY AUTOINCREMENT, cree TEXT NOT NULL DEFAULT (datetime('now')), client_id INTEGER NOT NULL, devis_id INTEGER,
+  etape TEXT NOT NULL DEFAULT 'devis', -- devis | confirme | termine | annule
+  titre TEXT, debut TEXT, fin TEXT, jours INTEGER, personnes INTEGER, tarif INTEGER NOT NULL DEFAULT 7000, autres INTEGER NOT NULL DEFAULT 0, -- autres : frais facturés en plus
+  relance_le TEXT, relances INTEGER NOT NULL DEFAULT 0, relance_faite TEXT, avis_demande TEXT, depart_ecrit TEXT, notes TEXT);
+CREATE INDEX IF NOT EXISTS voyages_client ON voyages (client_id);
+CREATE INDEX IF NOT EXISTS voyages_etape ON voyages (etape, debut);
+CREATE UNIQUE INDEX IF NOT EXISTS voyages_devis ON voyages (devis_id);
+-- Livre de caisse. Saisie possible en ariary : montant d'origine et taux gardés
+CREATE TABLE IF NOT EXISTS ecritures (id INTEGER PRIMARY KEY AUTOINCREMENT, cree TEXT NOT NULL DEFAULT (datetime('now')), jour TEXT NOT NULL, sens TEXT NOT NULL, -- recette | depense
+  categorie TEXT NOT NULL, montant INTEGER NOT NULL, ariary INTEGER, taux REAL, moyen TEXT, libelle TEXT, voyage_id INTEGER, client_id INTEGER, auteur TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS ecritures_jour ON ecritures (jour);
+CREATE INDEX IF NOT EXISTS ecritures_voyage ON ecritures (voyage_id);
+-- Jours où Patrick ne peut pas rouler
+CREATE TABLE IF NOT EXISTS indispos (id INTEGER PRIMARY KEY AUTOINCREMENT, debut TEXT NOT NULL, fin TEXT NOT NULL, motif TEXT);
+-- config.taux_ariary : dernier taux saisi ; config.mentions : lignes ajoutées en bas des devis et reçus

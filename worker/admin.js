@@ -1,36 +1,16 @@
 // Espace d'administration de Patrick et Alexandre.
 // - /admin/devis : demandes et statistiques ; /admin/devis?id=5 : fiche, réponse, notes
+// - /admin, /admin/clients, /admin/voyages, /admin/comptabilite : voir gestion.js
 // - /admin/avis : modération des avis ; connexion, invitations et mots de passe : voir comptes.js
-import { clean, esc, sha, jeton, document, vers, STYLE } from './outils.js';
+import { clean, esc, jeton, vers } from './outils.js';
 import { photoAdmin } from './photos.js';
 import { MODELES } from './modeles.js';
 import { ouvrirSession, connexion, inscription, compte, sortir } from './comptes.js';
+import { page, bouton, quand, jour, joursEntre, coordonnees, TARIF, PLACES, LANGUES } from './vues.js';
+import { gestion, suivreDevis, conflits } from './gestion.js';
 
-const TARIF = 70; // € par jour, comme tarifJour dans src/data/site.ts
-const PLACES = 4;
 const STATUTS = { nouveau: 'à traiter', repondu: 'répondu', classe: 'classé' };
-const LANGUES = { fr: 'français', en: 'anglais', de: 'allemand', it: 'italien', es: 'espagnol' };
 const QUESTIONS = { vols: 'Dates et heures de vol', jours: 'Nombre de jours', groupe: 'Adultes, enfants, bagages', route: 'Étapes souhaitées', hotels: 'Budget hôtels' };
-
-function page(ctx, titre, corps, script = '', status = 200) {
-  const nav = ctx.auteur ? `<nav><a href="/admin/devis">Demandes de devis</a><a href="/admin/avis">Avis</a><a href="/admin/compte">Compte</a><span>${esc(ctx.auteur)} · <a href="/admin/sortir">Se déconnecter</a></span></nav>` : '';
-  return document('fr', titre, STYLE, `${nav}<main><h1>${esc(titre)}</h1>${corps}</main>`,
-    `try{localStorage.setItem('interne','1')}catch(e){}document.addEventListener('submit',function(e){var q=e.submitter&&e.submitter.dataset.confirmer;if(q&&!confirm(q))e.preventDefault()});${script}`, status);
-}
-
-const bouton = (id, action, texte, confirmer = '') => `<form method="post"><input type="hidden" name="id" value="${id}"><button name="action" value="${action}"${confirmer ? ` data-confirmer="${esc(confirmer)}"` : ''}>${texte}</button></form>`;
-const quand = (utc) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Indian/Antananarivo' }).format(new Date(`${utc.replace(' ', 'T')}Z`));
-const jour = (d) => new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${d}T00:00:00Z`));
-const joursEntre = (a) => (a.debut && a.fin && a.fin >= a.debut ? Math.round((Date.parse(a.fin) - Date.parse(a.debut)) / 864e5) + 1 : null);
-
-// Le voyageur écrit parfois son e-mail et son numéro dans le même champ
-export function coordonnees(contact) {
-  const email = (contact.match(/[^\s@,;<>()]+@[^\s@,;<>()]+\.[^\s@,;<>()]{2,}/) || [''])[0];
-  const brut = (contact.replace(email, ' ').match(/\+?\d[\d\s().\/-]{6,}\d/) || [''])[0].replace(/\(0\)/, '').trim();
-  let tel = brut.replace(/\D/g, '').replace(/^00/, '');
-  if (/^03[2-9]\d{7}$/.test(tel)) tel = `261${tel.slice(1)}`; // mobile malgache
-  return { email, tel, indicatif: !tel || !tel.startsWith('0') };
-}
 
 export async function admin(request, env, url) {
   if (request.method === 'POST' && !['same-origin', null].includes(request.headers.get('sec-fetch-site'))) return new Response('Refusé', { status: 403 });
@@ -39,6 +19,7 @@ export async function admin(request, env, url) {
   if (url.pathname === '/admin/sortir') return sortir(request, env);
   const ctx = await ouvrirSession(request, env, url);
   if (!ctx) return connexion(request, env, url, page);
+  ctx.chemin = url.pathname.replace(/\/$/, '');
   if (url.pathname.startsWith('/admin/photo/')) return photoAdmin(env, url);
   if (url.pathname === '/admin/avis') return avis(request, env, ctx);
   if (url.pathname === '/admin/compte') return compte(request, env, url, ctx, page);
@@ -47,7 +28,7 @@ export async function admin(request, env, url) {
     const id = parseInt(url.searchParams.get('id'), 10);
     return id ? fiche(env, url, id, ctx) : liste(env, ctx);
   }
-  return vers('/admin/devis');
+  return gestion(request, env, url, ctx);
 }
 
 async function avis(request, env, ctx) {
@@ -75,7 +56,7 @@ async function modifierDevis(request, env, url, ctx) {
   const f = await request.formData();
   const id = parseInt(f.get('id'), 10);
   const action = f.get('action');
-  const existe = id && (await env.DB.prepare('SELECT id FROM devis WHERE id = ?').bind(id).first());
+  const existe = id && (await env.DB.prepare('SELECT * FROM devis WHERE id = ?').bind(id).first());
   if (!existe) return vers('/admin/devis');
   const suivi = (type, canal, texte) => env.DB.prepare('INSERT INTO devis_suivi (devis_id, auteur, type, canal, texte) VALUES (?, ?, ?, ?, ?)').bind(id, ctx.auteur, type, canal, texte);
   const statut = (s) => env.DB.prepare('UPDATE devis SET statut = ? WHERE id = ?').bind(s, id);
@@ -84,16 +65,21 @@ async function modifierDevis(request, env, url, ctx) {
     return vers('/admin/devis');
   }
   if (Object.hasOwn(STATUTS, action)) await statut(action).run();
+  // Demande classée : plus de relance à faire
+  if (action === 'classe') await env.DB.prepare("UPDATE voyages SET relance_le = NULL WHERE devis_id = ? AND etape = 'devis'").bind(id).run();
+  if (action === 'suivre') return vers(`/admin/voyage?id=${await suivreDevis(env, existe, {})}`);
   if (action === 'prise') await suivi('prise', null, null).run();
   const texte = clean(f.get('texte'), 6000);
   if (action === 'note' && texte) await suivi('note', null, texte).run();
   if (action === 'message' && texte) {
     await env.DB.batch([suivi('message', 'site', texte), statut('repondu')]);
+    await suivreDevis(env, existe, f);
     return vers(`/admin/devis?id=${id}&enregistre=1&prevenir=1`);
   }
   if (action === 'reponse' && texte) {
     const canal = ['whatsapp', 'email'].includes(f.get('canal')) ? f.get('canal') : 'autre';
     await env.DB.batch([suivi('reponse', canal, texte), statut('repondu')]);
+    await suivreDevis(env, existe, f);
     return vers(`/admin/devis?id=${id}&enregistre=1`);
   }
   return vers(`/admin/devis?id=${id}`);
@@ -138,12 +124,15 @@ async function fiche(env, url, id, ctx) {
   const { email, tel, indicatif } = coordonnees(a.contact);
   const calcul = joursEntre(a);
   const pris = suivi.findLast((s) => s.type === 'prise');
+  const voyage = await env.DB.prepare('SELECT id, client_id FROM voyages WHERE devis_id = ?').bind(id).first();
+  const occupe = await conflits(env, a.debut, a.fin, voyage?.id);
   const alertes = [
     a.jours && calcul && a.jours !== calcul && `Le voyageur indique ${a.jours} jours, mais ses dates en couvrent ${calcul}. À vérifier avec lui.`,
     a.personnes > PLACES && `${a.personnes} voyageurs : la voiture n’a que ${PLACES} places passagers.`,
+    ...occupe.map((x) => `Patrick est déjà pris : ${x}.`),
     !indicatif && 'Le numéro n’a pas d’indicatif de pays : WhatsApp risque de ne pas le trouver.',
   ].filter(Boolean).map((x) => `<p class="alerte">⚠️ ${esc(x)}</p>`).join('');
-  const titres = { reponse: 'a répondu', message: 'a répondu', recu: 'a écrit', note: 'a noté', prise: 's’occupe de cette demande' };
+  const titres = { reponse: 'a répondu', message: 'a répondu', recu: 'a écrit', note: 'a noté', prise: 's’occupe de cette demande', relance: 'a relancé' };
   const canaux = { whatsapp: ' sur WhatsApp', email: ' par e-mail', site: ' sur le site', autre: '' };
   const historique = suivi.map((s) => `<div class="carte ${s.type === 'recu' ? 'eux' : s.type === 'message' ? 'moi' : ''}"><p><b>${esc(s.auteur)}</b> ${titres[s.type] || ''}${canaux[s.canal] || ''} · <span class="petit">${quand(s.cree)}</span></p>${s.texte ? `<div class="texte">${esc(s.texte)}</div>` : ''}</div>`).join('');
   const m = MODELES[a.langue] || MODELES.en;
@@ -155,11 +144,11 @@ async function fiche(env, url, id, ctx) {
   const options = Object.entries(LANGUES).map(([k, v]) => `<option value="${k}"${k === a.langue ? ' selected' : ''}>${v}</option>`).join('');
   const corps = `<article class="${esc(a.statut)}"><p><b>${STATUTS[a.statut] || esc(a.statut)}</b> · ${esc(LANGUES[a.langue] || a.langue)} · reçu le ${quand(a.cree)} (heure de Madagascar)</p>
     <p>${resume(a)}</p><p>Contact : <b class="texte">${esc(a.contact)}</b></p>${a.message ? `<blockquote>${esc(a.message)}</blockquote>` : ''}${alertes}${pris ? `<p>👤 ${esc(pris.auteur)} s’en occupe</p>` : ''}
-    <div class="b">${a.statut === 'nouveau' && pris?.auteur !== ctx.auteur ? bouton(id, 'prise', '👤 Je m’en occupe') : ''}${a.statut !== 'nouveau' ? bouton(id, 'nouveau', '↩︎ Remettre à traiter') : ''}${a.statut !== 'classe' ? bouton(id, 'classe', '📁 Classer') : ''}${bouton(id, 'supprimer', '🗑 Supprimer', 'Supprimer définitivement cette demande et son historique ?')}</div></article>
+    <div class="b">${a.statut === 'nouveau' && pris?.auteur !== ctx.auteur ? bouton(id, 'prise', '👤 Je m’en occupe') : ''}${a.statut !== 'nouveau' ? bouton(id, 'nouveau', '↩︎ Remettre à traiter') : ''}${a.statut !== 'classe' ? bouton(id, 'classe', '📁 Classer') : ''}${voyage ? `<a class="lien" href="/admin/voyage?id=${voyage.id}">🧭 Suivi et relances</a><a class="lien" href="/admin/client?id=${voyage.client_id}">👤 Fiche client</a>` : bouton(id, 'suivre', '➕ Ajouter au fichier clients')}${bouton(id, 'supprimer', '🗑 Supprimer', `Supprimer définitivement cette demande et son historique ?${voyage ? ' La fiche client reste : supprimez-la à part si besoin.' : ''}`)}</div></article>
   ${url.searchParams.get('prevenir') ? prevenir : ''}
   ${historique ? `<h2>Échanges</h2>${historique}` : ''}
   <section class="carte"><h2>Répondre</h2>
-    <div id="reglages"><div class="g"><label>Langue<select id="langue">${options}</select></label><label>Jours<input id="jours" type="number" min="1" max="120" value="${a.jours || calcul || ''}"></label><label>€ par jour<input id="tarif" type="number" min="1" value="${TARIF}"></label><label>Carburant estimé (€)<input id="carburant" type="number" min="0" placeholder="facultatif"></label></div>
+    <div id="reglages"><div class="g"><label>Langue<select id="langue">${options}</select></label><label>Jours<input form="envoi" name="jours" id="jours" type="number" min="1" max="120" value="${a.jours || calcul || ''}"></label><label>€ par jour<input form="envoi" name="tarif" id="tarif" type="number" min="1" value="${TARIF}"></label><label>Carburant estimé (€)<input form="envoi" name="carburant" id="carburant" type="number" min="0" placeholder="facultatif"></label></div>
     <label class="c"><input type="checkbox" id="dispo"> Disponibilité vérifiée : la confirmer dans le message</label>
     <label>Visites et activités (facultatif, une par ligne, dans la langue du voyageur)<textarea id="visites" rows="3"></textarea></label>
     <fieldset><legend>Questions à poser</legend>${Object.entries(QUESTIONS).map(([k, v]) => `<label class="c"><input type="checkbox" data-q="${k}"${k === 'vols' || (k === 'jours' && a.jours && calcul && a.jours !== calcul) || (k === 'route' && !a.itineraire) ? ' checked' : ''}> ${v}</label>`).join('')}</fieldset></div>
@@ -167,7 +156,7 @@ async function fiche(env, url, id, ctx) {
       <label>Message (modifiable)<textarea name="texte" id="texte" rows="16" maxlength="6000" required></textarea></label>
       <p id="modifie" class="petit" hidden>Vous avez modifié le texte : les réglages ne le changent plus. <button type="button" id="refaire">Refaire le message</button></p>
       <div class="b"><button class="fort" id="site" name="action" value="message">📨 Répondre sur le site</button></div>
-      <p class="petit">Le voyageur lit la réponse sur sa page privée et peut vous répondre. Vous lui envoyez ensuite le lien.</p>
+      <p class="petit">Le voyageur lit la réponse sur sa page privée et peut vous répondre. Vous lui envoyez ensuite le lien. Son devis entre aussitôt dans le suivi, avec une relance prévue dans 3 jours.</p>
       <details><summary>Ou répondre par WhatsApp ou e-mail</summary><div class="b">${tel ? '<a class="lien" id="wa" target="_blank" rel="noopener">💬 Ouvrir dans WhatsApp</a>' : ''}${email ? '<a class="lien" id="mail">✉️ Ouvrir dans l’e-mail</a>' : ''}<button type="button" id="copier">📋 Copier</button></div>
       <p class="petit">Rien ne part tout seul : vous envoyez le message depuis WhatsApp ou votre messagerie, puis vous l’enregistrez ici.</p>
       <div class="b"><button id="fait" name="action" value="reponse">✅ Message envoyé : enregistrer</button></div></details></form></section>

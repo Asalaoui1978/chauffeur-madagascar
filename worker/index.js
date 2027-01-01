@@ -4,13 +4,14 @@
 // - POST /api/avis/photo, GET /photos-avis/<id>.jpg : photos jointes aux avis (worker/photos.js)
 // - POST /api/devis : demande de devis (table devis, effacée après 12 mois) ; POST /api/compteur : visites anonymes
 // - /message/<jeton> : conversation privée avec un voyageur (worker/message.js)
-// - /admin/... : espace de Patrick et Alexandre (devis, avis, accès), voir worker/admin.js
+// - /admin/... : espace de Patrick et Alexandre, voir worker/admin.js (devis, avis, accès) et worker/gestion.js (clients, voyages, comptabilité)
 
 import { clean, jeton, sha } from './outils.js';
 import { admin } from './admin.js';
 import { ajouterPhoto, photoPublique } from './photos.js';
 import { PAGE_AVIS, pageAvis } from './avis-page.js';
 import { message } from './message.js';
+import { oublier } from './gestion.js';
 
 const HOTE = 'chauffeurmadagascar.com';
 const ANCIENS_HOTES = ['www.chauffeurmadagascar.com', 'chauffeur.visitbelosurmer.com'];
@@ -62,6 +63,7 @@ async function devis(request, env) {
       .bind(x.prenom, x.contact, x.personnes, x.debut, x.fin, x.jours, x.itineraire || null, x.message || null, x.langue, x.page || null, ipHash, secret),
     env.DB.prepare("DELETE FROM devis WHERE cree < datetime('now', '-12 months')"),
     env.DB.prepare('DELETE FROM devis_suivi WHERE devis_id NOT IN (SELECT id FROM devis)'),
+    ...oublier(env),
   ]);
   return json({ ok: true, suivi: `/message/${secret}` });
 }
@@ -113,6 +115,7 @@ export default {
       if (url.pathname.startsWith('/message/')) return await message(request, env, url);
       if (/^\/admin(\/|$)/.test(url.pathname)) return await admin(request, env, url);
     } catch (e) {
+      console.error(url.pathname, e?.stack || e);
       return json({ ok: false, erreur: 'serveur' }, 500);
     }
     return env.ASSETS.fetch(request);

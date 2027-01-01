@@ -1,12 +1,12 @@
 ---
 // Avis déposés sur le site et validés (base D1, voir worker/index.js), chargés à l'affichage.
 // Un avis écrit dans une autre langue s'affiche traduit (src/data/i18n/avis-traductions.json, clé = id de l'avis), toujours signalé et avec l'original à un clic.
-// max : nombre d'avis montrés ; sauf : identifiants à ne pas montrer ici.
+// court : textes longs repliés, avec un bouton « Lire la suite » (hors page Avis) ; max : nombre d'avis montrés ; sauf : identifiants à ne pas montrer ici.
 import { parseUrl } from '../i18n';
 import { avisUi } from '../i18n/avis';
 import traductions from '../data/i18n/avis-traductions.json';
-interface Props { max?: number; sauf?: number[] }
-const { max = 100, sauf = [] } = Astro.props;
+interface Props { max?: number; sauf?: number[]; court?: boolean }
+const { max = 100, sauf = [], court = false } = Astro.props;
 const { lang } = parseUrl(Astro.url);
 const ui = avisUi[lang];
 const langues = new Intl.DisplayNames([lang], { type: 'language' });
@@ -21,7 +21,7 @@ const notes = Object.fromEntries(['fr', 'en', 'de', 'it', 'es'].map((l) => [l, t
 const ph = { fr: ['Photo du voyage de', 'Fermer'], en: ['Trip photo by', 'Close'], de: ['Reisefoto von', 'Schließen'], it: ['Foto del viaggio di', 'Chiudere'], es: ['Foto del viaje de', 'Cerrar'] }[lang];
 const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a client of Patrick’s who then built this website', de: 'Kunde von Patrick und danach Ersteller dieser Website', it: 'cliente di Patrick, poi creatore di questo sito', es: 'cliente de Patrick y después creador de este sitio' }[lang];
 ---
-<div class="avis-grid" data-avis-live data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)} data-trad={JSON.stringify(traductions[lang])} data-notes={JSON.stringify(notes)} data-orig={trad.orig} data-retour={trad.retour} data-photo={ph[0]}></div>
+<div class="avis-grid" data-avis-live data-suite={court ? JSON.stringify({ fr: ['Lire la suite', 'Réduire'], en: ['Read more', 'Show less'], de: ['Weiterlesen', 'Weniger anzeigen'], it: ['Leggi tutto', 'Riduci'], es: ['Leer más', 'Mostrar menos'] }[lang]) : undefined} data-lang={lang} data-max={max} data-sauf={JSON.stringify(sauf)} data-createur={createur} data-trip={ui.trip} data-months={JSON.stringify(ui.months)} data-trad={JSON.stringify(traductions[lang])} data-notes={JSON.stringify(notes)} data-orig={trad.orig} data-retour={trad.retour} data-photo={ph[0]}></div>
 <dialog class="avis-zoom" id="avis-zoom"><button type="button" autofocus>{ph[1]}</button><img alt="" /></dialog>
 
 <script>
@@ -93,6 +93,17 @@ const createur = { fr: 'client de Patrick, puis créateur de ce site', en: 'a cl
           q.after(d);
         }
         box.append(fig);
+        if (box.dataset.suite) {
+          const [suite, moins] = JSON.parse(box.dataset.suite) as string[];
+          q.classList.add('avis-court');
+          // Le bouton n'apparaît que si le texte est vraiment coupé
+          if (q.scrollHeight > q.clientHeight + 4) {
+            const p = document.createElement('p'); p.className = 'avis-trad';
+            const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = suite ?? ''; bt.setAttribute('aria-expanded', 'false');
+            bt.addEventListener('click', () => { const replie = q.classList.toggle('avis-court'); bt.textContent = (replie ? suite : moins) ?? ''; bt.setAttribute('aria-expanded', String(!replie)); });
+            p.append(bt); q.after(p);
+          }
+        }
       }
       document.getElementById('avis-vide')?.remove();
     }).catch(() => {});

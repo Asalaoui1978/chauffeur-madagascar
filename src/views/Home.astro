@@ -201,8 +201,7 @@ const videoTitles = [tr.vid_piste, tr.vid_zebus, tr.vid_dust];
     <div class="container narrow">
       <p class="eyebrow">{tr.reviews_eyebrow}</p>
       <h2>{tr.reviews_h2}</h2>
-      <AvisLive max={3} />
-      <div class="actions"><a class="btn btn-ghost" href={L(lang, '/avis/')}>{avisUi[lang].home_more}</a></div>
+      <AvisLive court />
       <p class="muted">{tr.reviews_p} <a href={L(lang, '/avis/#laisser-un-avis')}>{tr.reviews_link}</a>.</p>
     </div>
   </section>

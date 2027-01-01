@@ -69,7 +69,7 @@ export async function connexion(request, env, url, page) {
     if (n >= 10 || m >= 30) { erreur = 'Trop d’essais. Attendez 15 minutes.'; status = 429; } else {
       const c = await env.DB.prepare('SELECT nom, sel, empreinte FROM comptes WHERE identifiant = ?').bind(identifiant).first();
       const calcul = await sha(`${c?.sel || 'aucun'}:${preuve}`);
-      if (c && PREUVE.test(preuve) && sameKey(calcul, c.empreinte)) return vers(/^\/admin\/(devis|avis|compte)(\?|$)/.test(suite) ? suite : '/admin/devis', await nouvelleSession(env, c.nom));
+      if (c && PREUVE.test(preuve) && sameKey(calcul, c.empreinte)) return vers(/^\/admin(\/(devis|avis|compte|clients?|voyages?|comptabilite|document))?(\?|$)/.test(suite) ? suite : '/admin', await nouvelleSession(env, c.nom));
       await env.DB.batch([
         env.DB.prepare("DELETE FROM essais WHERE cree < datetime('now', '-1 day')"),
         env.DB.prepare('INSERT INTO essais (qui) VALUES (?), (?)').bind(ip, `id:${identifiant}`),
@@ -107,7 +107,7 @@ export async function inscription(request, env, url, page) {
         env.DB.prepare('DELETE FROM sessions WHERE nom = ?').bind(inv.nom),
         ...(inv.chef ? [env.DB.prepare("DELETE FROM config WHERE cle IN ('admin_hash', 'admin_hash_patrick')")] : []),
       ]);
-      return vers('/admin/devis', await nouvelleSession(env, inv.nom));
+      return vers('/admin', await nouvelleSession(env, inv.nom));
     }
   }
   return page({}, `Bienvenue ${inv.nom}`, `<p>Choisissez votre identifiant et votre mot de passe.</p><form method="post" action="/admin/inscription" class="carte" data-secret>${alerte(erreur)}<input type="hidden" name="code" value="${esc(code)}">

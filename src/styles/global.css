@@ -262,6 +262,9 @@ img[src*="threepac-portrait"] { object-position: 50% 8%; }
 .avis-zoom::backdrop { background: rgb(31 26 23 / .88); }
 .avis-zoom img { display: block; width: auto; height: auto; max-width: 96vw; max-height: calc(96dvh - 60px); border-radius: 10px; }
 .avis-zoom button { display: block; margin: 0 0 8px auto; min-height: 44px; padding: .5rem 1rem; font: inherit; border: 0; border-radius: 10px; background: #fff; color: #1f1a17; cursor: pointer; }
+/* Avis repliés hors de la page Avis */
+.avis-card blockquote.avis-court { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; line-clamp: 7; overflow: hidden; margin-bottom: .2rem; }
+.avis-card blockquote + .avis-trad { margin: 0 0 .8rem; }
 .avis-trad { margin: .6rem 0 0; font-size: .85rem; }
 .avis-trad button { font: inherit; padding: .3rem 0; border: 0; background: none; color: var(--laterite); text-decoration: underline; cursor: pointer; }
 

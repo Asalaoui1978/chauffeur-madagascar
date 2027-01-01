@@ -7,7 +7,6 @@ import { prixUi } from '../i18n/prix';
 import { tarifUi } from '../i18n/tarif';
 import { devisUi } from '../i18n/devis';
 import AvisLive from '../components/AvisLive.astro';
-import { avisUi } from '../i18n/avis';
 
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
@@ -83,8 +82,7 @@ const msg = { hello: tr.m_hello, we: tr.m_we, trav: tr.m_trav, to: tr.m_to, itin
       <p>{ta.cmp}</p>
 
       <h2>{tr.reviews_h2}</h2>
-      <AvisLive max={2} />
-      <p><a href={L(lang, '/avis/')}>{avisUi[lang].home_more}</a></p>
+      <AvisLive court />
     </div>
   </section>
   <script is:inline define:vars={{ numero: site.whatsapp, msg, dv, tarif: site.tarifJour, joursParItin, lang, estTpl: { fr: ['jour', 'jours'], en: ['day', 'days'], de: ['day', 'days'], it: ['day', 'days'], es: ['day', 'days'] }[lang], estLabel: (lang === 'fr' ? pu : prixUi.en).est_h, estSuffix: { fr: 'hors carburant et péages', en: 'excluding fuel and tolls', de: 'excluding fuel and tolls', it: 'excluding fuel and tolls', es: 'excluding fuel and tolls' }[lang] }}>
