@@ -30,7 +30,7 @@ export function rendreAvis(avis, attribut) {
   return avis.filter((a) => !sauf.includes(a.id)).slice(0, Number(texte('data-max')) || 100).map((a) => {
     const t = a.langue !== lang ? trads[a.id] : undefined;
     const [an, m] = String(a.mois || '').split('-');
-    const details = [t?.voyage ?? a.voyage, m ? `${mois[Number(m) - 1]} ${an}` : ''].filter(Boolean).join(', ');
+    const details = [trads[a.id]?.voyage ?? a.voyage, m ? `${mois[Number(m) - 1]} ${an}` : ''].filter(Boolean).join(', ');
     const photos = (a.photos || []).map((p, i) => `<a href="/photos-avis/${Number(p.id)}.jpg"><img src="/photos-avis/${Number(p.id)}-mini.jpg" width="160" height="160" loading="lazy" alt="${esc(`${texte('data-photo')} ${a.prenom} (${i + 1})`)}"></a>`).join('');
     return `<figure class="avis-card"><blockquote style="white-space:pre-line" lang="${t ? lang : esc(a.langue)}">${a.note ? `${'★'.repeat(a.note)} ` : ''}« ${esc((t ? t.texte : a.texte).trim())} »</blockquote>${photos ? `<div class="avis-photos">${photos}</div>` : ''}`
       + `<figcaption><strong>${esc(a.prenom)}</strong>, ${esc(nomPays(a.pays, lang))}<span class="muted">${a.mention === 'createur' ? ` · ${esc(texte('data-createur'))}` : ''}${details ? ` · ${esc(texte('data-trip'))} : ${esc(details)}` : ''}</span></figcaption>`

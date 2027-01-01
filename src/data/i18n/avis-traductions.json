@@ -7,6 +7,10 @@
   "4": {
    "texte": "Voyager avec Tripack, c'est vraiment découvrir Madagascar et parcourir le pays en toute tranquillité. Il est toujours prêt à aider et s'adapte très bien à vos goûts et à votre rythme. C'est quelqu'un de responsable et de très sympathique, il a toujours un sourire pour tout le monde !",
    "voyage": "circuit de 12 jours"
+  },
+  "7": {
+   "texte": "Patrick est un chauffeur absolument fantastique ! J’ai voyagé avec lui pendant un mois entier, en enchaînant deux circuits distincts de 15 jours (avec une brève pause entre les deux) en août et septembre 2023. Ce furent des périples intenses et exigeants sur des terrains très difficiles, qu’il a maîtrisés sans la moindre difficulté.\nC’est un véritable professionnel qui semble connaître tous les itinéraires et toutes les ficelles de la route à Madagascar. Nous avons même réussi à traverser une large rivière avec les quatre roues dans l’eau — ce n’est là qu’un des nombreux exploits qu’il a accomplis. En même temps, il conduit prudemment et fait preuve d’un grand sens des responsabilités : on se sent toujours en totale sécurité lorsqu’il est au volant.\nMais surtout, Patrick est un mécanicien hors pair, capable de réparer pratiquement n’importe quoi. À Madagascar, où les routes accidentées et les pistes peuvent vite vous laisser en rade, ses compétences en mécanique sont précieuses. En plus de tout cela, il est sympathique, attentionné et se met en quatre pour que le voyage soit agréable, reposant et sûr. Je le recommande les yeux fermés !",
+   "voyage": "30 jours"
   }
  },
  "en": {
@@ -27,6 +31,9 @@
   "5": {
    "texte": "Patrick is a great driver!\nHe knows how to repair the car (and those of other travellers stuck at the side of the road), which is essential when you know the state of the tracks and roads in Madagascar!\nHis driving is pleasant and you always feel safe.\nThis country has to be earned, because conditions are sometimes tiring, but the magnificent landscapes are your reward 🤩.\nThank you Patrick for this great trip, we will set off with you again without hesitation as soon as we come back to Madagascar!!",
    "voyage": "North of the island, Diego"
+  },
+  "7": {
+   "voyage": "30 days"
   }
  },
  "de": {
@@ -47,6 +54,10 @@
   "5": {
    "texte": "Patrick ist ein super Fahrer!\nEr kann das Auto reparieren (und auch die Autos anderer Reisender, die am Straßenrand liegen geblieben sind), und das ist unverzichtbar, wenn man den Zustand der Pisten und Straßen auf Madagaskar kennt!\nSein Fahrstil ist angenehm und man fühlt sich immer sicher.\nDieses Land muss man sich verdienen, denn die Bedingungen sind manchmal anstrengend, aber man wird mit herrlichen Landschaften belohnt 🤩.\nDanke, Patrick, für diese tolle Reise, wir fahren ohne zu zögern wieder mit dir, sobald wir nach Madagaskar zurückkommen!!",
    "voyage": "Norden der Insel, Diego"
+  },
+  "7": {
+   "texte": "Patrick ist ein absolut fantastischer Fahrer! Ich bin einen ganzen Monat mit ihm gereist und habe dabei zwei getrennte 15-tägige Touren verbunden (mit einer kurzen Pause dazwischen), im August und September 2023. Es waren intensive, anspruchsvolle Fahrten durch sehr schwieriges Gelände, und er hat sie mühelos gemeistert.\nEr ist ein echter Profi, der jede Strecke und jeden Kniff auf den Straßen Madagaskars zu kennen scheint. Wir haben sogar einen breiten Fluss durchquert, mit allen vier Rädern tief im Wasser – nur eine der erstaunlichen Leistungen, die er vollbracht hat. Gleichzeitig fährt er vorsichtig und mit großem Verantwortungsbewusstsein, sodass man sich immer völlig sicher fühlt, wenn er am Steuer sitzt.\nVor allem aber ist Patrick ein außergewöhnlicher Mechaniker, der praktisch alles reparieren kann. In Madagaskar, wo man auf holprigen Straßen und Pisten leicht liegen bleibt, sind seine mechanischen Fähigkeiten unbezahlbar. Obendrein ist er freundlich, fürsorglich und tut alles dafür, dass die Reise angenehm, entspannt und sicher wird. Ich kann ihn nicht genug empfehlen!",
+   "voyage": "30 Tage"
   }
  },
  "it": {
@@ -67,6 +78,10 @@
   "5": {
    "texte": "Patrick è un super autista!\nSa riparare l’auto (e quella degli altri viaggiatori in difficoltà a bordo strada), cosa indispensabile quando si conosce lo stato delle piste e delle strade in Madagascar!\nLa sua guida è piacevole e ci si sente sempre al sicuro.\nQuesto paese bisogna meritarselo, perché le condizioni a volte sono faticose, ma si è ricompensati da paesaggi magnifici 🤩.\nGrazie Patrick per questo splendido viaggio, ripartiremo con te senza esitare appena torneremo in Madagascar!!",
    "voyage": "Nord dell’isola, Diego"
+  },
+  "7": {
+   "texte": "Patrick è un autista assolutamente fantastico! Ho viaggiato con lui per un mese intero, unendo due tour distinti di 15 giorni (con una breve pausa in mezzo) ad agosto e settembre 2023. Sono stati viaggi intensi e impegnativi su terreni molto difficili, e lui li ha affrontati senza alcuno sforzo.\nÈ un vero professionista che sembra conoscere ogni percorso e ogni trucco delle strade del Madagascar. Siamo persino riusciti ad attraversare un largo fiume con tutte e quattro le ruote immerse nell'acqua: solo una delle imprese straordinarie che ha compiuto. Allo stesso tempo guida con prudenza e con grande senso di responsabilità, quindi ci si sente sempre completamente al sicuro quando è al volante.\nSoprattutto, Patrick è un meccanico eccezionale, capace di riparare praticamente qualsiasi cosa. In Madagascar, dove strade dissestate e piste possono facilmente lasciarvi a piedi, le sue competenze meccaniche sono preziosissime. Oltre a tutto questo è cordiale, premuroso e si fa in quattro perché il viaggio sia piacevole, rilassante e sicuro. Non potrei raccomandarlo di più!",
+   "voyage": "30 giorni"
   }
  },
  "es": {
@@ -79,6 +94,10 @@
   "5": {
    "texte": "¡Patrick es un chófer estupendo!\nSabe reparar el coche (y el de otros viajeros en apuros al borde de la carretera), algo indispensable cuando se conoce el estado de las pistas y carreteras de Madagascar.\nSu conducción es agradable y uno se siente siempre seguro.\nEste país hay que ganárselo, porque las condiciones a veces son cansadas, pero la recompensa son unos paisajes magníficos 🤩.\n¡¡Gracias, Patrick, por este gran viaje, volveremos a salir contigo sin dudarlo en cuanto regresemos a Madagascar!!",
    "voyage": "Norte de la isla, Diego"
+  },
+  "7": {
+   "texte": "¡Patrick es un conductor absolutamente fantástico! Viajé con él durante un mes entero, combinando dos circuitos distintos de 15 días (con una breve pausa entre ambos) en agosto y septiembre de 2023. Fueron viajes intensos y exigentes por terrenos muy difíciles, y los superó sin ningún esfuerzo.\nEs un verdadero profesional que parece conocer todas las rutas y todos los trucos de las carreteras de Madagascar. Incluso conseguimos cruzar un río ancho con las cuatro ruedas hundidas en el agua: solo una de las increíbles hazañas que logró. Al mismo tiempo, conduce con prudencia y con un gran sentido de la responsabilidad, así que uno se siente siempre completamente seguro cuando él va al volante.\nLo más importante es que Patrick es un mecánico excepcional, capaz de arreglar prácticamente cualquier cosa. En Madagascar, donde las carreteras en mal estado y las pistas pueden dejarle tirado fácilmente, sus conocimientos de mecánica son valiosísimos. Además, es simpático, atento y se desvive para que el viaje sea agradable, relajante y seguro. ¡No puedo recomendarlo más!",
+   "voyage": "30 días"
   }
  }
 }

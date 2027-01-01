@@ -12,6 +12,7 @@ import { distancesLien, reponses } from '../i18n/reponses';
 import { partageUi } from '../i18n/partage';
 import { prixCircuits, eur4 } from '../i18n/prix-circuits';
 import AvisLive from '../components/AvisLive.astro';
+import { avisUi } from '../i18n/avis';
 const { lang } = parseUrl(Astro.url);
 const tr = t(lang);
 const pr = prestaUi[lang];
@@ -91,6 +92,7 @@ const pageUrl = new URL(L(lang, '/chauffeur/'), site.url).href;
       {pc.faq.map(([q, a]) => (<details><summary>{q}</summary><p>{a}</p></details>))}
       <h2>{tr.reviews_h2}</h2>
       <AvisLive max={2} />
+      <p><a href={L(lang, '/avis/')}>{avisUi[lang].home_more}</a></p>
       <div class="actions"><a class="btn btn-primary" href={L(lang, '/contact/')}>{pr.devis}</a></div>
     </div>
   </section>

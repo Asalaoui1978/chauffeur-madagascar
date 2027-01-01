@@ -48,7 +48,7 @@ jobs:
               await p.goto('http://localhost:8080/carte/', { waitUntil: 'load' });
               await p.click('#copier'); await p.waitForTimeout(500);
               console.log('PARTAGE bouton:', await p.textContent('#copier'), '| code:', await p.inputValue('#code-carte'));
-              for (const [w, path] of [[390, '/'], [390, '/chauffeur/'], [390, '/partager-chauffeur/'], [390, '/en/contact/'], [390, '/blog/prix-voyage-madagascar/'], [390, '/de/blog/prix-chauffeur-madagascar/'], [390, '/es/chauffeur/antananarivo/'], [390, '/it/itineraires/rn7-tana-tulear/'], [390, '/guide/isalo/']]) {
+              for (const [w, path] of [[390, '/'], [1280, '/'], [390, '/avis/'], [390, '/en/avis/'], [390, '/es/avis/'], [390, '/de/contact/'], [390, '/it/chauffeur/']]) {
                 await p.setViewportSize({ width: w, height: 1000 });
                 await p.goto('http://localhost:8080' + path, { waitUntil: 'networkidle' });
                 console.log(w, path, 'débordement', await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 'en-tête', await p.evaluate(() => document.querySelector('.site-header').offsetHeight), 'écart logo-menu', await p.evaluate(() => { const c = document.querySelector('.site-header .container'); return Math.round(document.querySelector('.nav').getBoundingClientRect().left - c.children[0].getBoundingClientRect().right); }));

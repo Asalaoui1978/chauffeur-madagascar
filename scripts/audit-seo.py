@@ -32,6 +32,7 @@ for f in pages:
     if words < 250: issues['contenu < 250 mots'].append(f'{rel} ({words})')
     for href in re.findall(r'href="(/[^"#?]*)', t):
         if href.endswith(('.jpg','.png','.webp','.svg','.xml','.txt','.ico','.css','.js','.mp4','.pdf','.json','.webmanifest')): continue
+        if href.startswith('/admin'): continue  # espace privé servi par le Worker
         h = href if href.endswith('/') else href + '/'
         if h not in urls: issues['lien interne cassé'].append(f'{rel} → {href}')
 # Contrôle des langues : 5 versions + x-default, liens réciproques, <html lang> cohérent, og:locale
